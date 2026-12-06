@@ -1778,3 +1778,27 @@ header {
         font-size: 28px;
     }
 }
+
+/* Homepage-specific refinements */
+
+.hero-journal-btn {
+    background: transparent;
+    border: 1px solid #ffffff55;
+    font-size: 17px;
+}
+
+.hero-note {
+    font-size: 14px;
+    color: #9db4aa;
+    margin-top: 20px;
+}
+
+.footer-tagline {
+    color: #9eb3a8;
+}
+
+@media (max-width: 700px) {
+    .hero-journal-btn {
+        font-size: 16px;
+    }
+}
