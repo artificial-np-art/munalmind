@@ -1224,6 +1224,913 @@ a {color:inherit}
   </div>
 </section>
 
+
+<!-- MODULE 1: FOUNDATIONS OF CREDIT RATING -->
+
+<section class="cr-section cr-section-soft" id="module-1">
+  <div class="cr-wrap">
+
+    <div class="cr-section-heading">
+      <div class="cr-kicker">MODULE 01 · FOUNDATIONS</div>
+      <h2>Foundations of Credit Rating</h2>
+      <p>
+        Before analysing financial statements or assigning a rating,
+        we must understand what a credit rating represents, why it
+        exists, how it is used and what its limitations are.
+      </p>
+    </div>
+
+    <div class="cr-insight">
+      <strong>Learning outcome:</strong>
+      By the end of this module, you should be able to explain the
+      purpose of credit ratings, distinguish different rating
+      products, interpret rating symbols and understand the
+      responsibilities of a credit rating agency.
+    </div>
+
+    <style>
+      .cr-lesson {
+        background:#fff;
+        border:1px solid var(--cr-line);
+        border-radius:12px;
+        margin:18px 0;
+        overflow:hidden;
+      }
+      .cr-lesson summary {
+        cursor:pointer;
+        list-style:none;
+        padding:23px;
+        display:flex;
+        align-items:center;
+        gap:17px;
+      }
+      .cr-lesson summary::-webkit-details-marker {display:none}
+      .cr-lesson summary:after {
+        content:"+";
+        margin-left:auto;
+        font-size:27px;
+        color:#78934f;
+      }
+      .cr-lesson[open] summary:after {content:"−"}
+      .cr-lesson-no {
+        min-width:42px;
+        height:42px;
+        display:grid;
+        place-items:center;
+        border-radius:50%;
+        background:var(--cr-soft);
+        color:var(--cr-green);
+        font-weight:bold;
+      }
+      .cr-lesson-title strong {
+        display:block;
+        font-size:21px;
+        color:var(--cr-green);
+      }
+      .cr-lesson-title small {
+        display:block;
+        color:var(--cr-muted);
+        margin-top:5px;
+      }
+      .cr-lesson-body {
+        padding:0 25px 27px;
+        border-top:1px solid var(--cr-line);
+        line-height:1.75;
+      }
+      .cr-lesson-body h4 {
+        color:var(--cr-green);
+        font-size:19px;
+        margin:25px 0 8px;
+      }
+      .cr-lesson-body p {color:#52625a}
+      .cr-lesson-body li {
+        margin:7px 0;
+        color:#52625a;
+      }
+      .cr-two-column {
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:16px;
+        margin:18px 0;
+      }
+      .cr-mini-card {
+        background:#f6f7f1;
+        border:1px solid var(--cr-line);
+        border-radius:9px;
+        padding:17px;
+      }
+      .cr-mini-card strong {
+        display:block;
+        color:var(--cr-green);
+        margin-bottom:7px;
+      }
+      .cr-mini-card p {
+        margin:0;
+        font-size:15px;
+      }
+      .cr-lesson-flow {
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        align-items:center;
+        gap:8px;
+        margin:22px 0;
+      }
+      .cr-lesson-flow span {
+        background:#edf2eb;
+        color:#244b3f;
+        border:1px solid #dce5d7;
+        padding:11px 13px;
+        border-radius:7px;
+        text-align:center;
+        font-size:14px;
+      }
+      .cr-lesson-flow b {color:#78934f}
+      .cr-question {
+        background:#f4f6f0;
+        border-radius:9px;
+        padding:18px;
+        margin-top:20px;
+      }
+      .cr-question strong {color:var(--cr-green)}
+      .cr-question p {margin-bottom:0}
+      .cr-rating-ladder {
+        display:grid;
+        grid-template-columns:repeat(3,1fr);
+        gap:8px;
+        margin:20px 0;
+      }
+      .cr-rating-ladder div {
+        text-align:center;
+        padding:15px 7px;
+        border-radius:7px;
+        background:#edf2eb;
+      }
+      .cr-rating-ladder strong {
+        display:block;
+        font-size:20px;
+        color:var(--cr-green);
+      }
+      .cr-rating-ladder small {
+        display:block;
+        color:var(--cr-muted);
+        margin-top:5px;
+      }
+      @media(max-width:650px) {
+        .cr-two-column {grid-template-columns:1fr}
+        .cr-rating-ladder {grid-template-columns:repeat(2,1fr)}
+        .cr-lesson summary {padding:17px}
+        .cr-lesson-body {padding:0 17px 22px}
+      }
+    </style>
+
+    <!-- LESSON 1 -->
+
+    <details class="cr-lesson" open>
+      <summary>
+        <span class="cr-lesson-no">01</span>
+        <span class="cr-lesson-title">
+          <strong>What Is a Credit Rating?</strong>
+          <small>Meaning · Creditworthiness · Probability of default · Limitations</small>
+        </span>
+      </summary>
+
+      <div class="cr-lesson-body">
+
+        <h4>1.1 Begin with a simple question</h4>
+
+        <p>
+          Imagine that your friend asks to borrow Rs. 100,000.
+          Before lending the money, you would probably ask:
+        </p>
+
+        <ul>
+          <li>Does my friend have a regular source of income?</li>
+          <li>Does my friend already owe money to others?</li>
+          <li>Will my friend have enough money when repayment is due?</li>
+          <li>What could prevent repayment?</li>
+        </ul>
+
+        <p>
+          These are basic credit-risk questions. A credit rating
+          agency applies a structured and professional analytical
+          framework to similar questions when assessing companies,
+          financial institutions and debt instruments.
+        </p>
+
+        <div class="cr-insight">
+          <strong>Simple definition:</strong>
+          A credit rating is an independent opinion about the
+          relative credit risk of an issuer or a specific debt
+          obligation.
+        </div>
+
+        <h4>1.2 What does creditworthiness mean?</h4>
+
+        <p>
+          Creditworthiness refers to the capacity and willingness
+          of a borrower to meet its financial obligations in
+          accordance with agreed terms.
+        </p>
+
+        <div class="cr-two-column">
+          <div class="cr-mini-card">
+            <strong>Capacity to pay</strong>
+            <p>
+              Can the borrower generate sufficient cash to pay
+              interest and principal when due?
+            </p>
+          </div>
+          <div class="cr-mini-card">
+            <strong>Willingness to pay</strong>
+            <p>
+              Does the borrower demonstrate responsible financial
+              behaviour and commitment to honour its obligations?
+            </p>
+          </div>
+        </div>
+
+        <p>
+          Capacity and willingness are related, but they are not
+          identical. A borrower may have adequate financial
+          resources but still fail to meet obligations because
+          of governance failures, disputes or other circumstances.
+        </p>
+
+        <h4>1.3 What does a credit rating actually assess?</h4>
+
+        <p>
+          Depending on the rating product and applicable
+          methodology, an assessment may examine:
+        </p>
+
+        <ul>
+          <li>Business and industry risk.</li>
+          <li>Management quality and corporate governance.</li>
+          <li>Financial performance and capital structure.</li>
+          <li>Cash-flow generation and debt repayment capacity.</li>
+          <li>Liquidity and refinancing requirements.</li>
+          <li>Instrument structure, security and other relevant features.</li>
+        </ul>
+
+        <h4>1.4 Understanding the analytical process</h4>
+
+        <div class="cr-lesson-flow">
+          <span>Business profile</span>
+          <b>+</b>
+          <span>Financial profile</span>
+          <b>+</b>
+          <span>Other relevant risks</span>
+          <b>↓</b>
+          <span>Analytical judgement</span>
+          <b>↓</b>
+          <span>Credit opinion</span>
+        </div>
+
+        <h4>1.5 Does a rating predict default?</h4>
+
+        <p>
+          A rating communicates relative credit risk. It may be
+          informed by an agency's assessment of the likelihood
+          of default, but a rating symbol is not necessarily a
+          directly calculated probability of default.
+        </p>
+
+        <p>
+          For example, an agency's rating category may indicate
+          stronger or weaker credit quality relative to other
+          categories within its own rating scale.
+        </p>
+
+        <div class="cr-insight">
+          <strong>Professional insight:</strong>
+          A rating is an opinion based on available information,
+          the applicable methodology and analytical judgement.
+          It is not a guarantee that the borrower will repay.
+        </div>
+
+        <h4>1.6 What a credit rating is not</h4>
+
+        <ul>
+          <li>It is not a guarantee of repayment.</li>
+          <li>It is not an audit opinion on financial statements.</li>
+          <li>It is not a recommendation to purchase a security.</li>
+          <li>It is not a guarantee against business failure.</li>
+          <li>It is not a substitute for a lender's own credit assessment.</li>
+        </ul>
+
+        <div class="cr-question">
+          <strong>Think like an analyst</strong>
+          <p>
+            A company has reported profits for five consecutive
+            years. Does that automatically mean it has strong
+            creditworthiness?
+          </p>
+          <p>
+            Consider its debt burden, operating cash flow,
+            liquidity, repayment schedule and business outlook
+            before forming an opinion.
+          </p>
+        </div>
+
+      </div>
+    </details>
+
+    <!-- LESSON 2 -->
+
+    <details class="cr-lesson">
+      <summary>
+        <span class="cr-lesson-no">02</span>
+        <span class="cr-lesson-title">
+          <strong>Why Do Credit Ratings Matter?</strong>
+          <small>Borrowers · Investors · Banks · Regulators · Financial markets</small>
+        </span>
+      </summary>
+
+      <div class="cr-lesson-body">
+
+        <h4>2.1 The problem of information asymmetry</h4>
+
+        <p>
+          A company usually knows more about its own financial
+          condition, business risks and future plans than an
+          outside investor or lender.
+        </p>
+
+        <p>
+          This difference in information is called
+          <strong>information asymmetry</strong>.
+        </p>
+
+        <p>
+          An independent credit assessment can help reduce this
+          information gap by analysing relevant information and
+          communicating an opinion about credit risk.
+        </p>
+
+        <div class="cr-lesson-flow">
+          <span>Borrower has information</span>
+          <b>→</b>
+          <span>Investors need information</span>
+          <b>→</b>
+          <span>Credit assessment</span>
+          <b>→</b>
+          <span>Better-informed decisions</span>
+        </div>
+
+        <h4>2.2 Who uses credit ratings?</h4>
+
+        <div class="cr-two-column">
+          <div class="cr-mini-card">
+            <strong>Investors</strong>
+            <p>
+              To understand the relative credit risk of debt
+              securities and compare available opportunities.
+            </p>
+          </div>
+
+          <div class="cr-mini-card">
+            <strong>Commercial banks</strong>
+            <p>
+              As one source of external credit information,
+              alongside their own internal assessment.
+            </p>
+          </div>
+
+          <div class="cr-mini-card">
+            <strong>Companies and issuers</strong>
+            <p>
+              To support access to debt markets and communicate
+              credit information to prospective investors.
+            </p>
+          </div>
+
+          <div class="cr-mini-card">
+            <strong>Regulators</strong>
+            <p>
+              To support market transparency and oversight
+              within the applicable regulatory framework.
+            </p>
+          </div>
+
+          <div class="cr-mini-card">
+            <strong>Financial institutions</strong>
+            <p>
+              To understand the credit profile of counterparties,
+              borrowers and financial instruments.
+            </p>
+          </div>
+
+          <div class="cr-mini-card">
+            <strong>Researchers and analysts</strong>
+            <p>
+              To study credit trends, rating movements,
+              sector risks and market developments.
+            </p>
+          </div>
+        </div>
+
+        <h4>2.3 Illustrative Nepalese example</h4>
+
+        <p>
+          Suppose a Nepalese hydropower company plans to raise
+          funds through a debt instrument to finance a project.
+          Potential investors may want to understand:
+        </p>
+
+        <ul>
+          <li>Whether the project is operational or under construction.</li>
+          <li>Whether electricity generation is likely to meet projections.</li>
+          <li>Whether the company has sufficient cash flow for debt servicing.</li>
+          <li>Whether construction, hydrology and transmission risks are material.</li>
+          <li>Whether the debt repayment schedule matches expected cash generation.</li>
+        </ul>
+
+        <p>
+          A credit assessment can bring these issues into a
+          structured analytical framework. It does not remove
+          the need for investors to conduct their own assessment.
+        </p>
+
+        <h4>2.4 Why ratings matter to financial markets</h4>
+
+        <p>
+          Credit ratings can contribute to:
+        </p>
+
+        <ul>
+          <li>Improved availability of credit-risk information.</li>
+          <li>More consistent communication of credit opinions.</li>
+          <li>Greater comparability within an agency's rating scale.</li>
+          <li>More informed analysis of debt instruments.</li>
+          <li>Monitoring of changes in credit quality over time.</li>
+        </ul>
+
+        <div class="cr-insight">
+          <strong>Important limitation:</strong>
+          Ratings are only one input into a financial decision.
+          Investors and lenders must consider their own risk
+          appetite, financial position, legal requirements and
+          independent analysis.
+        </div>
+
+        <div class="cr-question">
+          <strong>Practical question</strong>
+          <p>
+            Why might two investors look at the same credit
+            rating but reach different investment decisions?
+            Think about investment horizon, liquidity needs,
+            risk appetite and market price.
+          </p>
+        </div>
+
+      </div>
+    </details>
+
+    <!-- LESSON 3 -->
+
+    <details class="cr-lesson">
+      <summary>
+        <span class="cr-lesson-no">03</span>
+        <span class="cr-lesson-title">
+          <strong>Issuer Rating vs Instrument Rating</strong>
+          <small>Entity-level creditworthiness · Debt-specific risk · Security and seniority</small>
+        </span>
+      </summary>
+
+      <div class="cr-lesson-body">
+
+        <h4>3.1 Why are there different types of ratings?</h4>
+
+        <p>
+          A company may have several borrowing arrangements.
+          It might borrow from a bank, issue debentures and
+          obtain other forms of debt financing.
+        </p>
+
+        <p>
+          Although these obligations belong to the same
+          borrower, their repayment terms, security and
+          priority may differ.
+        </p>
+
+        <h4>3.2 Issuer rating</h4>
+
+        <p>
+          An issuer rating expresses an opinion about the
+          overall creditworthiness of an entity in relation
+          to its financial obligations, according to the
+          agency's published definition and methodology.
+        </p>
+
+        <div class="cr-mini-card">
+          <strong>Illustrative example</strong>
+          <p>
+            Himalayan Manufacturing Ltd. receives an issuer
+            rating reflecting the agency's assessment of its
+            overall credit profile.
+          </p>
+        </div>
+
+        <h4>3.3 Instrument rating</h4>
+
+        <p>
+          An instrument rating focuses on a particular debt
+          obligation. Its assessment may consider the issuer's
+          credit profile as well as instrument-specific
+          characteristics.
+        </p>
+
+        <p>These may include:</p>
+
+        <ul>
+          <li>Security and collateral arrangements.</li>
+          <li>Seniority and repayment priority.</li>
+          <li>Guarantees and structural support.</li>
+          <li>Repayment terms and maturity.</li>
+          <li>Subordination and other contractual features.</li>
+        </ul>
+
+        <h4>3.4 An illustrative capital structure</h4>
+
+        <div class="cr-flow">
+          <div class="cr-flow-box">
+            <strong>Himalayan Manufacturing Ltd.</strong>
+            <small>One borrower with multiple debt obligations</small>
+          </div>
+          <div class="cr-flow-arrow">↓</div>
+          <div class="cr-grid-2" style="width:100%">
+            <div class="cr-flow-box">
+              <strong>Secured bank borrowing</strong>
+              <small>Supported by specified collateral</small>
+            </div>
+            <div class="cr-flow-box">
+              <strong>Unsecured debenture</strong>
+              <small>No specific collateral backing</small>
+            </div>
+          </div>
+        </div>
+
+        <p>
+          The two obligations may have different credit
+          characteristics. However, one should not assume
+          that secured debt will always receive a higher
+          rating. The value and enforceability of security,
+          ranking, legal structure and applicable methodology
+          all matter.
+        </p>
+
+        <h4>3.5 Understanding seniority</h4>
+
+        <p>
+          Seniority refers to the priority of a financial
+          claim relative to other claims, particularly in
+          circumstances involving insolvency or restructuring.
+        </p>
+
+        <div class="cr-two-column">
+          <div class="cr-mini-card">
+            <strong>Senior debt</strong>
+            <p>
+              Generally has higher contractual repayment
+              priority than subordinated debt.
+            </p>
+          </div>
+          <div class="cr-mini-card">
+            <strong>Subordinated debt</strong>
+            <p>
+              Has a lower contractual repayment priority
+              relative to specified senior obligations.
+            </p>
+          </div>
+        </div>
+
+        <div class="cr-insight">
+          <strong>Professional consideration:</strong>
+          An instrument's rating may differ from the issuer's
+          rating when the instrument's terms, structural position,
+          security or recovery prospects justify a different
+          assessment under the applicable methodology.
+        </div>
+
+        <div class="cr-question">
+          <strong>Case exercise</strong>
+          <p>
+            A company has two debt instruments. One is secured
+            by an identifiable asset, while the other is
+            unsecured and subordinated. What additional
+            information would you request before comparing
+            their credit risk?
+          </p>
+        </div>
+
+      </div>
+    </details>
+
+    <!-- LESSON 4 -->
+
+    <details class="cr-lesson">
+      <summary>
+        <span class="cr-lesson-no">04</span>
+        <span class="cr-lesson-title">
+          <strong>Understanding Rating Scales, Outlooks and Watches</strong>
+          <small>Rating symbols · Relative risk · Rating movement · Time horizon</small>
+        </span>
+      </summary>
+
+      <div class="cr-lesson-body">
+
+        <h4>4.1 What is a rating scale?</h4>
+
+        <p>
+          A rating scale is a system of symbols or categories
+          used by a credit rating agency to communicate
+          differences in credit risk.
+        </p>
+
+        <p>
+          Many rating scales use letter-based symbols.
+          The broad concept is that higher categories represent
+          stronger credit quality relative to lower categories.
+        </p>
+
+        <div class="cr-rating-ladder">
+          <div><strong>AAA</strong><small>Highest category</small></div>
+          <div><strong>AA</strong><small>Very strong</small></div>
+          <div><strong>A</strong><small>Strong</small></div>
+          <div><strong>BBB</strong><small>Moderate</small></div>
+          <div><strong>BB</strong><small>Higher risk</small></div>
+          <div><strong>B</strong><small>Material risk</small></div>
+          <div><strong>CCC</strong><small>Very high risk</small></div>
+          <div><strong>CC / C</strong><small>Extremely high risk</small></div>
+          <div><strong>D</strong><small>Default category</small></div>
+        </div>
+
+        <p>
+          <strong>Important:</strong> This is a simplified
+          educational illustration of a commonly used
+          international-style letter scale. It is not a
+          substitute for the actual rating scale, definitions
+          or default criteria published by any particular
+          agency in Nepal or elsewhere.
+        </p>
+
+        <h4>4.2 Why are rating symbols not interchangeable?</h4>
+
+        <p>
+          Different agencies may use different symbol formats,
+          modifiers, definitions, scales and rating conventions.
+          Even where symbols look similar, their definitions
+          and analytical meaning must be checked.
+        </p>
+
+        <h4>4.3 What is a rating outlook?</h4>
+
+        <p>
+          An outlook generally communicates the expected
+          direction of potential rating movement over a
+          stated period, subject to the agency's definitions.
+        </p>
+
+        <div class="cr-two-column">
+          <div class="cr-mini-card">
+            <strong>Positive outlook</strong>
+            <p>
+              Indicates that an upgrade may be possible if
+              favourable conditions continue.
+            </p>
+          </div>
+          <div class="cr-mini-card">
+            <strong>Negative outlook</strong>
+            <p>
+              Indicates that a downgrade may be possible
+              if adverse conditions persist.
+            </p>
+          </div>
+          <div class="cr-mini-card">
+            <strong>Stable outlook</strong>
+            <p>
+              Indicates that the rating is not expected
+              to change over the stated outlook period.
+            </p>
+          </div>
+          <div class="cr-mini-card">
+            <strong>Developing outlook</strong>
+            <p>
+              Indicates that the direction of potential
+              rating movement is uncertain.
+            </p>
+          </div>
+        </div>
+
+        <h4>4.4 What is a rating watch?</h4>
+
+        <p>
+          A rating watch or similar designation generally
+          signals that a rating is under closer review because
+          of an event or development that could affect
+          creditworthiness.
+        </p>
+
+        <p>
+          Examples may include a major acquisition, a material
+          regulatory development, a significant project delay
+          or an unexpected change in financial condition.
+        </p>
+
+        <h4>4.5 Rating movement</h4>
+
+        <div class="cr-lesson-flow">
+          <span>Initial rating</span>
+          <b>→</b>
+          <span>Surveillance</span>
+          <b>→</b>
+          <span>Review of new information</span>
+          <b>→</b>
+          <span>Rating action, if warranted</span>
+        </div>
+
+        <p>
+          A rating can be upgraded, downgraded, reaffirmed
+          or assigned another action in accordance with
+          the agency's policies and definitions.
+        </p>
+
+        <div class="cr-insight">
+          <strong>Professional distinction:</strong>
+          An outlook is not itself a rating action. A watch
+          is not an automatic downgrade. The exact meaning,
+          duration and disclosure treatment must be checked
+          against the relevant agency's published definitions.
+        </div>
+
+        <div class="cr-question">
+          <strong>Interpretation exercise</strong>
+          <p>
+            A company retains the same rating but receives
+            a negative outlook after a significant increase
+            in debt. What information would you monitor to
+            determine whether a rating action may become necessary?
+          </p>
+        </div>
+
+      </div>
+    </details>
+
+    <!-- LESSON 5 -->
+
+    <details class="cr-lesson">
+      <summary>
+        <span class="cr-lesson-no">05</span>
+        <span class="cr-lesson-title">
+          <strong>Credit Rating vs Credit Score, Audit and Investment Advice</strong>
+          <small>Different purposes · Different users · Different responsibilities</small>
+        </span>
+      </summary>
+
+      <div class="cr-lesson-body">
+
+        <h4>5.1 Why do these terms get confused?</h4>
+
+        <p>
+          Credit ratings, credit scores, audit opinions and
+          investment recommendations all involve financial
+          information. However, they answer different questions
+          and serve different purposes.
+        </p>
+
+        <h4>5.2 Credit rating and credit score</h4>
+
+        <div class="cr-two-column">
+          <div class="cr-mini-card">
+            <strong>Credit rating</strong>
+            <p>
+              Usually expresses a relative credit-risk opinion
+              about an issuer or debt obligation using a
+              defined rating scale and analytical framework.
+            </p>
+          </div>
+          <div class="cr-mini-card">
+            <strong>Credit score</strong>
+            <p>
+              Typically expresses credit risk through a
+              numerical score generated using a defined
+              scoring model, often for individual borrowers
+              or loan applications.
+            </p>
+          </div>
+        </div>
+
+        <h4>5.3 Credit rating and audit opinion</h4>
+
+        <div class="cr-two-column">
+          <div class="cr-mini-card">
+            <strong>Credit rating agency</strong>
+            <p>
+              Evaluates credit risk and communicates an
+              opinion about an issuer or debt instrument.
+            </p>
+          </div>
+          <div class="cr-mini-card">
+            <strong>External auditor</strong>
+            <p>
+              Examines financial statements and expresses
+              an audit opinion in accordance with applicable
+              auditing standards.
+            </p>
+          </div>
+        </div>
+
+        <p>
+          An audited financial statement may be an important
+          source of information for a rating analyst. However,
+          an audit opinion does not determine the credit rating.
+        </p>
+
+        <h4>5.4 Credit rating and investment recommendation</h4>
+
+        <p>
+          A credit rating addresses credit risk. An investment
+          recommendation considers whether a particular
+          investment is suitable or attractive, taking into
+          account matters such as price, expected return,
+          liquidity and investor objectives.
+        </p>
+
+        <p>
+          A debt security with a strong credit rating may
+          still be unattractive at an excessively high price.
+          Conversely, a higher-risk security may offer a
+          higher yield, although that does not make it
+          appropriate for every investor.
+        </p>
+
+        <h4>5.5 Comparison at a glance</h4>
+
+        <table class="cr-data-table">
+          <tr>
+            <th>Concept</th>
+            <th>Main question</th>
+          </tr>
+          <tr>
+            <td>Credit rating</td>
+            <td>How risky is the credit obligation?</td>
+          </tr>
+          <tr>
+            <td>Credit score</td>
+            <td>What score does the borrower receive under a model?</td>
+          </tr>
+          <tr>
+            <td>Audit opinion</td>
+            <td>Do the financial statements comply with the applicable reporting framework?</td>
+          </tr>
+          <tr>
+            <td>Investment advice</td>
+            <td>Is this investment appropriate or attractive?</td>
+          </tr>
+          <tr>
+            <td>Bank credit decision</td>
+            <td>Should the bank lend, and on what terms?</td>
+          </tr>
+        </table>
+
+        <div class="cr-insight">
+          <strong>Professional insight:</strong>
+          A commercial bank may use an external credit rating
+          as one input, but its lending decision remains subject
+          to its own credit policy, internal risk assessment,
+          collateral requirements and regulatory obligations.
+        </div>
+
+        <div class="cr-question">
+          <strong>Practical question</strong>
+          <p>
+            A company has an unmodified audit opinion but
+            experiences severe liquidity pressure and delayed
+            debt repayments. Can the company still have weak
+            creditworthiness?
+          </p>
+          <p>
+            Yes. An audit opinion and a credit-risk opinion
+            address different questions.
+          </p>
+        </div>
+
+      </div>
+    </details>
+
+    <div class="cr-insight">
+      <strong>Module 1 checkpoint:</strong>
+      You should now be able to explain what a credit rating
+      is, identify its main users, distinguish issuer and
+      instrument ratings, understand rating outlooks and
+      differentiate credit ratings from other financial opinions.
+    </div>
+
+  </div>
+</section>
+
+<!-- END MODULE 1 -->
 <!-- CURRICULUM -->
 <section class="cr-section" id="curriculum">
   <div class="cr-wrap">
