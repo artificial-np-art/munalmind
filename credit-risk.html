@@ -98,75 +98,356 @@
           <div class="learning-box"><strong>How to use this course:</strong> Read each lesson, work through the examples, attempt the knowledge checks and reflect on the case studies. The course is designed for independent learning and does not assume prior professional experience.</div>
         </section>
 
-        <section class="course-section" id="lesson1">
-          <div class="lesson-label">Beginner · Lesson 01</div>
-          <h2>Understanding Risk and Credit</h2>
 
-          <h3>1.1 What is risk?</h3>
-          <p>Risk refers to the possibility that an event or outcome may differ from what is expected, potentially resulting in a loss or an adverse consequence.</p>
-          <p>Risk exists whenever decisions are made under uncertainty. A company may expect its sales to increase, but actual demand could be lower. A bank may expect a borrower to repay a loan, but the borrower's financial circumstances could deteriorate.</p>
+<section class="course-section" id="lesson1">
+  <style>
+    #lesson1 .l1-hero {
+      background: linear-gradient(125deg,#123e32,#205d45);
+      color: #fff;
+      padding: 30px;
+      border-radius: 18px;
+      margin: 18px 0 26px;
+    }
+    #lesson1 .l1-hero p { color:#e3eee7; max-width:760px; }
+    #lesson1 .l1-kicker { color:#c8e58c; font-size:.78rem; font-weight:700; letter-spacing:1.5px; }
+    #lesson1 .l1-grid {
+      display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+      gap:14px; margin:20px 0;
+    }
+    #lesson1 .l1-card {
+      background:#f4f6ef; border:1px solid #dce5d7; border-radius:13px;
+      padding:18px; color:#24382d;
+    }
+    #lesson1 .l1-card h4 { margin:0 0 8px; color:#174c38; }
+    #lesson1 .l1-visual {
+      background:#f7f8f2; border:1px solid #dfe6d9; border-radius:15px;
+      padding:18px; margin:18px 0; overflow-x:auto;
+    }
+    #lesson1 .l1-flow {
+      display:flex; flex-wrap:wrap; align-items:center; justify-content:center;
+      gap:9px; margin:18px 0;
+    }
+    #lesson1 .l1-step {
+      background:#e7f0e6; border:1px solid #bfd2bd; color:#174b37;
+      padding:13px 15px; border-radius:10px; text-align:center;
+      font-weight:650; min-width:125px; flex:1;
+    }
+    #lesson1 .l1-arrow { color:#66856c; font-size:1.4rem; font-weight:800; }
+    #lesson1 .l1-callout {
+      border-left:4px solid #8eae49; background:#f4f7e9;
+      padding:14px 17px; border-radius:0 10px 10px 0; margin:18px 0;
+    }
+    #lesson1 .l1-table { width:100%; border-collapse:collapse; margin:14px 0; }
+    #lesson1 .l1-table th,#lesson1 .l1-table td {
+      border:1px solid #dce3d9; padding:11px; text-align:left;
+    }
+    #lesson1 .l1-table th { background:#e8efe4; color:#174b37; }
+    #lesson1 .l1-check {
+      border:1px solid #dce5d7; padding:17px; border-radius:12px;
+      margin:15px 0; background:#fff;
+    }
+    #lesson1 .l1-check button {
+      display:block; width:100%; text-align:left; margin:8px 0;
+      padding:11px 13px; border:1px solid #d5dfd2; border-radius:9px;
+      background:#f7f8f3; color:#25392d; cursor:pointer;
+    }
+    #lesson1 .l1-check button:hover { background:#eaf1e5; }
+    #lesson1 .l1-answer { display:none; margin-top:10px; padding:12px; background:#edf4e8; border-radius:8px; }
+    #lesson1 .l1-check button:focus { outline:2px solid #638b46; }
+    #lesson1 .l1-metric { font-size:1.7rem; font-weight:750; color:#174b37; }
+    #lesson1 .l1-small { font-size:.88rem; color:#657267; }
+    @media(max-width:600px) {
+      #lesson1 .l1-hero { padding:22px; }
+      #lesson1 .l1-visual { padding:12px; }
+    }
+  </style>
 
-          <div class="example-box">
-            <strong>Example: Business uncertainty</strong>
-            <p>A hotel plans to borrow money to expand its facilities. Its business plan assumes an average occupancy rate of 70%. However, tourism demand may weaken, reducing occupancy and cash generation. The difference between expected and actual performance creates business risk and may ultimately create credit risk for the lender.</p>
-          </div>
+  <div class="lesson-label">Beginner · Lesson 01</div>
 
-          <h3>1.2 Risk versus uncertainty</h3>
-          <p>Risk and uncertainty are related but not identical concepts.</p>
-          <ul>
-            <li><strong>Risk:</strong> An adverse outcome can be identified and, in some cases, its likelihood can be estimated using historical data or models.</li>
-            <li><strong>Uncertainty:</strong> The future is difficult to predict because information is incomplete, events are unprecedented or relationships are not well understood.</li>
-          </ul>
-          <p>For example, historical loan default data may help estimate the likelihood of default under normal economic conditions. A sudden structural change in the economy may create uncertainty that historical models cannot adequately capture.</p>
+  <div class="l1-hero">
+    <div class="l1-kicker">PATHWAY 04 · CREDIT & RISK</div>
+    <h2>Understanding Risk and Credit</h2>
+    <p>Why do lenders sometimes lose money even when borrowers promise to repay? Discover the fundamentals of credit risk, how lending creates risk, and how disciplined analysis helps identify it.</p>
+    <p><strong>Study time:</strong> 25–35 minutes &nbsp; | &nbsp; <strong>Level:</strong> Beginner</p>
+  </div>
 
-          <h3>1.3 Major categories of financial risk</h3>
-          <div class="table-scroll">
-            <table class="course-table">
-              <thead><tr><th>Risk category</th><th>Meaning</th><th>Example</th></tr></thead>
-              <tbody>
-                <tr><td>Credit risk</td><td>Risk of loss from a counterparty failing to meet obligations.</td><td>A borrower fails to repay a loan.</td></tr>
-                <tr><td>Market risk</td><td>Risk of loss from changes in market prices.</td><td>A bond portfolio loses value when interest rates rise.</td></tr>
-                <tr><td>Liquidity risk</td><td>Risk of being unable to meet obligations or obtain funds when required.</td><td>A bank faces unexpected deposit withdrawals.</td></tr>
-                <tr><td>Operational risk</td><td>Risk arising from failed processes, people, systems or external events.</td><td>A payment system outage disrupts transactions.</td></tr>
-                <tr><td>Business risk</td><td>Risk arising from the company's operating environment and business model.</td><td>A manufacturer loses customers to competitors.</td></tr>
-              </tbody>
-            </table>
-          </div>
+  <h3>What you will learn</h3>
+  <div class="l1-grid">
+    <div class="l1-card">
+      <h4>01 · Risk</h4>
+      <p>Understand uncertainty, probability and potential loss.</p>
+    </div>
+    <div class="l1-card">
+      <h4>02 · Credit</h4>
+      <p>Understand lending, borrowing and repayment obligations.</p>
+    </div>
+    <div class="l1-card">
+      <h4>03 · Credit risk</h4>
+      <p>Identify the possibility of financial loss from non-payment.</p>
+    </div>
+    <div class="l1-card">
+      <h4>04 · Risk assessment</h4>
+      <p>Understand how lenders evaluate and manage credit risk.</p>
+    </div>
+  </div>
 
-          <h3>1.4 What is credit?</h3>
-          <p>Credit is an arrangement under which one party provides funds, goods or services to another party with an expectation of receiving payment or repayment in the future.</p>
-          <p>Credit relationships generally involve three important elements:</p>
-          <ol>
-            <li><strong>Principal:</strong> The original amount lent or owed.</li>
-            <li><strong>Time:</strong> The period within which the obligation must be settled.</li>
-            <li><strong>Compensation:</strong> Interest, fees or another agreed return for providing credit.</li>
-          </ol>
+  <h3>1. What is risk?</h3>
+  <p>Risk is the possibility that an event or outcome may differ from what is expected, resulting in an adverse consequence. In finance, this may mean lower income, loss of capital, delayed repayment or an inability to meet financial obligations.</p>
 
-          <h3>1.5 What is credit risk?</h3>
-          <p>Credit risk is the possibility of financial loss because a borrower, issuer or counterparty fails to meet its contractual financial obligations.</p>
-          <p>Credit risk is not limited to banks. It is relevant to bondholders, suppliers providing trade credit, financial institutions, investors and businesses with receivables.</p>
+  <div class="l1-visual">
+    <h4>From uncertainty to financial impact</h4>
+    <svg viewBox="0 0 760 220" role="img" aria-label="Diagram showing an uncertain event leading to financial impact">
+      <rect x="8" y="48" width="205" height="110" rx="14" fill="#e5efe2" stroke="#8eae91" stroke-width="2"/>
+      <text x="110" y="88" text-anchor="middle" font-size="17" font-weight="bold" fill="#174b37">Uncertainty</text>
+      <text x="110" y="115" text-anchor="middle" font-size="13" fill="#385342">What might happen?</text>
+      <path d="M220 103 H270 M258 92 L270 103 L258 114" fill="none" stroke="#66856c" stroke-width="3"/>
+      <rect x="280" y="48" width="205" height="110" rx="14" fill="#f3efd9" stroke="#c8b66a" stroke-width="2"/>
+      <text x="382" y="88" text-anchor="middle" font-size="17" font-weight="bold" fill="#67551e">Risk event</text>
+      <text x="382" y="115" text-anchor="middle" font-size="13" fill="#67551e">What actually occurs?</text>
+      <path d="M492 103 H542 M530 92 L542 103 L530 114" fill="none" stroke="#66856c" stroke-width="3"/>
+      <rect x="552" y="48" width="200" height="110" rx="14" fill="#f4e5df" stroke="#c88d7b" stroke-width="2"/>
+      <text x="652" y="88" text-anchor="middle" font-size="17" font-weight="bold" fill="#803e30">Impact</text>
+      <text x="652" y="115" text-anchor="middle" font-size="13" fill="#803e30">Financial consequence</text>
+      <text x="380" y="195" text-anchor="middle" font-size="12" fill="#667568">Risk analysis considers both likelihood and potential impact.</text>
+    </svg>
+  </div>
 
-          <div class="learning-box"><strong>Key distinction:</strong> Credit risk is the underlying possibility of non-payment. Credit analysis is the process of evaluating that possibility. Credit ratings are opinions about relative creditworthiness and are not guarantees of repayment.</div>
+  <div class="l1-callout">
+    <strong>Important distinction:</strong> Risk is not the same as a loss. A risk is the possibility of an adverse outcome; a loss occurs when that outcome materialises and causes harm.
+  </div>
 
-          <h3>1.6 Why credit risk matters</h3>
-          <p>When credit risk is poorly assessed, lenders may experience loan losses, reduced profitability, capital pressure and liquidity stress. At a broader level, excessive credit losses can weaken financial institutions and disrupt the availability of finance in the economy.</p>
+  <h3>2. What is credit?</h3>
+  <p>Credit is an arrangement in which one party provides money, goods or services to another party with an expectation of repayment or settlement in the future.</p>
+  <p>Credit enables households to purchase homes, businesses to expand operations and governments to finance infrastructure. It also creates an obligation that the borrower must fulfil.</p>
 
-          <div class="example-box">
-            <strong>Nepal perspective</strong>
-            <p>Consider a hydropower company that borrows to construct a project. Its ability to repay depends on factors such as construction completion, project cost, generation, electricity sales, operating expenses, debt obligations and cash collection. A delay in construction can postpone revenue while interest expenses continue to accumulate.</p>
-            <p>This illustrates why credit assessment must consider the underlying business and project, not merely the amount of collateral offered.</p>
-          </div>
+  <div class="l1-visual">
+    <h4>How a credit transaction works</h4>
+    <div class="l1-flow">
+      <div class="l1-step">Lender<br><span class="l1-small">Provides funds</span></div>
+      <div class="l1-arrow">→</div>
+      <div class="l1-step">Borrower<br><span class="l1-small">Receives funds</span></div>
+      <div class="l1-arrow">→</div>
+      <div class="l1-step">Repayment<br><span class="l1-small">Principal + interest</span></div>
+    </div>
+    <p class="l1-small">The lender transfers funds today in exchange for contractual repayment in the future.</p>
+  </div>
 
-          <div class="quiz" data-quiz>
-            <strong>Knowledge check – Lesson 1</strong>
-            <p>Which statement best describes credit risk?</p>
-            <button data-correct="false">The possibility that market prices will increase.</button>
-            <button data-correct="true">The possibility of loss because a borrower or counterparty fails to meet its obligations.</button>
-            <button data-correct="false">The risk that a company will always earn lower profits.</button>
-            <button data-correct="false">The possibility that a lender will receive more interest than expected.</button>
-            <div class="quiz-result" aria-live="polite"></div>
-          </div>
-        </section>
+  <h3>3. What is credit risk?</h3>
+  <p><strong>Credit risk</strong> is the possibility that a borrower or counterparty will fail to meet its financial obligations in accordance with agreed terms, causing a financial loss to the lender or creditor.</p>
+  <p>Credit risk exists whenever payment is deferred and one party relies on another party's future ability and willingness to pay.</p>
+
+  <div class="l1-visual">
+    <h4>The basic credit-risk relationship</h4>
+    <svg viewBox="0 0 720 265" role="img" aria-label="Credit risk diagram showing lender exposure, borrower repayment failure and financial loss">
+      <rect x="225" y="8" width="270" height="58" rx="12" fill="#e5efe2" stroke="#8eae91" stroke-width="2"/>
+      <text x="360" y="33" text-anchor="middle" font-size="16" font-weight="bold" fill="#174b37">Lender provides credit</text>
+      <text x="360" y="52" text-anchor="middle" font-size="12" fill="#385342">Funds are disbursed</text>
+      <path d="M360 67 V103 M349 92 L360 103 L371 92" fill="none" stroke="#66856c" stroke-width="3"/>
+      <rect x="225" y="108" width="270" height="58" rx="12" fill="#f3efd9" stroke="#c8b66a" stroke-width="2"/>
+      <text x="360" y="133" text-anchor="middle" font-size="16" font-weight="bold" fill="#67551e">Borrower must repay</text>
+      <text x="360" y="152" text-anchor="middle" font-size="12" fill="#67551e">Principal and interest</text>
+      <path d="M360 167 V193 M349 182 L360 193 L371 182" fill="none" stroke="#66856c" stroke-width="3"/>
+      <rect x="225" y="198" width="270" height="58" rx="12" fill="#f4e5df" stroke="#c88d7b" stroke-width="2"/>
+      <text x="360" y="223" text-anchor="middle" font-size="16" font-weight="bold" fill="#803e30">Repayment failure</text>
+      <text x="360" y="242" text-anchor="middle" font-size="12" fill="#803e30">Potential loss to lender</text>
+      <text x="78" y="133" font-size="13" font-weight="bold" fill="#174b37">Expected</text>
+      <text x="78" y="151" font-size="13" fill="#385342">repayment</text>
+      <path d="M150 144 H210" stroke="#66856c" stroke-width="2" stroke-dasharray="5 4"/>
+      <text x="525" y="224" font-size="13" font-weight="bold" fill="#803e30">Credit risk</text>
+      <text x="525" y="243" font-size="12" fill="#803e30">may materialise</text>
+      <path d="M498 226 H515" stroke="#c88d7b" stroke-width="2"/>
+    </svg>
+  </div>
+
+  <h3>4. Main forms of credit risk</h3>
+  <div class="l1-grid">
+    <div class="l1-card">
+      <h4>Default risk</h4>
+      <p>The borrower fails to meet a financial obligation as required under the contract.</p>
+    </div>
+    <div class="l1-card">
+      <h4>Concentration risk</h4>
+      <p>Exposure is excessively concentrated in one borrower, group, sector or geographic area.</p>
+    </div>
+    <div class="l1-card">
+      <h4>Counterparty risk</h4>
+      <p>A party to a financial transaction fails to fulfil its contractual obligations.</p>
+    </div>
+    <div class="l1-card">
+      <h4>Country and transfer risk</h4>
+      <p>Political, economic or foreign-exchange restrictions interfere with cross-border repayment.</p>
+    </div>
+  </div>
+
+  <h3>5. Probability and impact: two dimensions of risk</h3>
+  <p>A useful starting point for understanding risk is to consider two questions:</p>
+  <ul>
+    <li>How likely is the adverse event to occur?</li>
+    <li>How serious would the consequences be?</li>
+  </ul>
+  <div class="l1-visual">
+    <h4>Illustrative risk matrix</h4>
+    <table class="l1-table">
+      <thead><tr><th>Likelihood ↓ / Impact →</th><th>Low impact</th><th>Medium impact</th><th>High impact</th></tr></thead>
+      <tbody>
+        <tr><th>High likelihood</th><td>Moderate</td><td>High</td><td>Very high</td></tr>
+        <tr><th>Medium likelihood</th><td>Low</td><td>Moderate</td><td>High</td></tr>
+        <tr><th>Low likelihood</th><td>Low</td><td>Low</td><td>Moderate</td></tr>
+      </tbody>
+    </table>
+    <p class="l1-small">This is an illustrative qualitative matrix, not a universal rating scale. Actual risk assessment requires defined criteria and evidence.</p>
+  </div>
+
+  <h3>6. A practical example from Nepal</h3>
+  <p>Imagine a commercial bank in Nepal providing a NPR 10 million term loan to a food-processing company. The loan is intended to finance machinery and working capital.</p>
+
+  <div class="l1-grid">
+    <div class="l1-card">
+      <div class="l1-small">Loan exposure</div>
+      <div class="l1-metric">NPR 10m</div>
+      <p>Amount disbursed to the borrower.</p>
+    </div>
+    <div class="l1-card">
+      <div class="l1-small">Contractual obligation</div>
+      <div class="l1-metric">Repayment</div>
+      <p>Principal and interest according to schedule.</p>
+    </div>
+    <div class="l1-card">
+      <div class="l1-small">Potential problem</div>
+      <div class="l1-metric">Cash shortfall</div>
+      <p>Insufficient cash to meet debt obligations.</p>
+    </div>
+  </div>
+
+  <p>Suppose the company's major customer delays payment, while the price of raw materials increases. The company may experience a cash shortage even if its accounting statements show a profit.</p>
+
+  <div class="l1-visual">
+    <h4>How a business problem can become a credit problem</h4>
+    <div class="l1-flow">
+      <div class="l1-step">Customer delays payment</div>
+      <div class="l1-arrow">→</div>
+      <div class="l1-step">Cash inflows decline</div>
+      <div class="l1-arrow">→</div>
+      <div class="l1-step">Liquidity weakens</div>
+      <div class="l1-arrow">→</div>
+      <div class="l1-step">Loan repayment is delayed</div>
+    </div>
+    <div class="l1-callout">
+      <strong>Analytical insight:</strong> A profitable company can still face credit problems if cash is not available when debt repayments fall due.
+    </div>
+  </div>
+
+  <h3>7. How lenders assess credit risk</h3>
+  <p>Credit assessment is a structured process. A lender should not rely solely on collateral or the borrower's reputation. It should evaluate the borrower's capacity and willingness to repay.</p>
+
+  <div class="l1-visual">
+    <h4>The credit assessment journey</h4>
+    <div class="l1-flow">
+      <div class="l1-step">Borrower information</div>
+      <div class="l1-arrow">→</div>
+      <div class="l1-step">Business analysis</div>
+      <div class="l1-arrow">→</div>
+      <div class="l1-step">Financial analysis</div>
+    </div>
+    <div style="text-align:center;font-size:1.5rem;color:#66856c">↓</div>
+    <div class="l1-flow">
+      <div class="l1-step">Repayment capacity</div>
+      <div class="l1-arrow">→</div>
+      <div class="l1-step">Risk assessment</div>
+      <div class="l1-arrow">→</div>
+      <div class="l1-step">Credit decision</div>
+    </div>
+    <div style="text-align:center;font-size:1.5rem;color:#66856c">↓</div>
+    <div class="l1-step" style="max-width:330px;margin:auto">Ongoing monitoring and early warning</div>
+  </div>
+
+  <p>As you progress through this course, you will learn how to analyse each of these stages in detail.</p>
+
+  <h3>8. Worked example: estimating potential loss</h3>
+  <p>Consider a simplified example in which a lender has an exposure of NPR 10 million. For illustration, assume:</p>
+  <table class="l1-table">
+    <tbody>
+      <tr><th>Exposure at default (EAD)</th><td>NPR 10,000,000</td></tr>
+      <tr><th>Probability of default (PD)</th><td>5%</td></tr>
+      <tr><th>Loss given default (LGD)</th><td>40%</td></tr>
+    </tbody>
+  </table>
+  <p>Expected loss can be estimated as:</p>
+  <div class="l1-visual">
+    <div class="l1-small">EXPECTED LOSS = EAD × PD × LGD</div>
+    <div class="l1-metric">NPR 200,000</div>
+    <p>NPR 10,000,000 × 5% × 40% = NPR 200,000</p>
+  </div>
+  <p>This simplified calculation illustrates how exposure, likelihood of default and severity of loss interact. It is not a complete regulatory provisioning calculation or a prediction of the actual loss on an individual loan.</p>
+
+  <h3>9. Key concepts to remember</h3>
+  <div class="l1-grid">
+    <div class="l1-card"><h4>PD</h4><p>Probability of Default: likelihood that a borrower defaults over a defined period.</p></div>
+    <div class="l1-card"><h4>LGD</h4><p>Loss Given Default: proportion of exposure expected to be lost if default occurs.</p></div>
+    <div class="l1-card"><h4>EAD</h4><p>Exposure at Default: amount expected to be outstanding when default occurs.</p></div>
+    <div class="l1-card"><h4>Expected Loss</h4><p>A statistical estimate of average credit loss over a defined portfolio or period.</p></div>
+  </div>
+
+  <h3>10. Knowledge check</h3>
+  <p>Choose an answer to each question and reveal the explanation.</p>
+
+  <div class="l1-check">
+    <strong>Question 1. What is credit risk?</strong>
+    <button type="button" onclick="this.nextElementSibling.style.display='block';this.nextElementSibling.innerHTML='Credit risk is the possibility of financial loss because a borrower or counterparty fails to meet its obligations.'">A. The possibility of loss from failure to meet financial obligations</button>
+    <div class="l1-answer"><strong>Explanation:</strong> Credit risk arises when repayment or contractual obligations may not be fulfilled.</div>
+    <button type="button" onclick="this.nextElementSibling.style.display='block';this.nextElementSibling.innerHTML='This describes an interest-rate risk, not the core definition of credit risk.'">B. The possibility that market interest rates will change</button>
+    <div class="l1-answer"><strong>Explanation:</strong> Changes in interest rates are a form of market risk.</div>
+    <button type="button" onclick="this.nextElementSibling.style.display='block';this.nextElementSibling.innerHTML='This describes an operational issue rather than credit risk.'">C. The possibility of employee absence</button>
+    <div class="l1-answer"><strong>Explanation:</strong> Employee absence may create operational challenges but is not the definition of credit risk.</div>
+  </div>
+
+  <div class="l1-check">
+    <strong>Question 2. A company reports a profit but cannot pay its loan instalment because customers have not paid their invoices. What is the most immediate concern?</strong>
+    <button type="button" onclick="this.nextElementSibling.style.display='block';this.nextElementSibling.innerHTML='Correct. The company may lack cash when its debt payment becomes due, creating a liquidity and repayment concern.'">A. Liquidity and repayment capacity</button>
+    <div class="l1-answer"><strong>Explanation:</strong> Profit does not necessarily mean cash is available to make payments on time.</div>
+    <button type="button" onclick="this.nextElementSibling.style.display='block';this.nextElementSibling.innerHTML='A higher accounting profit would not resolve the immediate cash collection problem.'">B. The company's brand recognition</button>
+    <div class="l1-answer"><strong>Explanation:</strong> Brand recognition does not directly resolve the immediate cash shortage.</div>
+    <button type="button" onclick="this.nextElementSibling.style.display='block';this.nextElementSibling.innerHTML='Collateral may provide recovery support but does not itself create cash to make the instalment.'">C. The market value of its office furniture</button>
+    <div class="l1-answer"><strong>Explanation:</strong> The value of furniture is not the immediate issue in this scenario.</div>
+  </div>
+
+  <div class="l1-check">
+    <strong>Question 3. If exposure is NPR 10 million, PD is 5% and LGD is 40%, what is expected loss under the simplified formula?</strong>
+    <button type="button" onclick="this.nextElementSibling.style.display='block';this.nextElementSibling.innerHTML='Correct. NPR 10,000,000 × 0.05 × 0.40 = NPR 200,000.'">A. NPR 200,000</button>
+    <div class="l1-answer"><strong>Explanation:</strong> The expected loss is NPR 200,000.</div>
+    <button type="button" onclick="this.nextElementSibling.style.display='block';this.nextElementSibling.innerHTML='NPR 500,000 is the exposure multiplied by PD, without applying LGD.'">B. NPR 500,000</button>
+    <div class="l1-answer"><strong>Explanation:</strong> This omits the loss severity factor of 40%.</div>
+    <button type="button" onclick="this.nextElementSibling.style.display='block';this.nextElementSibling.innerHTML='NPR 4 million is the loss amount if the entire exposure were lost at a 40% LGD, without applying PD.'">C. NPR 4,000,000</button>
+    <div class="l1-answer"><strong>Explanation:</strong> This is the loss given default amount, not expected loss.</div>
+  </div>
+
+  <h3>11. Practical exercise</h3>
+  <div class="l1-card">
+    <h4>Your assignment: Assess a borrower</h4>
+    <p>A small manufacturing company seeks a NPR 5 million loan from a bank in Nepal. Its sales have increased, but its largest customer accounts for 65% of total revenue. The company also has delayed receivables and rising raw material costs.</p>
+    <p>Write a short assessment addressing:</p>
+    <ol>
+      <li>Identify three potential sources of credit risk.</li>
+      <li>Explain how customer concentration may affect repayment.</li>
+      <li>Identify two financial or operational indicators the lender should investigate.</li>
+      <li>Suggest two measures the lender could use to monitor the borrower.</li>
+    </ol>
+    <p><strong>Learning objective:</strong> Distinguish a borrower's business risks from the resulting credit risks.</p>
+  </div>
+
+  <h3>12. Lesson summary</h3>
+  <div class="l1-hero">
+    <div class="l1-kicker">REMEMBER</div>
+    <h3>Credit creates opportunity. Credit risk creates uncertainty.</h3>
+    <p>Credit supports economic activity, but lending depends on future repayment. A sound credit assessment examines the borrower's business, financial condition, cash flow, repayment capacity and willingness to meet obligations.</p>
+    <p><strong>Core principle:</strong> The primary source of loan repayment should normally be the borrower's sustainable cash flow—not an assumption that collateral will always cover the exposure.</p>
+  </div>
+
+  <div class="l1-callout">
+    <strong>Next lesson:</strong> Borrowers and the Credit Assessment Process — understand the different types of borrowers and how a credit analyst begins an assessment.
+  </div>
+</section>
+
 
         <section class="course-section" id="lesson2">
           <div class="lesson-label">Beginner · Lesson 02</div>
