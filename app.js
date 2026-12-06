@@ -37,17 +37,42 @@ const quiz=document.getElementById('quiz-submit');if(quiz)quiz.addEventListener(
   }
 })();
 
-/* Giscus uses GitHub Discussions; values are supplied after repository setup. */
-(function comments(){
-  const host=document.querySelector('[data-comments]'); if(!host)return;
-  const cfg=window.MUNAL_CONFIG||{};
-  if(!cfg.giscusRepo||!cfg.giscusRepoId||!cfg.giscusCategory||!cfg.giscusCategoryId)return;
-  const script=document.createElement('script'); script.src='https://giscus.app/client.js';
-  script.setAttribute('data-repo',cfg.giscusRepo); script.setAttribute('data-repo-id',cfg.giscusRepoId);
-  script.setAttribute('data-category',cfg.giscusCategory); script.setAttribute('data-category-id',cfg.giscusCategoryId);
-  script.setAttribute('data-mapping','pathname'); script.setAttribute('data-strict','0');
-  script.setAttribute('data-reactions-enabled','1'); script.setAttribute('data-emit-metadata','0');
-  script.setAttribute('data-input-position','top'); script.setAttribute('data-theme','light');
-  script.setAttribute('data-lang','en'); script.crossOrigin='anonymous'; script.async=true; host.appendChild(script);
-  const note=document.querySelector('[data-comments-setup]'); if(note)note.remove();
+/* Munal Mind Giscus comments */
+(function comments() {
+  const host = document.querySelector('[data-comments]');
+  if (!host) return;
+
+  const cfg = window.MUNAL_CONFIG || {};
+
+  if (!cfg.giscusRepo || !cfg.giscusRepoId ||
+      !cfg.giscusCategory || !cfg.giscusCategoryId) {
+    console.error('Giscus configuration is incomplete.');
+    return;
+  }
+
+  const script = document.createElement('script');
+  script.src = 'https://giscus.app/client.js';
+  script.async = true;
+  script.crossOrigin = 'anonymous';
+
+  script.setAttribute('data-repo', cfg.giscusRepo);
+  script.setAttribute('data-repo-id', cfg.giscusRepoId);
+  script.setAttribute('data-category', cfg.giscusCategory);
+  script.setAttribute('data-category-id', cfg.giscusCategoryId);
+  script.setAttribute('data-mapping', 'pathname');
+  script.setAttribute('data-strict', '0');
+  script.setAttribute('data-reactions-enabled', '1');
+  script.setAttribute('data-emit-metadata', '0');
+  script.setAttribute('data-input-position', 'bottom');
+  script.setAttribute('data-theme', 'light');
+  script.setAttribute('data-lang', 'en');
+
+  script.onerror = function () {
+    host.textContent = 'Comments could not load. Please try again later.';
+  };
+
+  host.appendChild(script);
+
+  const note = document.querySelector('[data-comments-setup]');
+  if (note) note.remove();
 })();
