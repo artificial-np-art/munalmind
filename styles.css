@@ -1082,3 +1082,12 @@ header {
     transition-duration: .01ms !important;
   }
 }
+/* =================================
+   UNIFIED WEBSITE TYPOGRAPHY
+================================= */
+
+html,
+body,
+body *:not(svg):not(path):not(i) {
+    font-family: Georgia, "Times New Roman", serif !important;
+}
