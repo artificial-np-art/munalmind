@@ -1125,3 +1125,67 @@ body *:not(svg):not(path):not(i) {
 .site-footer h4 {
     font-size: 21px !important;
 }
+
+/* =========================================
+   HEADER AND FOOTER — LARGER TYPOGRAPHY
+========================================= */
+
+/* Top information bar */
+.topbar,
+.topbar span {
+    font-size: 15px !important;
+    line-height: 1.6;
+}
+
+/* Main navigation */
+header .links a {
+    font-size: 18px !important;
+}
+
+/* Brand name */
+header .brand > span,
+.footer .brand > span {
+    font-size: 27px !important;
+}
+
+/* Brand tagline */
+.brand small {
+    font-size: 12px !important;
+    letter-spacing: 1.2px;
+}
+
+/* Start learning button */
+header .nav-cta {
+    font-size: 17px !important;
+}
+
+/* Footer description */
+.footer p {
+    font-size: 17px !important;
+    line-height: 1.8;
+}
+
+/* Footer navigation links */
+.footer .footer-links a {
+    font-size: 17px !important;
+    line-height: 1.9;
+}
+
+/* Footer bottom information */
+.footer .footer-bottom,
+.footer .footer-bottom span {
+    font-size: 14px !important;
+    line-height: 1.7;
+}
+
+/* Mobile adjustments */
+@media (max-width: 700px) {
+    header .links a {
+        font-size: 17px !important;
+    }
+
+    .footer p,
+    .footer .footer-links a {
+        font-size: 16px !important;
+    }
+}
