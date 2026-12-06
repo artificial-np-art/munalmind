@@ -1,0 +1,1561 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A comprehensive and practical learning centre on credit rating, methodologies, financial analysis, rating processes and credit risk.">
+<meta name="theme-color" content="#102b2b">
+<title>Credit Rating Learning Centre | Munal Mind</title>
+
+<link rel="icon" href="Logo.png">
+<link rel="stylesheet" href="styles.css">
+
+<style>
+:root {
+  --cr-green:#102f2b;
+  --cr-green2:#1d4940;
+  --cr-lime:#c5d78b;
+  --cr-cream:#f6f5ee;
+  --cr-paper:#fffefa;
+  --cr-ink:#202d29;
+  --cr-muted:#687771;
+  --cr-line:#dfe5dc;
+  --cr-soft:#edf2eb;
+  --cr-blue:#eaf0f4;
+}
+
+* {box-sizing:border-box}
+
+body {
+  font-family:Cambria,Georgia,serif;
+  color:var(--cr-ink);
+  background:#fff;
+  margin:0;
+}
+
+a {color:inherit}
+
+.cr-wrap {
+  width:min(1160px,92%);
+  margin:auto;
+}
+
+.cr-topline {
+  background:var(--cr-green);
+  color:#dbe6dc;
+  padding:9px 0;
+  font-size:13px;
+}
+
+.cr-topline .cr-wrap {
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.cr-header {
+  background:#fff;
+  border-bottom:1px solid var(--cr-line);
+}
+
+.cr-nav {
+  min-height:78px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:25px;
+}
+
+.cr-brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  text-decoration:none;
+  font-size:23px;
+  font-weight:bold;
+  color:var(--cr-green);
+}
+
+.cr-brand img {
+  width:43px;
+  height:43px;
+  object-fit:contain;
+}
+
+.cr-brand small {
+  display:block;
+  font-size:10px;
+  letter-spacing:1.5px;
+  font-weight:normal;
+  color:var(--cr-muted);
+  margin-top:3px;
+}
+
+.cr-links {
+  display:flex;
+  align-items:center;
+  gap:23px;
+  flex-wrap:wrap;
+  font-size:15px;
+}
+
+.cr-links a {
+  text-decoration:none;
+}
+
+.cr-links a:hover {
+  color:#6c873e;
+}
+
+.cr-nav-button {
+  text-decoration:none;
+  background:var(--cr-green);
+  color:#fff;
+  padding:11px 17px;
+  border-radius:7px;
+  font-size:14px;
+}
+
+.cr-hero {
+  background:var(--cr-green);
+  color:white;
+  padding:75px 0 70px;
+  position:relative;
+  overflow:hidden;
+}
+
+.cr-hero::after {
+  content:"";
+  position:absolute;
+  width:420px;
+  height:420px;
+  border:1px solid #ffffff18;
+  border-radius:50%;
+  right:-100px;
+  top:-190px;
+  box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff05;
+}
+
+.cr-hero-grid {
+  display:grid;
+  grid-template-columns:1.3fr .7fr;
+  align-items:center;
+  gap:50px;
+  position:relative;
+  z-index:1;
+}
+
+.cr-eyebrow {
+  color:var(--cr-lime);
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-size:12px;
+  font-weight:bold;
+}
+
+.cr-hero h1 {
+  font-size:clamp(38px,5vw,60px);
+  line-height:1.08;
+  margin:18px 0;
+  max-width:720px;
+}
+
+.cr-hero h1 em {
+  color:var(--cr-lime);
+  font-style:normal;
+}
+
+.cr-hero p {
+  color:#d4e0d9;
+  font-size:18px;
+  line-height:1.7;
+  max-width:690px;
+}
+
+.cr-actions {
+  display:flex;
+  gap:13px;
+  flex-wrap:wrap;
+  margin-top:27px;
+}
+
+.cr-button {
+  display:inline-block;
+  text-decoration:none;
+  border-radius:7px;
+  padding:14px 22px;
+  font-size:16px;
+  font-weight:bold;
+}
+
+.cr-button-light {
+  background:var(--cr-lime);
+  color:var(--cr-green);
+}
+
+.cr-button-outline {
+  border:1px solid #ffffff80;
+  color:white;
+}
+
+.cr-hero-note {
+  color:#b8c9c0;
+  font-size:13px;
+  margin-top:22px;
+}
+
+.cr-illustration {
+  background:#ffffff0b;
+  border:1px solid #ffffff20;
+  border-radius:18px;
+  padding:18px;
+}
+
+.cr-illustration svg {
+  display:block;
+  width:100%;
+  height:auto;
+}
+
+.cr-section {
+  padding:68px 0;
+}
+
+.cr-section-soft {
+  background:var(--cr-cream);
+}
+
+.cr-section-dark {
+  background:var(--cr-green);
+  color:#fff;
+}
+
+.cr-section-heading {
+  max-width:760px;
+  margin-bottom:32px;
+}
+
+.cr-kicker {
+  color:#728d4b;
+  text-transform:uppercase;
+  letter-spacing:1.7px;
+  font-size:12px;
+  font-weight:bold;
+}
+
+.cr-section h2 {
+  font-size:clamp(28px,3.5vw,39px);
+  line-height:1.2;
+  margin:12px 0;
+  color:var(--cr-green);
+}
+
+.cr-section-dark h2 {
+  color:#fff;
+}
+
+.cr-section-heading p {
+  color:var(--cr-muted);
+  font-size:17px;
+  line-height:1.7;
+}
+
+.cr-section-dark .cr-section-heading p {
+  color:#c7d5ce;
+}
+
+.cr-grid-3 {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:19px;
+}
+
+.cr-grid-2 {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:20px;
+}
+
+.cr-card {
+  background:#fff;
+  border:1px solid var(--cr-line);
+  border-radius:12px;
+  padding:25px;
+}
+
+.cr-card h3 {
+  color:var(--cr-green);
+  font-size:22px;
+  margin:9px 0;
+}
+
+.cr-card p {
+  color:var(--cr-muted);
+  line-height:1.7;
+  font-size:16px;
+}
+
+.cr-card-number {
+  color:#78934f;
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:1.5px;
+}
+
+.cr-level {
+  border-top:3px solid var(--cr-green2);
+}
+
+.cr-level:nth-child(2) {
+  border-top-color:#809d55;
+}
+
+.cr-level:nth-child(3) {
+  border-top-color:#8b9caa;
+}
+
+.cr-tag {
+  display:inline-block;
+  background:var(--cr-soft);
+  color:var(--cr-green);
+  padding:5px 9px;
+  border-radius:4px;
+  font-size:12px;
+  margin-bottom:9px;
+}
+
+.cr-flow {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:7px;
+  margin-top:22px;
+}
+
+.cr-flow-box {
+  width:min(600px,100%);
+  padding:14px 20px;
+  border:1px solid var(--cr-line);
+  background:white;
+  text-align:center;
+  border-radius:8px;
+}
+
+.cr-flow-box strong {
+  display:block;
+  color:var(--cr-green);
+  font-size:17px;
+}
+
+.cr-flow-box small {
+  display:block;
+  color:var(--cr-muted);
+  margin-top:4px;
+  font-size:13px;
+}
+
+.cr-flow-arrow {
+  color:#81966c;
+  font-size:21px;
+  line-height:1;
+}
+
+.cr-flow-box.committee {
+  background:var(--cr-green);
+  border-color:var(--cr-green);
+}
+
+.cr-flow-box.committee strong,
+.cr-flow-box.committee small {
+  color:white;
+}
+
+.cr-insight {
+  background:#edf2eb;
+  border-left:4px solid #819b58;
+  padding:19px 22px;
+  margin:22px 0;
+  border-radius:0 8px 8px 0;
+  line-height:1.7;
+}
+
+.cr-insight strong {
+  color:var(--cr-green);
+}
+
+.cr-example {
+  background:#fff;
+  border:1px solid var(--cr-line);
+  border-radius:12px;
+  padding:25px;
+}
+
+.cr-example h3 {
+  color:var(--cr-green);
+  margin-top:0;
+}
+
+.cr-data-table {
+  width:100%;
+  border-collapse:collapse;
+  margin:15px 0;
+  font-size:15px;
+}
+
+.cr-data-table th,
+.cr-data-table td {
+  padding:12px 10px;
+  border-bottom:1px solid var(--cr-line);
+  text-align:left;
+}
+
+.cr-data-table th {
+  color:var(--cr-green);
+  background:var(--cr-soft);
+}
+
+.cr-data-table td:last-child,
+.cr-data-table th:last-child {
+  text-align:right;
+}
+
+.cr-formula {
+  background:var(--cr-green);
+  color:white;
+  border-radius:8px;
+  padding:17px;
+  text-align:center;
+  font-size:21px;
+  margin:14px 0;
+}
+
+.cr-formula small {
+  display:block;
+  color:#cbd8cf;
+  font-size:12px;
+  margin-bottom:7px;
+}
+
+.cr-bar-list {
+  display:grid;
+  gap:15px;
+  margin-top:20px;
+}
+
+.cr-bar-row {
+  display:grid;
+  grid-template-columns:120px 1fr 55px;
+  gap:12px;
+  align-items:center;
+  font-size:14px;
+}
+
+.cr-bar-track {
+  height:12px;
+  background:#e9eee7;
+  border-radius:20px;
+  overflow:hidden;
+}
+
+.cr-bar-fill {
+  height:100%;
+  background:#809b58;
+  border-radius:20px;
+}
+
+.cr-roadmap {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:16px;
+}
+
+.cr-module {
+  display:flex;
+  gap:16px;
+  padding:20px;
+  border:1px solid var(--cr-line);
+  border-radius:10px;
+  background:#fff;
+}
+
+.cr-module-no {
+  min-width:38px;
+  height:38px;
+  display:grid;
+  place-items:center;
+  background:var(--cr-soft);
+  color:var(--cr-green);
+  border-radius:50%;
+  font-weight:bold;
+}
+
+.cr-module h3 {
+  font-size:19px;
+  color:var(--cr-green);
+  margin:3px 0 7px;
+}
+
+.cr-module p {
+  color:var(--cr-muted);
+  font-size:14px;
+  line-height:1.6;
+  margin:0;
+}
+
+.cr-module small {
+  display:block;
+  margin-top:9px;
+  color:#829078;
+  font-size:12px;
+}
+
+.cr-source {
+  display:block;
+  padding:17px 0;
+  border-bottom:1px solid var(--cr-line);
+  text-decoration:none;
+}
+
+.cr-source strong {
+  display:block;
+  color:var(--cr-green);
+  font-size:18px;
+}
+
+.cr-source span {
+  display:block;
+  color:var(--cr-muted);
+  font-size:14px;
+  margin-top:5px;
+  line-height:1.5;
+}
+
+.cr-source:hover strong {
+  color:#718d48;
+}
+
+.cr-global {
+  background:#183d36;
+  border:1px solid #ffffff22;
+  padding:25px;
+  border-radius:12px;
+}
+
+.cr-global h3 {
+  color:var(--cr-lime);
+  font-size:21px;
+}
+
+.cr-global p {
+  color:#d1ded6;
+  line-height:1.7;
+}
+
+.cr-global small {
+  color:#a9bdb2;
+}
+
+.cr-quiz {
+  background:white;
+  color:var(--cr-ink);
+  border-radius:12px;
+  padding:26px;
+}
+
+.cr-quiz h3 {
+  color:var(--cr-green);
+  font-size:22px;
+}
+
+.cr-option {
+  display:block;
+  width:100%;
+  padding:13px 15px;
+  margin:9px 0;
+  text-align:left;
+  border:1px solid var(--cr-line);
+  background:white;
+  border-radius:7px;
+  font-family:inherit;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.cr-option:hover {
+  background:var(--cr-soft);
+}
+
+.cr-option.correct {
+  border-color:#52815c;
+  background:#edf5ed;
+}
+
+.cr-option.incorrect {
+  border-color:#b66b60;
+  background:#f9eeee;
+}
+
+.cr-feedback {
+  margin-top:14px;
+  line-height:1.6;
+  color:var(--cr-green);
+  min-height:25px;
+}
+
+.cr-footer {
+  background:#0b2521;
+  color:#d0ddd5;
+  padding:35px 0;
+}
+
+.cr-footer-inner {
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  flex-wrap:wrap;
+  align-items:center;
+}
+
+.cr-footer a {
+  color:#d0ddd5;
+  text-decoration:none;
+}
+
+.cr-disclaimer {
+  font-size:13px;
+  color:#9eb3a8;
+  line-height:1.6;
+  max-width:650px;
+}
+
+@media(max-width:800px) {
+  .cr-hero-grid,
+  .cr-grid-3,
+  .cr-grid-2 {
+    grid-template-columns:1fr;
+  }
+
+  .cr-illustration {
+    max-width:520px;
+  }
+
+  .cr-links {
+    gap:12px;
+    font-size:14px;
+  }
+
+  .cr-roadmap {
+    grid-template-columns:1fr;
+  }
+}
+
+@media(max-width:560px) {
+  .cr-nav {
+    align-items:flex-start;
+    padding:15px 0;
+    flex-direction:column;
+  }
+
+  .cr-links {
+    gap:15px;
+  }
+
+  .cr-nav-button {
+    display:none;
+  }
+
+  .cr-hero {
+    padding:55px 0;
+  }
+
+  .cr-hero p {
+    font-size:16px;
+  }
+
+  .cr-section {
+    padding:48px 0;
+  }
+
+  .cr-bar-row {
+    grid-template-columns:90px 1fr 45px;
+    font-size:12px;
+  }
+
+  .cr-data-table {
+    font-size:13px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="cr-topline">
+  <div class="cr-wrap">
+    <span>MUNAL MIND · LEARNING CENTRE</span>
+    <span>Professional knowledge · Practical understanding · Independent thinking</span>
+  </div>
+</div>
+
+<header class="cr-header">
+  <div class="cr-wrap cr-nav">
+
+    <a href="index.html" class="cr-brand">
+      <img src="Logo.png" alt="Munal Mind">
+      <span>
+        Munal Mind
+        <small>QUESTION. LEARN. UNDERSTAND.</small>
+      </span>
+    </a>
+
+    <nav class="cr-links">
+      <a href="index.html">Home</a>
+      <a href="risk-journal.html">The Journal</a>
+      <a href="credit-risk.html">Credit Risk</a>
+      <a href="practice.html">Practice</a>
+      <a href="about.html">About</a>
+    </nav>
+
+    <a class="cr-nav-button" href="#curriculum">Explore curriculum ↗</a>
+
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="cr-hero">
+  <div class="cr-wrap cr-hero-grid">
+
+    <div>
+      <div class="cr-eyebrow">Munal Mind · Professional Learning Series</div>
+
+      <h1>
+        Understanding
+        <em>Credit Rating.</em>
+      </h1>
+
+      <p>
+        From the fundamentals of creditworthiness to the complexities
+        of rating methodologies, financial analysis, rating decisions
+        and regulatory oversight.
+      </p>
+
+      <p>
+        A structured learning resource for students, bankers,
+        analysts, investors, researchers and regulators.
+      </p>
+
+      <div class="cr-actions">
+        <a href="#introduction" class="cr-button cr-button-light">
+          Begin learning →
+        </a>
+
+        <a href="#curriculum" class="cr-button cr-button-outline">
+          View the curriculum
+        </a>
+      </div>
+
+      <div class="cr-hero-note">
+        Beginner-friendly explanations · Professional analytical depth
+      </div>
+    </div>
+
+    <!-- Original SVG illustration -->
+    <div class="cr-illustration">
+      <svg viewBox="0 0 440 330" role="img" aria-label="Illustration of a credit analyst examining financial information">
+        <rect x="18" y="15" width="404" height="300" rx="15" fill="#ffffff" opacity=".06"/>
+        <path d="M38 265 H400" stroke="#b8cba9" stroke-width="1" opacity=".45"/>
+
+        <rect x="48" y="42" width="150" height="195" rx="8" fill="#f6f5ee"/>
+        <rect x="63" y="60" width="120" height="13" rx="3" fill="#244b3f"/>
+        <rect x="63" y="88" width="85" height="6" rx="3" fill="#aab9a7"/>
+        <rect x="63" y="103" width="105" height="6" rx="3" fill="#aab9a7"/>
+        <rect x="63" y="128" width="110" height="48" rx="4" fill="#e5eadf"/>
+        <path d="M73 162 L91 148 L111 155 L132 137 L160 145" fill="none" stroke="#66884c" stroke-width="3"/>
+        <rect x="63" y="190" width="42" height="6" rx="3" fill="#aab9a7"/>
+        <rect x="113" y="190" width="55" height="6" rx="3" fill="#aab9a7"/>
+        <rect x="63" y="205" width="105" height="6" rx="3" fill="#aab9a7"/>
+
+        <rect x="230" y="50" width="160" height="125" rx="9" fill="#f6f5ee"/>
+        <text x="248" y="75" fill="#244b3f" font-size="12" font-family="Cambria" font-weight="bold">CREDIT PROFILE</text>
+        <circle cx="270" cy="119" r="25" fill="none" stroke="#dce4d8" stroke-width="8"/>
+        <path d="M270 94 A25 25 0 1 1 246 126" fill="none" stroke="#91a96c" stroke-width="8" stroke-linecap="round"/>
+        <text x="310" y="115" fill="#244b3f" font-size="12" font-family="Cambria">Risk analysis</text>
+        <text x="310" y="132" fill="#66776c" font-size="10" font-family="Cambria">Cash flow</text>
+        <text x="310" y="147" fill="#66776c" font-size="10" font-family="Cambria">Repayment</text>
+
+        <rect x="232" y="193" width="158" height="43" rx="6" fill="#c5d78b"/>
+        <text x="311" y="211" text-anchor="middle" fill="#17382f" font-size="11" font-family="Cambria" font-weight="bold">ANALYTICAL</text>
+        <text x="311" y="225" text-anchor="middle" fill="#17382f" font-size="11" font-family="Cambria" font-weight="bold">JUDGEMENT</text>
+
+        <path d="M200 135 C215 135 215 135 230 135" stroke="#c5d78b" stroke-width="2" fill="none" stroke-dasharray="4 4"/>
+        <circle cx="213" cy="135" r="4" fill="#c5d78b"/>
+
+        <text x="220" y="285" text-anchor="middle" fill="#c5d78b" font-size="12" font-family="Cambria" letter-spacing="2">UNDERSTAND · ANALYSE · DECIDE</text>
+      </svg>
+    </div>
+
+  </div>
+</section>
+
+<!-- COURSE INTRODUCTION -->
+<section class="cr-section" id="introduction">
+  <div class="cr-wrap">
+
+    <div class="cr-section-heading">
+      <div class="cr-kicker">01 · Start with the fundamentals</div>
+      <h2>What exactly is a credit rating?</h2>
+      <p>
+        A credit rating is an independent opinion about the relative
+        credit risk of an issuer or a particular debt obligation.
+        It helps users understand the likelihood of timely payment
+        of financial obligations.
+      </p>
+    </div>
+
+    <div class="cr-grid-2">
+
+      <div class="cr-card">
+        <div class="cr-card-number">THE BASIC IDEA</div>
+        <h3>Can the borrower repay?</h3>
+        <p>
+          Imagine lending money to a business. Before lending,
+          you would want to understand whether the business can
+          generate enough cash to repay the principal and interest
+          on time.
+        </p>
+        <p>
+          Credit rating applies a structured analytical process
+          to this question.
+        </p>
+      </div>
+
+      <div class="cr-card">
+        <div class="cr-card-number">THE PROFESSIONAL VIEW</div>
+        <h3>More than a financial ratio</h3>
+        <p>
+          Credit assessment considers business conditions,
+          industry risks, management, financial performance,
+          cash-flow projections, debt structure, liquidity and
+          other relevant factors.
+        </p>
+        <p>
+          A rating is ultimately an analytical opinion, not
+          a mathematical guarantee.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="cr-insight">
+      <strong>Important distinction:</strong>
+      A credit rating is not a guarantee of repayment, an audit
+      opinion, a recommendation to invest or a guarantee against
+      default. It is an opinion based on information, methodology
+      and judgement at a particular point in time.
+    </div>
+
+  </div>
+</section>
+
+<!-- THREE LEARNING LEVELS -->
+<section class="cr-section cr-section-soft">
+  <div class="cr-wrap">
+
+    <div class="cr-section-heading">
+      <div class="cr-kicker">02 · A layered learning approach</div>
+      <h2>Understand simply. Analyse deeply. Apply professionally.</h2>
+      <p>
+        Each subject will be developed at three levels, allowing
+        learners with different backgrounds to use the same resource.
+      </p>
+    </div>
+
+    <div class="cr-grid-3">
+
+      <div class="cr-card cr-level">
+        <span class="cr-tag">Level 1 · Foundation</span>
+        <h3>Understand the concept</h3>
+        <p>
+          Plain-language explanations, illustrations, everyday
+          examples, terminology and basic financial concepts.
+        </p>
+        <p><strong>Suitable for:</strong> +2 and undergraduate students.</p>
+      </div>
+
+      <div class="cr-card cr-level">
+        <span class="cr-tag">Level 2 · Analytical</span>
+        <h3>Understand the assessment</h3>
+        <p>
+          Financial ratios, business risk, industry analysis,
+          methodology, calculations and interpretation.
+        </p>
+        <p><strong>Suitable for:</strong> Students, bankers and analysts.</p>
+      </div>
+
+      <div class="cr-card cr-level">
+        <span class="cr-tag">Level 3 · Professional</span>
+        <h3>Understand the judgement</h3>
+        <p>
+          Analytical adjustments, limitations, rating committee
+          considerations, governance, surveillance and regulation.
+        </p>
+        <p><strong>Suitable for:</strong> Senior professionals and regulators.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- RATING PROCESS -->
+<section class="cr-section" id="rating-process">
+  <div class="cr-wrap">
+
+    <div class="cr-section-heading">
+      <div class="cr-kicker">03 · The rating journey</div>
+      <h2>How does a credit rating happen?</h2>
+      <p>
+        A rating is not simply calculated from a company's balance
+        sheet. It involves information gathering, analysis,
+        professional judgement, committee review and ongoing monitoring.
+      </p>
+    </div>
+
+    <div class="cr-flow">
+
+      <div class="cr-flow-box">
+        <strong>1. Engagement and mandate</strong>
+        <small>Understanding the entity, instrument and scope of assessment</small>
+      </div>
+
+      <div class="cr-flow-arrow">↓</div>
+
+      <div class="cr-flow-box">
+        <strong>2. Information collection</strong>
+        <small>Financial statements, business information, debt details and discussions</small>
+      </div>
+
+      <div class="cr-flow-arrow">↓</div>
+
+      <div class="cr-flow-box">
+        <strong>3. Business and industry analysis</strong>
+        <small>Industry conditions, competition, operating performance and management</small>
+      </div>
+
+      <div class="cr-flow-arrow">↓</div>
+
+      <div class="cr-flow-box">
+        <strong>4. Financial risk analysis</strong>
+        <small>Leverage, profitability, liquidity, cash flow and repayment capacity</small>
+      </div>
+
+      <div class="cr-flow-arrow">↓</div>
+
+      <div class="cr-flow-box committee">
+        <strong>5. Rating committee</strong>
+        <small>Evaluation of evidence, risks, assumptions and analytical recommendation</small>
+      </div>
+
+      <div class="cr-flow-arrow">↓</div>
+
+      <div class="cr-flow-box">
+        <strong>6. Rating communication and publication</strong>
+        <small>Communication, acceptance-related procedures and disclosure as applicable</small>
+      </div>
+
+      <div class="cr-flow-arrow">↓</div>
+
+      <div class="cr-flow-box">
+        <strong>7. Surveillance and review</strong>
+        <small>Monitoring changes in credit quality and taking rating action when warranted</small>
+      </div>
+
+    </div>
+
+    <div class="cr-insight">
+      <strong>Professional note:</strong>
+      The exact process, timelines, disclosure requirements and
+      treatment of non-cooperation depend on applicable regulation
+      and each agency's published policies. This flowchart is a
+      simplified educational representation, not a universal
+      procedural rule.
+    </div>
+
+  </div>
+</section>
+
+<!-- NUMERICAL EXAMPLE -->
+<section class="cr-section cr-section-soft" id="numerical-example">
+  <div class="cr-wrap">
+
+    <div class="cr-section-heading">
+      <div class="cr-kicker">04 · Learn through numbers</div>
+      <h2>Can a profitable company still be risky?</h2>
+      <p>
+        Yes. Profitability alone does not establish repayment capacity.
+        Consider this illustrative manufacturing company.
+      </p>
+    </div>
+
+    <div class="cr-grid-2">
+
+      <div class="cr-example">
+        <h3>Himalayan Manufacturing Ltd.</h3>
+        <p style="color:var(--cr-muted)">
+          Illustrative annual financial information
+        </p>
+
+        <table class="cr-data-table">
+          <tr><th>Financial item</th><th>Amount</th></tr>
+          <tr><td>Revenue</td><td>Rs. 500m</td></tr>
+          <tr><td>EBITDA</td><td>Rs. 80m</td></tr>
+          <tr><td>Total debt</td><td>Rs. 240m</td></tr>
+          <tr><td>Annual interest</td><td>Rs. 30m</td></tr>
+          <tr><td>Depreciation</td><td>Rs. 20m</td></tr>
+        </table>
+
+        <p>
+          EBITDA represents earnings before interest, tax,
+          depreciation and amortisation. It is a useful operating
+          performance indicator, but it is not the same as cash
+          available for debt repayment.
+        </p>
+      </div>
+
+      <div class="cr-example">
+        <h3>Let's calculate</h3>
+
+        <div class="cr-formula">
+          <small>Interest coverage</small>
+          EBITDA ÷ Interest
+          <br>
+          80 ÷ 30 = 2.67x
+        </div>
+
+        <div class="cr-formula">
+          <small>Debt / EBITDA</small>
+          Total Debt ÷ EBITDA
+          <br>
+          240 ÷ 80 = 3.00x
+        </div>
+
+        <p>
+          The company has EBITDA equal to 2.67 times its annual
+          interest expense, while total debt equals three times
+          its annual EBITDA.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="cr-insight">
+      <strong>What is still missing?</strong>
+      We have not yet considered principal repayments, taxes,
+      capital expenditure, working-capital requirements, cash
+      balances or the timing of cash flows. A professional
+      assessment would examine these before reaching a conclusion.
+    </div>
+
+  </div>
+</section>
+
+<!-- SCENARIO ANALYSIS -->
+<section class="cr-section" id="scenario">
+  <div class="cr-wrap">
+
+    <div class="cr-section-heading">
+      <div class="cr-kicker">05 · Scenario analysis</div>
+      <h2>What happens when business conditions change?</h2>
+      <p>
+        Credit risk is forward-looking. Analysts must consider
+        what could happen to a borrower under changing economic
+        and business conditions.
+      </p>
+    </div>
+
+    <div class="cr-example">
+
+      <h3>Illustrative interest coverage sensitivity</h3>
+
+      <p>
+        Assume the company's EBITDA falls while annual interest
+        remains unchanged at Rs. 30 million.
+      </p>
+
+      <div class="cr-bar-list">
+
+        <div class="cr-bar-row">
+          <span>Base case</span>
+          <div class="cr-bar-track">
+            <div class="cr-bar-fill" style="width:89%"></div>
+          </div>
+          <strong>2.67x</strong>
+        </div>
+
+        <div class="cr-bar-row">
+          <span>EBITDA -20%</span>
+          <div class="cr-bar-track">
+            <div class="cr-bar-fill" style="width:71%"></div>
+          </div>
+          <strong>2.13x</strong>
+        </div>
+
+        <div class="cr-bar-row">
+          <span>EBITDA -40%</span>
+          <div class="cr-bar-track">
+            <div class="cr-bar-fill" style="width:53%"></div>
+          </div>
+          <strong>1.60x</strong>
+        </div>
+
+        <div class="cr-bar-row">
+          <span>EBITDA -60%</span>
+          <div class="cr-bar-track">
+            <div class="cr-bar-fill" style="width:36%"></div>
+          </div>
+          <strong>1.07x</strong>
+        </div>
+
+      </div>
+
+      <p style="font-size:13px;color:var(--cr-muted);margin-top:18px">
+        The bar lengths are illustrative. Ratios are calculated
+        using EBITDA of Rs. 80m, 64m, 48m and 32m respectively,
+        divided by interest expense of Rs. 30m.
+      </p>
+
+    </div>
+
+    <div class="cr-grid-3" style="margin-top:20px">
+
+      <div class="cr-card">
+        <h3>Macroeconomic shock</h3>
+        <p>
+          Higher interest rates, inflation, exchange-rate changes
+          or weaker demand may affect borrower cash flows.
+        </p>
+      </div>
+
+      <div class="cr-card">
+        <h3>Industry shock</h3>
+        <p>
+          New competition, input shortages, regulatory changes
+          or falling product prices may weaken business performance.
+        </p>
+      </div>
+
+      <div class="cr-card">
+        <h3>Company-specific shock</h3>
+        <p>
+          Project delays, customer concentration, poor governance
+          or cost overruns may affect repayment capacity.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- GLOBAL AND NEPAL CONTEXT -->
+<section class="cr-section cr-section-dark" id="global-context">
+  <div class="cr-wrap">
+
+    <div class="cr-section-heading">
+      <div class="cr-kicker" style="color:var(--cr-lime)">
+        06 · Beyond the textbook
+      </div>
+
+      <h2>Credit rating in a changing world</h2>
+
+      <p>
+        Credit risk does not exist in isolation. Global financial
+        conditions, domestic economic developments, industry
+        disruption and regulatory changes influence credit quality.
+      </p>
+    </div>
+
+    <div class="cr-grid-3">
+
+      <div class="cr-global">
+        <h3>Global credit environment</h3>
+        <p>
+          Examine interest-rate cycles, sovereign borrowing,
+          refinancing risks, global liquidity, trade conditions
+          and geopolitical developments.
+        </p>
+        <small>Global perspective · Updated through dated case studies</small>
+      </div>
+
+      <div class="cr-global">
+        <h3>Technology and emerging risks</h3>
+        <p>
+          Explore artificial intelligence financing, digital
+          disruption, cyber risk, infrastructure investment
+          and changing business models.
+        </p>
+        <small>Emerging credit risks</small>
+      </div>
+
+      <div class="cr-global">
+        <h3>Nepalese credit landscape</h3>
+        <p>
+          Understand banking-sector conditions, hydropower,
+          manufacturing, construction, tourism, microfinance,
+          capital markets and domestic regulation.
+        </p>
+        <small>Nepal-specific analysis</small>
+      </div>
+
+    </div>
+
+    <div class="cr-insight" style="background:#24483e;border-color:var(--cr-lime);color:#fff">
+      <strong style="color:var(--cr-lime)">How we will use current developments</strong>
+      <br>
+      Each current-affairs case study will identify its publication
+      date, source, relevant credit-risk transmission channels
+      and possible implications for different borrower sectors.
+      We will distinguish reported facts from analytical opinion.
+    </div>
+
+  </div>
+</section>
+
+<!-- CURRICULUM -->
+<section class="cr-section" id="curriculum">
+  <div class="cr-wrap">
+
+    <div class="cr-section-heading">
+      <div class="cr-kicker">07 · The learning programme</div>
+      <h2>A structured journey through credit rating</h2>
+      <p>
+        The programme will progress from basic concepts to advanced
+        analytical and professional applications. Each module will
+        contain detailed lessons, visual explanations, numerical
+        examples and practical exercises.
+      </p>
+    </div>
+
+    <div class="cr-roadmap">
+
+      <div class="cr-module">
+        <div class="cr-module-no">01</div>
+        <div>
+          <h3>Foundations of Credit Rating</h3>
+          <p>Meaning, purpose, history, users, credit risk, rating products and rating scales.</p>
+          <small>Foundation level</small>
+        </div>
+      </div>
+
+      <div class="cr-module">
+        <div class="cr-module-no">02</div>
+        <div>
+          <h3>Rating Methodologies</h3>
+          <p>Analytical frameworks, quantitative and qualitative factors, methodology and judgement.</p>
+          <small>Foundation to intermediate</small>
+        </div>
+      </div>
+
+      <div class="cr-module">
+        <div class="cr-module-no">03</div>
+        <div>
+          <h3>Business Risk Assessment</h3>
+          <p>Industry risk, competitive position, operating performance, management and governance.</p>
+          <small>Intermediate</small>
+        </div>
+      </div>
+
+      <div class="cr-module">
+        <div class="cr-module-no">04</div>
+        <div>
+          <h3>Financial Risk Assessment</h3>
+          <p>Financial statements, leverage, coverage, liquidity, profitability and cash-flow analysis.</p>
+          <small>Intermediate to advanced</small>
+        </div>
+      </div>
+
+      <div class="cr-module">
+        <div class="cr-module-no">05</div>
+        <div>
+          <h3>Financial Forecasting and Stress Testing</h3>
+          <p>Projections, assumptions, sensitivity analysis, scenario planning and debt-service assessment.</p>
+          <small>Advanced</small>
+        </div>
+      </div>
+
+      <div class="cr-module">
+        <div class="cr-module-no">06</div>
+        <div>
+          <h3>Issuer and Instrument Ratings</h3>
+          <p>Issuer ratings, issue ratings, secured and unsecured debt, bank loans and structural subordination.</p>
+          <small>Intermediate to advanced</small>
+        </div>
+      </div>
+
+      <div class="cr-module">
+        <div class="cr-module-no">07</div>
+        <div>
+          <h3>Sector-Specific Credit Rating</h3>
+          <p>Banks, financial institutions, hydropower, manufacturing, insurance, construction and services.</p>
+          <small>Professional application</small>
+        </div>
+      </div>
+
+      <div class="cr-module">
+        <div class="cr-module-no">08</div>
+        <div>
+          <h3>Rating Process and Governance</h3>
+          <p>Information requirements, analyst responsibilities, committees, conflicts and independence.</p>
+          <small>Professional application</small>
+        </div>
+      </div>
+
+      <div class="cr-module">
+        <div class="cr-module-no">09</div>
+        <div>
+          <h3>Surveillance and Rating Actions</h3>
+          <p>Monitoring, upgrades, downgrades, reaffirmations, outlooks, watches and withdrawals.</p>
+          <small>Professional application</small>
+        </div>
+      </div>
+
+      <div class="cr-module">
+        <div class="cr-module-no">10</div>
+        <div>
+          <h3>Regulation and Global Practices</h3>
+          <p>SEBON, Nepalese regulation, international frameworks, transparency and regulatory oversight.</p>
+          <small>Professional and regulatory reference</small>
+        </div>
+      </div>
+
+      <div class="cr-module">
+        <div class="cr-module-no">11</div>
+        <div>
+          <h3>Default, Recovery and Rating Performance</h3>
+          <p>Default recognition, probability of default, loss given default, recovery and rating migration.</p>
+          <small>Advanced</small>
+        </div>
+      </div>
+
+      <div class="cr-module">
+        <div class="cr-module-no">12</div>
+        <div>
+          <h3>Integrated Rating Simulation</h3>
+          <p>Complete borrower assessment, rating recommendation, committee discussion and rationale writing.</p>
+          <small>Capstone programme</small>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- AGENCY REFERENCES -->
+<section class="cr-section cr-section-soft" id="references">
+  <div class="cr-wrap">
+
+    <div class="cr-section-heading">
+      <div class="cr-kicker">08 · Reference framework</div>
+      <h2>Learn from the Nepalese rating ecosystem</h2>
+      <p>
+        Our educational material will refer to publicly available
+        methodologies, rating definitions, process documents and
+        regulatory publications. The objective is to understand
+        analytical approaches, not reproduce proprietary material.
+      </p>
+    </div>
+
+    <div class="cr-grid-2">
+
+      <div class="cr-card">
+        <div class="cr-card-number">NEPALESE CREDIT RATING AGENCY</div>
+        <h3>ICRA Nepal</h3>
+        <p>
+          Public methodology material discusses future cash
+          generation, industry characteristics, competitive
+          position, operating efficiency, management quality,
+          funding policies and sensitivity scenarios.
+        </p>
+        <a href="https://www.icranepal.com/our-methodology/"
+           target="_blank" rel="noopener">
+          View published methodologies ↗
+        </a>
+      </div>
+
+      <div class="cr-card">
+        <div class="cr-card-number">NEPALESE CREDIT RATING AGENCY</div>
+        <h3>CARE Ratings Nepal</h3>
+        <p>
+          Public material provides examples of issuer and
+          instrument methodologies, rating processes, rating
+          symbols and sector-specific analytical frameworks.
+        </p>
+        <a href="https://www.careratingsnepal.com/rating-methodology"
+           target="_blank" rel="noopener">
+          View published methodologies ↗
+        </a>
+      </div>
+
+      <div class="cr-card">
+        <div class="cr-card-number">NEPALESE CREDIT RATING AGENCY</div>
+        <h3>Infomerics Nepal</h3>
+        <p>
+          Its public resources will be used to study rating
+          methodology, analytical frameworks, sector coverage
+          and rating-related publications.
+        </p>
+        <a href="https://infomericsnepal.com/"
+           target="_blank" rel="noopener">
+          Visit official website ↗
+        </a>
+      </div>
+
+      <div class="cr-card">
+        <div class="cr-card-number">REGULATORY REFERENCE</div>
+        <h3>Securities Board of Nepal</h3>
+        <p>
+          SEBON's published rules and regulatory material will
+          form the reference point for understanding Nepal's
+          credit-rating regulatory framework.
+        </p>
+        <a href="https://www.sebon.gov.np/regulations?page=2"
+           target="_blank" rel="noopener">
+          Explore regulations ↗
+        </a>
+      </div>
+
+    </div>
+
+    <div class="cr-insight">
+      <strong>Methodology comparison:</strong>
+      We will distinguish each agency's published methodology
+      from general analytical principles. Rating symbols and
+      scales are agency-specific and should not automatically
+      be treated as interchangeable.
+    </div>
+
+  </div>
+</section>
+
+<!-- KNOWLEDGE CHECK -->
+<section class="cr-section cr-section-dark" id="knowledge-check">
+  <div class="cr-wrap">
+
+    <div class="cr-section-heading">
+      <div class="cr-kicker" style="color:var(--cr-lime)">09 · Check your understanding</div>
+      <h2>Think like a credit analyst.</h2>
+      <p>
+        A short introductory question. More detailed quizzes,
+        numerical exercises and case assessments will be included
+        throughout the programme.
+      </p>
+    </div>
+
+    <div class="cr-quiz">
+
+      <div class="cr-card-number">QUESTION 01 · CREDIT FUNDAMENTALS</div>
+
+      <h3>
+        A company reports increasing profits, but its operating
+        cash flow is consistently negative. What should a credit
+        analyst do?
+      </h3>
+
+      <button class="cr-option" data-answer="wrong">
+        A. Immediately conclude that the company's credit quality has improved.
+      </button>
+
+      <button class="cr-option" data-answer="correct">
+        B. Investigate working capital, cash conversion, receivables and other cash-flow drivers.
+      </button>
+
+      <button class="cr-option" data-answer="wrong">
+        C. Ignore cash flow because reported profit is increasing.
+      </button>
+
+      <button class="cr-option" data-answer="wrong">
+        D. Automatically assign the lowest rating category.
+      </button>
+
+      <div class="cr-feedback" id="cr-feedback" aria-live="polite"></div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+</main>
+
+<footer class="cr-footer">
+  <div class="cr-wrap cr-footer-inner">
+
+    <div>
+      <a href="index.html" class="cr-brand" style="color:#fff">
+        <img src="Logo.png" alt="">
+        <span>
+          Munal Mind
+          <small style="color:#a8bdb0">QUESTION. LEARN. UNDERSTAND.</small>
+        </span>
+      </a>
+
+      <p class="cr-disclaimer">
+        Educational and research resource. The material is intended
+        to support understanding and professional learning. It does
+        not constitute a credit rating, investment recommendation,
+        lending decision or legal opinion.
+      </p>
+    </div>
+
+    <div>
+      <a href="index.html">Home</a> ·
+      <a href="credit-risk.html">Credit Risk</a> ·
+      <a href="risk-journal.html">The Risk Journal</a>
+    </div>
+
+    <div class="cr-disclaimer">
+      © <span id="cr-year"></span> Munal Mind
+    </div>
+
+  </div>
+</footer>
+
+<script>
+document.getElementById("cr-year").textContent = new Date().getFullYear();
+
+const crOptions = document.querySelectorAll(".cr-option");
+const crFeedback = document.getElementById("cr-feedback");
+
+crOptions.forEach(function(option) {
+  option.addEventListener("click", function() {
+
+    crOptions.forEach(function(item) {
+      item.classList.remove("correct", "incorrect");
+      item.disabled = true;
+    });
+
+    if (option.dataset.answer === "correct") {
+      option.classList.add("correct");
+      crFeedback.textContent =
+        "Correct. Profit does not always translate into cash. The analyst should investigate working-capital movements, receivables, inventory, payables and cash conversion.";
+    } else {
+      option.classList.add("incorrect");
+      crOptions.forEach(function(item) {
+        if (item.dataset.answer === "correct") {
+          item.classList.add("correct");
+        }
+      });
+      crFeedback.textContent =
+        "Not quite. The correct approach is to investigate why reported profits are not converting into operating cash flow. This may reveal important liquidity and repayment risks.";
+    }
+
+  });
+});
+</script>
+
+</body>
+</html>
