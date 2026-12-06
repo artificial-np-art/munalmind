@@ -1091,3 +1091,37 @@ body,
 body *:not(svg):not(path):not(i) {
     font-family: Georgia, "Times New Roman", serif !important;
 }
+/* =================================
+   HEADER AND FOOTER TYPOGRAPHY
+================================= */
+
+/* Main navigation */
+.site-header,
+.site-header a,
+.site-header nav,
+.site-header nav a {
+    font-size: 17px !important;
+}
+
+/* Brand name */
+.site-logo,
+.site-brand,
+.site-header .logo {
+    font-size: 25px !important;
+}
+
+/* Footer text and links */
+.site-footer,
+.site-footer p,
+.site-footer a,
+.site-footer li {
+    font-size: 16px !important;
+    line-height: 1.7;
+}
+
+/* Footer headings */
+.site-footer h2,
+.site-footer h3,
+.site-footer h4 {
+    font-size: 21px !important;
+}
