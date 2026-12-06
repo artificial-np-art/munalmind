@@ -1189,3 +1189,103 @@ header .nav-cta {
         font-size: 16px !important;
     }
 }
+
+/* =========================================
+   HOMEPAGE HERO — EDITORIAL DESIGN
+========================================= */
+
+.hero {
+    background: #ffffff !important;
+    color: #171717 !important;
+    padding: 85px 0 90px !important;
+    border-bottom: 1px solid #d8d8d8;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 0.65fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.hero .eyebrow {
+    color: #536b65 !important;
+    font-family: Arial, sans-serif !important;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    color: #171717 !important;
+    font-family: Georgia, "Times New Roman", serif !important;
+    font-size: clamp(46px, 6vw, 68px) !important;
+    font-weight: 400 !important;
+    line-height: 1.08 !important;
+    letter-spacing: -1.8px;
+    margin: 0 0 25px;
+}
+
+.hero h1 em {
+    color: #536b65 !important;
+    font-weight: 400;
+}
+
+.hero p {
+    color: #555555 !important;
+    font-size: 19px !important;
+    line-height: 1.8 !important;
+    max-width: 650px;
+}
+
+.hero-art {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-art img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Hero buttons */
+.hero-actions .btn {
+    border-radius: 2px !important;
+    font-size: 16px !important;
+    padding: 14px 24px !important;
+    box-shadow: none !important;
+}
+
+.hero-actions .btn.primary {
+    background: #263f3b !important;
+    color: #ffffff !important;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+    .hero {
+        padding: 55px 0 60px !important;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .hero h1 {
+        font-size: 43px !important;
+    }
+
+    .hero-art img {
+        max-width: 190px;
+    }
+
+    .hero p {
+        font-size: 17px !important;
+    }
+}
