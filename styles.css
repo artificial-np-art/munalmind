@@ -5,3 +5,54 @@ body,button,input,select,textarea{font-family:Cambria,Georgia,serif}
 h1,h2,h3,h4,p,li,label,small{font-family:inherit}
 h2{line-height:1.2}p{margin-top:0;margin-bottom:12px}.section p:last-child{margin-bottom:0}.visitor-pill{display:inline-flex;align-items:center;gap:7px;border:1px solid #ffffff2b;border-radius:999px;padding:6px 11px;font-size:11px;color:#c5d4ce}.visitor-pill strong{color:var(--lime);font-variant-numeric:tabular-nums}.comments-section{padding:30px 0 42px;border-top:1px solid var(--line)}.comments-panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}.comments-panel h2{margin:0 0 6px;font-size:24px}.comments-note{font-size:12px;color:var(--muted);margin-bottom:15px}.giscus{min-height:90px}.comment-setup{font-size:13px;color:var(--muted);background:#f4f7f3;border-radius:10px;padding:13px}
 @media(max-width:700px){.section{padding:34px 0}.page-hero{padding:30px 0 26px}.card{padding:18px}.comments-panel{padding:16px}}
+/* THE RISK JOURNAL – FEATURED EDITORIAL */
+
+.journal-featured {
+  position: relative;
+  padding: 34px;
+  margin: 24px 0 30px;
+  border: 1px solid rgba(16, 43, 43, 0.16);
+  border-left: 4px solid #b58b50;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ffffff 0%, #f5f7f5 100%);
+  box-shadow: 0 8px 28px rgba(16, 43, 43, 0.06);
+}
+
+.journal-featured .kicker {
+  color: #98723e;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.journal-featured h3 {
+  color: #102b2b;
+  font-size: clamp(1.45rem, 2.5vw, 2rem);
+  line-height: 1.35;
+  max-width: 850px;
+  margin: 0 0 18px;
+}
+
+.journal-featured p {
+  max-width: 850px;
+  line-height: 1.8;
+}
+
+.journal-featured .muted {
+  font-size: 0.85rem;
+  margin-top: 20px;
+}
+
+.journal-featured .go {
+  display: inline-block;
+  margin-top: 10px;
+  font-weight: 700;
+  color: #98723e;
+  text-decoration: none;
+}
+
+.journal-featured .go:hover {
+  text-decoration: underline;
+}
