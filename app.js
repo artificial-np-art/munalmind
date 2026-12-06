@@ -5,18 +5,36 @@ const fvBtn=document.getElementById('fv-calc');if(fvBtn)fvBtn.addEventListener('
 const quiz=document.getElementById('quiz-submit');if(quiz)quiz.addEventListener('click',()=>{let score=0;document.querySelectorAll('.question').forEach(q=>{let chosen=q.querySelector('input:checked');if(chosen&&chosen.value==='correct')score++});document.getElementById('quiz-result').textContent=`You scored ${score} out of ${document.querySelectorAll('.question').length}. Review the explanations and try again.`});
 
 
-/* Shared visitor counter. Configure after creating a CounterAPI v2 workspace and API key. */
-(async function visitorCounter(){
-  const nodes=[...document.querySelectorAll('[data-visitor-count]')]; if(!nodes.length)return;
-  const cfg=window.MUNAL_CONFIG||{};
-  if(!cfg.counterWorkspace||!cfg.counterToken){nodes.forEach(n=>n.textContent='Setup pending');return;}
-  try{
-    const url=`https://api.counterapi.dev/v2/${encodeURIComponent(cfg.counterWorkspace)}/munal-mind-visits/up`;
-    const r=await fetch(url,{headers:{Authorization:`Bearer ${cfg.counterToken}`}});
-    if(!r.ok)throw new Error('counter unavailable'); const data=await r.json();
-    const value=data?.data?.up_count??data?.data?.count??data?.value??data?.count;
-    if(value===undefined)throw new Error('counter response missing'); nodes.forEach(n=>n.textContent=Number(value).toLocaleString());
-  }catch(e){nodes.forEach(n=>n.textContent='—');}
+/* Munal Mind visitor counter */
+(async function visitorCounter() {
+  const nodes = [...document.querySelectorAll('[data-visitor-count]')];
+  if (!nodes.length) return;
+
+  nodes.forEach(n => n.textContent = 'Loading...');
+
+  try {
+    await new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = 'https://cdn.jsdelivr.net/npm/counterapi/dist/counter.browser.min.js';
+      script.onload = resolve;
+      script.onerror = reject;
+      document.head.appendChild(script);
+    });
+
+    const counter = new Counter({
+      workspace: 'artificial-np-arts-team-6466'
+    });
+
+    const result = await counter.up('munalmind-visitors');
+    const value = result.value ?? result.data?.up_count;
+
+    if (value === undefined) throw new Error('Count unavailable');
+
+    nodes.forEach(n => n.textContent = Number(value).toLocaleString());
+  } catch (error) {
+    console.error('Visitor counter error:', error);
+    nodes.forEach(n => n.textContent = 'Unavailable');
+  }
 })();
 
 /* Giscus uses GitHub Discussions; values are supplied after repository setup. */
