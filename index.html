@@ -4,142 +4,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <meta name="description" content="CuriousMunal is a free learning and research platform focused on credit risk assessment, credit rating, microeconomic assessment and independent analysis.">
+
 <meta name="theme-color" content="#102b2b">
 
 <title>CuriousMunal | Question. Learn. Understand.</title>
 
 <link rel="icon" href="Logo.png">
 <link rel="stylesheet" href="styles.css">
-
-<style>
-/* Homepage typography */
-body,
-body button,
-body input,
-body select,
-body textarea {
-  font-family: Cambria, Georgia, serif;
-}
-
-/* Hero buttons */
-.hero-actions {
-  display: flex;
-  gap: 14px;
-  flex-wrap: wrap;
-  margin-top: 28px;
-}
-
-.hero-actions .btn {
-  font-family: Cambria, Georgia, serif;
-  font-size: 17px;
-  font-weight: 700;
-  padding: 16px 27px;
-  min-height: 54px;
-}
-
-/* Main knowledge areas */
-.focus-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.focus-card {
-  display: block;
-  padding: 28px;
-  background: #ffffff;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  color: var(--ink);
-  transition: transform .2s ease, box-shadow .2s ease;
-}
-
-.focus-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow);
-}
-
-.focus-number {
-  color: var(--green);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-}
-
-.focus-card h3 {
-  margin: 14px 0 10px;
-  font-size: 25px;
-}
-
-.focus-card p {
-  color: var(--muted);
-  font-size: 16px;
-  line-height: 1.65;
-}
-
-.focus-card .go {
-  display: inline-block;
-  margin-top: 12px;
-  color: var(--green);
-  font-weight: 700;
-}
-
-/* Practice area */
-.practice-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.practice-grid .card {
-  display: block;
-  padding: 24px;
-}
-
-.practice-grid .card h3 {
-  font-size: 21px;
-}
-
-.practice-grid .card p {
-  font-size: 15px;
-  line-height: 1.6;
-}
-
-/* Closing statement */
-.home-note {
-  max-width: 760px;
-  margin: auto;
-  text-align: center;
-}
-
-.home-note p {
-  max-width: 650px;
-  margin: 16px auto 24px;
-  line-height: 1.7;
-}
-
-/* Mobile layout */
-@media(max-width:700px) {
-  .focus-grid,
-  .practice-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .focus-card {
-    padding: 22px;
-  }
-
-  .hero-actions {
-    gap: 10px;
-  }
-
-  .hero-actions .btn {
-    font-size: 16px;
-    padding: 14px 20px;
-  }
-}
-</style>
 </head>
 
 <body>
@@ -207,15 +80,13 @@ body textarea {
           Start learning ↗
         </a>
 
-        <a class="btn"
-           style="background:transparent;border:1px solid #ffffff55"
-           href="risk-journal.html">
+        <a class="btn hero-journal-btn" href="risk-journal.html">
           Read The Risk Journal
         </a>
 
       </div>
 
-      <p style="font-size:14px;color:#9db4aa;margin-top:20px">
+      <p class="hero-note">
         Free to explore · Learn at your own pace
       </p>
     </div>
@@ -407,7 +278,7 @@ body textarea {
 
           <span>
             CuriousMunal
-            <small style="color:#9eb3a8">
+            <small class="footer-tagline">
               QUESTION. LEARN. UNDERSTAND.
             </small>
           </span>
