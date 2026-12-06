@@ -2357,6 +2357,1158 @@ a {color:inherit}
 </section>
 <!-- END MODULES 2–12 -->
 
+
+<!-- MODULE 2: UNDERSTANDING CREDIT RATING METHODOLOGIES -->
+<section class="cr-section" id="module-2-methodologies">
+  <div class="cr-wrap">
+
+    <style>
+      #module-2-methodologies {
+        --m2-green:#173d36;
+        --m2-lime:#c5d78b;
+        --m2-cream:#f5f3e9;
+        --m2-ink:#24342e;
+        --m2-muted:#64736c;
+      }
+      #module-2-methodologies .m2-intro {
+        max-width:850px;
+        color:var(--m2-muted);
+        line-height:1.8;
+      }
+      #module-2-methodologies .m2-panel {
+        background:#fff;
+        border:1px solid #e2e8df;
+        border-radius:12px;
+        padding:24px;
+        margin:22px 0;
+      }
+      #module-2-methodologies .m2-dark {
+        background:var(--m2-green);
+        color:#fff;
+        border-radius:14px;
+        padding:26px;
+        margin:24px 0;
+      }
+      #module-2-methodologies .m2-dark p {
+        color:#e0e9e2;
+      }
+      #module-2-methodologies .m2-kicker {
+        color:#71834e;
+        font-size:12px;
+        font-weight:bold;
+        letter-spacing:1.5px;
+        text-transform:uppercase;
+      }
+      #module-2-methodologies h3 {
+        color:var(--m2-green);
+        margin-top:0;
+      }
+      #module-2-methodologies .m2-dark h3 {
+        color:var(--m2-lime);
+      }
+      #module-2-methodologies p,
+      #module-2-methodologies li {
+        line-height:1.8;
+      }
+      #module-2-methodologies .m2-grid {
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+        gap:14px;
+        margin:20px 0;
+      }
+      #module-2-methodologies .m2-card {
+        background:var(--m2-cream);
+        border-radius:10px;
+        padding:18px;
+      }
+      #module-2-methodologies .m2-card strong {
+        color:var(--m2-green);
+        display:block;
+        margin-bottom:8px;
+      }
+      #module-2-methodologies .m2-table-wrap {
+        overflow-x:auto;
+        margin:18px 0;
+      }
+      #module-2-methodologies table {
+        border-collapse:collapse;
+        width:100%;
+        min-width:540px;
+        font-size:14px;
+      }
+      #module-2-methodologies th,
+      #module-2-methodologies td {
+        padding:12px;
+        border:1px solid #dfe5dc;
+        text-align:left;
+        vertical-align:top;
+      }
+      #module-2-methodologies th {
+        background:var(--m2-green);
+        color:white;
+      }
+      #module-2-methodologies details.m2-lesson {
+        background:white;
+        border:1px solid #dfe5dc;
+        border-radius:12px;
+        margin:16px 0;
+        overflow:hidden;
+      }
+      #module-2-methodologies details.m2-lesson summary {
+        cursor:pointer;
+        padding:20px;
+        color:var(--m2-green);
+        font-weight:bold;
+        line-height:1.5;
+        list-style:none;
+      }
+      #module-2-methodologies details.m2-lesson summary::-webkit-details-marker {
+        display:none;
+      }
+      #module-2-methodologies details.m2-lesson summary:after {
+        content:"+";
+        float:right;
+        color:#71834e;
+        font-size:22px;
+      }
+      #module-2-methodologies details.m2-lesson[open] summary:after {
+        content:"−";
+      }
+      #module-2-methodologies .m2-content {
+        padding:0 22px 24px;
+        border-top:1px solid #edf0e9;
+      }
+      #module-2-methodologies .m2-note {
+        background:#f0f3e8;
+        border-left:4px solid #9caf68;
+        padding:15px 18px;
+        margin:18px 0;
+        border-radius:4px;
+      }
+      #module-2-methodologies .m2-formula {
+        background:#edf2ec;
+        border-radius:8px;
+        padding:16px;
+        text-align:center;
+        font-weight:bold;
+        color:var(--m2-green);
+        margin:14px 0;
+      }
+      #module-2-methodologies .m2-flow {
+        width:100%;
+        height:auto;
+        display:block;
+        margin:20px auto;
+      }
+      #module-2-methodologies .m2-question {
+        padding:18px 0;
+        border-bottom:1px solid #e4e9e1;
+      }
+      #module-2-methodologies .m2-question:last-child {
+        border-bottom:0;
+      }
+      #module-2-methodologies .m2-answer {
+        margin-top:10px;
+        color:#345d43;
+      }
+      #module-2-methodologies .m2-tag {
+        display:inline-block;
+        background:#edf2e5;
+        color:#38543b;
+        padding:5px 9px;
+        border-radius:20px;
+        font-size:12px;
+        margin:3px;
+      }
+      @media(max-width:600px) {
+        #module-2-methodologies .m2-panel,
+        #module-2-methodologies .m2-dark {
+          padding:18px;
+        }
+        #module-2-methodologies details.m2-lesson summary {
+          padding:16px;
+        }
+        #module-2-methodologies .m2-content {
+          padding:0 16px 20px;
+        }
+      }
+    </style>
+
+    <div class="cr-section-heading">
+      <div class="cr-kicker">MODULE 02 · METHODOLOGY AND ANALYTICAL FRAMEWORK</div>
+      <h2>Understanding Credit Rating Methodologies</h2>
+      <p class="m2-intro">
+        How does a credit rating agency convert financial information,
+        business risks, industry conditions and future uncertainties
+        into an independent assessment of credit risk?
+        This module explores the analytical frameworks behind that process.
+      </p>
+    </div>
+
+    <div class="m2-dark">
+      <div class="m2-kicker" style="color:#c5d78b;">The central idea</div>
+      <h3>A rating is a conclusion. A methodology is the analytical framework behind it.</h3>
+      <p>
+        A methodology provides a structured and consistent way to assess
+        credit risk. It guides analysts in identifying relevant factors,
+        evaluating evidence, understanding risk relationships and reaching
+        a reasoned conclusion.
+      </p>
+      <p>
+        It does not eliminate professional judgement. Rather, it makes
+        that judgement more disciplined, transparent and explainable.
+      </p>
+    </div>
+
+    <div class="m2-grid">
+      <div class="m2-card">
+        <strong>01 · Understand</strong>
+        Identify the issuer, debt obligation, business model and purpose of the assessment.
+      </div>
+      <div class="m2-card">
+        <strong>02 · Analyse</strong>
+        Evaluate business, industry, financial and structural risks.
+      </div>
+      <div class="m2-card">
+        <strong>03 · Challenge</strong>
+        Test assumptions, identify weaknesses and examine downside scenarios.
+      </div>
+      <div class="m2-card">
+        <strong>04 · Conclude</strong>
+        Form an independent opinion supported by evidence and analytical reasoning.
+      </div>
+    </div>
+
+    <!-- M2 LESSON 1 -->
+    <details class="m2-lesson" open>
+      <summary>Lesson 1 — What is a credit rating methodology?</summary>
+      <div class="m2-content">
+
+        <h3>1.1 Meaning and purpose</h3>
+        <p>
+          A credit rating methodology is a documented analytical framework
+          used by a credit rating agency to assess the credit risk of an
+          issuer or a specific debt instrument.
+        </p>
+        <p>
+          It establishes the broad factors considered, the analytical
+          approach, the treatment of relevant risks and the way different
+          considerations contribute to the final rating opinion.
+        </p>
+
+        <div class="m2-note">
+          <strong>Simple illustration:</strong> Imagine two companies with
+          identical profits. One has stable customers, low debt and strong
+          cash generation. The other depends on one customer, has high debt
+          and frequently delays payments. A sound methodology helps an
+          analyst explain why their credit risks may be different.
+        </div>
+
+        <h3>1.2 Why do agencies need methodologies?</h3>
+        <ul>
+          <li><strong>Consistency:</strong> Similar risks should be assessed using a reasonably consistent framework.</li>
+          <li><strong>Comparability:</strong> Helps evaluate different issuers while recognising their sector-specific characteristics.</li>
+          <li><strong>Transparency:</strong> Explains the broad factors influencing rating opinions.</li>
+          <li><strong>Discipline:</strong> Reduces the risk of overlooking material considerations.</li>
+          <li><strong>Accountability:</strong> Supports review, challenge and documentation of analytical conclusions.</li>
+        </ul>
+
+        <h3>1.3 Methodology versus mechanical scoring</h3>
+        <div class="m2-table-wrap">
+          <table>
+            <tr>
+              <th>Mechanical scoring approach</th>
+              <th>Credit rating methodology</th>
+            </tr>
+            <tr>
+              <td>May assign fixed points to selected indicators.</td>
+              <td>Considers a broader range of relevant credit factors.</td>
+            </tr>
+            <tr>
+              <td>May rely heavily on historical data.</td>
+              <td>Considers historical performance, current position and future prospects.</td>
+            </tr>
+            <tr>
+              <td>May produce a score through a predetermined formula.</td>
+              <td>Combines quantitative analysis with qualitative assessment and analytical judgement.</td>
+            </tr>
+            <tr>
+              <td>May not adequately capture unusual circumstances.</td>
+              <td>Allows relevant sector, issuer and instrument-specific considerations to be examined.</td>
+            </tr>
+          </table>
+        </div>
+
+        <p>
+          Quantitative models and scoring tools can support rating analysis.
+          However, a credit rating is not necessarily the direct output
+          of a statistical model or a single financial ratio.
+        </p>
+
+        <h3>1.4 Different issuers require different analytical approaches</h3>
+        <div class="m2-grid">
+          <div class="m2-card">
+            <strong>Manufacturing company</strong>
+            Production capacity, raw material costs, demand, margins,
+            working capital and customer concentration.
+          </div>
+          <div class="m2-card">
+            <strong>Hydropower project</strong>
+            Construction completion, hydrology, generation, tariff,
+            offtake, funding and debt-service arrangements.
+          </div>
+          <div class="m2-card">
+            <strong>Bank or financial institution</strong>
+            Capital adequacy, asset quality, liquidity, funding,
+            profitability, governance and risk management.
+          </div>
+          <div class="m2-card">
+            <strong>Infrastructure company</strong>
+            Project execution, concession arrangements, traffic or usage,
+            operating cash flow and refinancing requirements.
+          </div>
+        </div>
+
+        <div class="m2-note">
+          <strong>Key learning:</strong> A methodology should be appropriate
+          to the risk being assessed. Applying an identical checklist to
+          every sector without considering business differences can produce
+          misleading conclusions.
+        </div>
+      </div>
+    </details>
+
+    <!-- M2 LESSON 2 -->
+    <details class="m2-lesson">
+      <summary>Lesson 2 — The core components of a credit rating methodology</summary>
+      <div class="m2-content">
+
+        <h3>2.1 The broad analytical framework</h3>
+        <p>
+          Although methodologies differ across agencies, sectors and
+          instruments, many credit assessments examine a common set
+          of broad risk dimensions.
+        </p>
+
+        <svg class="m2-flow" viewBox="0 0 760 540" role="img" aria-label="Credit rating methodology framework">
+          <rect x="190" y="12" width="380" height="62" rx="10" fill="#173d36"/>
+          <text x="380" y="38" fill="#ffffff" text-anchor="middle" font-size="17" font-weight="bold">ISSUER / INSTRUMENT</text>
+          <text x="380" y="57" fill="#dce9dd" text-anchor="middle" font-size="11">Define the credit being assessed</text>
+
+          <path d="M380 74 V105 M125 105 H635 M125 105 V130 M295 105 V130 M465 105 V130 M635 105 V130" stroke="#8a9b77" stroke-width="2" fill="none"/>
+
+          <rect x="35" y="130" width="180" height="94" rx="9" fill="#e9efe2" stroke="#9aab80"/>
+          <text x="125" y="160" text-anchor="middle" fill="#173d36" font-size="15" font-weight="bold">Business Risk</text>
+          <text x="125" y="184" text-anchor="middle" fill="#40594a" font-size="11">Industry, position,</text>
+          <text x="125" y="200" text-anchor="middle" fill="#40594a" font-size="11">operations and governance</text>
+
+          <rect x="205" y="130" width="180" height="94" rx="9" fill="#e9efe2" stroke="#9aab80"/>
+          <text x="295" y="160" text-anchor="middle" fill="#173d36" font-size="15" font-weight="bold">Financial Risk</text>
+          <text x="295" y="184" text-anchor="middle" fill="#40594a" font-size="11">Leverage, coverage,</text>
+          <text x="295" y="200" text-anchor="middle" fill="#40594a" font-size="11">cash flow and liquidity</text>
+
+          <rect x="375" y="130" width="180" height="94" rx="9" fill="#e9efe2" stroke="#9aab80"/>
+          <text x="465" y="160" text-anchor="middle" fill="#173d36" font-size="15" font-weight="bold">Management</text>
+          <text x="465" y="184" text-anchor="middle" fill="#40594a" font-size="11">Governance, strategy,</text>
+          <text x="465" y="200" text-anchor="middle" fill="#40594a" font-size="11">controls and execution</text>
+
+          <rect x="545" y="130" width="180" height="94" rx="9" fill="#e9efe2" stroke="#9aab80"/>
+          <text x="635" y="160" text-anchor="middle" fill="#173d36" font-size="15" font-weight="bold">External Factors</text>
+          <text x="635" y="184" text-anchor="middle" fill="#40594a" font-size="11">Macroeconomy, regulation,</text>
+          <text x="635" y="200" text-anchor="middle" fill="#40594a" font-size="11">country and event risks</text>
+
+          <path d="M125 224 V264 H380 V288 M295 224 V264 M465 224 V264 M635 224 V264 H380" stroke="#8a9b77" stroke-width="2" fill="none"/>
+
+          <rect x="210" y="288" width="340" height="72" rx="10" fill="#f1f0e6" stroke="#b8bd9b"/>
+          <text x="380" y="317" text-anchor="middle" fill="#173d36" font-size="16" font-weight="bold">Integrated Risk Assessment</text>
+          <text x="380" y="340" text-anchor="middle" fill="#53685a" font-size="12">Evidence · assumptions · downside analysis</text>
+
+          <path d="M380 360 V395" stroke="#8a9b77" stroke-width="2"/>
+          <rect x="210" y="395" width="340" height="58" rx="10" fill="#dce8c5" stroke="#9caf68"/>
+          <text x="380" y="420" text-anchor="middle" fill="#173d36" font-size="15" font-weight="bold">Rating Committee Assessment</text>
+          <text x="380" y="439" text-anchor="middle" fill="#40594a" font-size="11">Independent review and challenge</text>
+
+          <path d="M380 453 V480" stroke="#8a9b77" stroke-width="2"/>
+          <rect x="210" y="480" width="340" height="48" rx="10" fill="#173d36"/>
+          <text x="380" y="510" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold">Final Rating Opinion</text>
+        </svg>
+
+        <h3>2.2 Business risk assessment</h3>
+        <p>
+          Business risk concerns the ability of an enterprise to generate
+          sustainable revenue and operating cash flow under changing
+          market and operating conditions.
+        </p>
+        <ul>
+          <li><strong>Industry risk:</strong> Demand trends, competition, cyclicality, regulation and technological change.</li>
+          <li><strong>Market position:</strong> Market share, competitive advantages, pricing power and customer relationships.</li>
+          <li><strong>Operating efficiency:</strong> Capacity utilisation, cost structure, productivity and supply-chain resilience.</li>
+          <li><strong>Business concentration:</strong> Dependence on a limited number of customers, suppliers, products or markets.</li>
+          <li><strong>Management and governance:</strong> Strategy, execution record, transparency and internal controls.</li>
+        </ul>
+
+        <h3>2.3 Financial risk assessment</h3>
+        <p>
+          Financial risk examines the issuer's financial obligations,
+          ability to generate cash and capacity to meet debt payments
+          when they fall due.
+        </p>
+        <div class="m2-grid">
+          <div class="m2-card">
+            <strong>Leverage</strong>
+            Debt relative to equity, assets or operating earnings.
+          </div>
+          <div class="m2-card">
+            <strong>Debt protection</strong>
+            Interest coverage and debt-service coverage.
+          </div>
+          <div class="m2-card">
+            <strong>Liquidity</strong>
+            Cash, liquid investments, working capital and available facilities.
+          </div>
+          <div class="m2-card">
+            <strong>Cash-flow generation</strong>
+            Operating cash flow, free cash flow and cash conversion.
+          </div>
+        </div>
+
+        <h3>2.4 External and event risks</h3>
+        <p>
+          Credit quality can be affected by factors outside an issuer's
+          direct control. These may include economic slowdown, interest-rate
+          changes, foreign-exchange movements, regulatory changes,
+          natural disasters, political uncertainty and disruption to
+          essential infrastructure.
+        </p>
+
+        <div class="m2-note">
+          <strong>Important:</strong> The relevance of each factor depends
+          on the issuer. Foreign-exchange risk may be particularly important
+          for a borrower with foreign-currency debt and domestic-currency
+          revenue. It may be less significant for an issuer with naturally
+          matched foreign-currency cash flows.
+        </div>
+      </div>
+    </details>
+
+    <!-- M2 LESSON 3 -->
+    <details class="m2-lesson">
+      <summary>Lesson 3 — Quantitative and qualitative analysis</summary>
+      <div class="m2-content">
+
+        <h3>3.1 Two complementary dimensions</h3>
+        <p>
+          Credit analysis combines measurable financial indicators with
+          qualitative evidence. Neither dimension should automatically
+          replace the other.
+        </p>
+
+        <div class="m2-grid">
+          <div class="m2-card">
+            <strong>Quantitative analysis</strong>
+            <ul>
+              <li>Revenue and profitability</li>
+              <li>Debt and leverage</li>
+              <li>Interest and debt-service coverage</li>
+              <li>Cash flow and liquidity</li>
+              <li>Financial projections and sensitivities</li>
+            </ul>
+          </div>
+          <div class="m2-card">
+            <strong>Qualitative analysis</strong>
+            <ul>
+              <li>Management quality</li>
+              <li>Industry outlook</li>
+              <li>Competitive position</li>
+              <li>Governance and transparency</li>
+              <li>Business strategy and execution</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3>3.2 Common financial indicators</h3>
+        <div class="m2-table-wrap">
+          <table>
+            <tr>
+              <th>Indicator</th>
+              <th>Illustrative formula</th>
+              <th>What it helps assess</th>
+            </tr>
+            <tr>
+              <td>Debt / EBITDA</td>
+              <td>Total debt ÷ EBITDA</td>
+              <td>Debt relative to operating earnings.</td>
+            </tr>
+            <tr>
+              <td>Interest coverage</td>
+              <td>EBITDA ÷ Interest expense</td>
+              <td>Operating earnings available relative to interest costs. Agencies may use different definitions.</td>
+            </tr>
+            <tr>
+              <td>DSCR</td>
+              <td>Cash available for debt service ÷ Debt service</td>
+              <td>Capacity to meet scheduled principal and interest payments.</td>
+            </tr>
+            <tr>
+              <td>Current ratio</td>
+              <td>Current assets ÷ Current liabilities</td>
+              <td>Short-term balance-sheet liquidity.</td>
+            </tr>
+            <tr>
+              <td>Operating cash-flow ratio</td>
+              <td>Operating cash flow ÷ Current liabilities</td>
+              <td>Cash generation relative to short-term obligations.</td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="m2-note">
+          <strong>Analytical caution:</strong> Ratio definitions can differ.
+          Analysts must understand the composition of debt, EBITDA,
+          interest expense and cash available for debt service before
+          comparing figures across companies or agencies.
+        </div>
+
+        <h3>3.3 Worked example — Same profits, different credit risk</h3>
+        <p>
+          Consider two hypothetical manufacturing companies. Both report
+          EBITDA of NPR 100 million. Their debt and cash-flow positions,
+          however, are different.
+        </p>
+
+        <div class="m2-table-wrap">
+          <table>
+            <tr>
+              <th>Particulars (NPR million)</th>
+              <th>Company A</th>
+              <th>Company B</th>
+            </tr>
+            <tr><td>EBITDA</td><td>100</td><td>100</td></tr>
+            <tr><td>Total debt</td><td>200</td><td>400</td></tr>
+            <tr><td>Annual interest</td><td>20</td><td>40</td></tr>
+            <tr><td>Operating cash flow</td><td>75</td><td>25</td></tr>
+            <tr><td>Annual debt service</td><td>50</td><td>80</td></tr>
+          </table>
+        </div>
+
+        <div class="m2-grid">
+          <div class="m2-card">
+            <strong>Company A</strong>
+            Debt / EBITDA = 2.0x<br>
+            EBITDA / Interest = 5.0x<br>
+            Operating cash flow = NPR 75m
+          </div>
+          <div class="m2-card">
+            <strong>Company B</strong>
+            Debt / EBITDA = 4.0x<br>
+            EBITDA / Interest = 2.5x<br>
+            Operating cash flow = NPR 25m
+          </div>
+        </div>
+
+        <p>
+          Company A appears stronger on these selected indicators.
+          Company B has higher leverage, lower interest coverage and
+          weaker operating cash flow despite reporting the same EBITDA.
+        </p>
+
+        <h3>3.4 Debt-service capacity</h3>
+        <p>
+          Assume cash available for debt service is approximated at
+          NPR 60 million for Company A and NPR 45 million for Company B.
+        </p>
+
+        <div class="m2-formula">
+          DSCR = Cash available for debt service ÷ Total debt service
+        </div>
+
+        <div class="m2-grid">
+          <div class="m2-card">
+            <strong>Company A</strong>
+            60 ÷ 50 = <strong>1.20x</strong>
+            Cash available exceeds scheduled debt service.
+          </div>
+          <div class="m2-card">
+            <strong>Company B</strong>
+            45 ÷ 80 = <strong>0.56x</strong>
+            Cash available is insufficient to cover scheduled debt service.
+          </div>
+        </div>
+
+        <p>
+          These calculations are illustrative. Actual analysis must
+          examine the quality and timing of cash flows, working-capital
+          requirements, available liquidity, repayment schedules and
+          the definitions used in the applicable methodology.
+        </p>
+
+        <h3>3.5 Why qualitative judgement matters</h3>
+        <p>
+          Consider a company with low leverage and strong historical
+          profitability. It may still face material credit risk if:
+        </p>
+        <ul>
+          <li>Its largest customer is terminating a major contract.</li>
+          <li>Its main production facility is exposed to recurring disruption.</li>
+          <li>Management has a weak record of executing expansion projects.</li>
+          <li>Its financial statements contain unresolved inconsistencies.</li>
+          <li>It faces a significant regulatory or legal uncertainty.</li>
+        </ul>
+        <p>
+          Historical ratios describe what has happened. Qualitative
+          analysis helps assess what could happen next and how the issuer
+          may respond.
+        </p>
+      </div>
+    </details>
+
+    <!-- M2 LESSON 4 -->
+    <details class="m2-lesson">
+      <summary>Lesson 4 — Forecasting, stress testing and analytical judgement</summary>
+      <div class="m2-content">
+
+        <h3>4.1 Why historical performance is not enough</h3>
+        <p>
+          Credit obligations are generally repaid in the future.
+          Consequently, a rating assessment should not rely only on
+          historical financial statements. It should also examine
+          expected performance and the issuer's ability to withstand
+          adverse conditions.
+        </p>
+
+        <h3>4.2 Build a financial forecast</h3>
+        <p>A basic forecast should connect the following assumptions:</p>
+        <ol>
+          <li>Sales volume and selling price.</li>
+          <li>Operating costs and EBITDA margin.</li>
+          <li>Working-capital requirements.</li>
+          <li>Capital expenditure and expansion plans.</li>
+          <li>Borrowings, interest rates and repayment schedules.</li>
+          <li>Taxes, dividends and other material cash outflows.</li>
+        </ol>
+
+        <div class="m2-note">
+          <strong>Model discipline:</strong> A forecast is only as reliable
+          as its assumptions. An analyst should identify the source,
+          reasonableness and sensitivity of each material assumption.
+        </div>
+
+        <h3>4.3 Base case and downside case</h3>
+        <p>
+          A base case represents a reasonable expected operating scenario.
+          A downside case examines the consequences of adverse but
+          plausible developments.
+        </p>
+
+        <div class="m2-table-wrap">
+          <table>
+            <tr>
+              <th>Assumption</th>
+              <th>Base case</th>
+              <th>Downside case</th>
+            </tr>
+            <tr><td>Revenue growth</td><td>10%</td><td>-5%</td></tr>
+            <tr><td>EBITDA margin</td><td>20%</td><td>14%</td></tr>
+            <tr><td>Interest rate</td><td>10%</td><td>12%</td></tr>
+            <tr><td>Working-capital cycle</td><td>Stable</td><td>Lengthens</td></tr>
+            <tr><td>Debt repayment</td><td>As scheduled</td><td>As scheduled</td></tr>
+          </table>
+        </div>
+
+        <p>
+          The downside case tests whether the issuer can continue to
+          service its obligations if operating performance weakens
+          and financing costs rise.
+        </p>
+
+        <h3>4.4 Numerical sensitivity — EBITDA decline</h3>
+        <p>
+          Assume a company initially reports EBITDA of NPR 100 million
+          and annual interest expense of NPR 25 million.
+        </p>
+        <div class="m2-formula">
+          Initial interest coverage = 100 ÷ 25 = 4.0x
+        </div>
+
+        <div class="m2-table-wrap">
+          <table>
+            <tr>
+              <th>Scenario</th>
+              <th>EBITDA (NPR m)</th>
+              <th>Interest (NPR m)</th>
+              <th>Coverage</th>
+            </tr>
+            <tr><td>Initial position</td><td>100</td><td>25</td><td>4.00x</td></tr>
+            <tr><td>EBITDA falls 20%</td><td>80</td><td>25</td><td>3.20x</td></tr>
+            <tr><td>EBITDA falls 40%</td><td>60</td><td>25</td><td>2.40x</td></tr>
+            <tr><td>EBITDA falls 60%</td><td>40</td><td>25</td><td>1.60x</td></tr>
+          </table>
+        </div>
+
+        <p>
+          The exercise shows how a decline in operating earnings can
+          weaken debt-protection indicators even when interest expense
+          remains unchanged.
+        </p>
+
+        <h3>4.5 Sensitivity is not the same as probability</h3>
+        <p>
+          A sensitivity analysis measures the effect of changing an
+          assumption. It does not, by itself, establish how likely
+          that change is to occur.
+        </p>
+        <p>
+          A stress test examines the issuer's resilience under a defined
+          adverse scenario. The analyst must explain why the scenario
+          is relevant and whether management has realistic mitigation
+          measures.
+        </p>
+
+        <h3>4.6 The role of analytical judgement</h3>
+        <p>
+          Consider two issuers with the same debt-to-EBITDA ratio.
+          One has predictable cash flows and committed long-term
+          contracts. The other operates in a volatile market with
+          uncertain demand and significant refinancing requirements.
+        </p>
+        <p>
+          The same ratio does not necessarily imply the same credit risk.
+          The analyst must understand the context behind the number.
+        </p>
+
+        <div class="m2-dark">
+          <h3>Ask the questions behind the numbers</h3>
+          <p>
+            What could cause the forecast to fail? How much financial
+            flexibility does the issuer have? What happens if revenue
+            declines, costs rise or refinancing becomes difficult?
+            Are management's mitigation plans credible and achievable?
+          </p>
+        </div>
+      </div>
+    </details>
+
+    <!-- M2 LESSON 5 -->
+    <details class="m2-lesson">
+      <summary>Lesson 5 — Issuer-specific, instrument-specific and sector-specific methodologies</summary>
+      <div class="m2-content">
+
+        <h3>5.1 Issuer risk versus instrument risk</h3>
+        <p>
+          An issuer's overall credit profile is important, but different
+          debt obligations issued by the same entity may have different
+          risk characteristics.
+        </p>
+        <p>
+          Instrument-level analysis may consider:
+        </p>
+        <ul>
+          <li>Security and quality of collateral.</li>
+          <li>Ranking and priority of repayment.</li>
+          <li>Guarantees and legally enforceable support.</li>
+          <li>Structural subordination.</li>
+          <li>Repayment terms and maturity profile.</li>
+          <li>Cash-flow access and restrictions.</li>
+        </ul>
+
+        <div class="m2-note">
+          <strong>Example:</strong> A secured bond may benefit from
+          collateral, but the actual protection depends on the collateral's
+          value, legal enforceability, ranking, prior claims and recovery
+          prospects. The word "secured" alone does not establish low risk.
+        </div>
+
+        <h3>5.2 Sector-specific analysis</h3>
+        <p>
+          Sector methodologies adapt the general credit framework to
+          the economics and risk drivers of a particular industry.
+        </p>
+
+        <div class="m2-table-wrap">
+          <table>
+            <tr>
+              <th>Sector</th>
+              <th>Important analytical considerations</th>
+            </tr>
+            <tr>
+              <td>Hydropower</td>
+              <td>Construction risk, hydrology, generation, tariff, offtake, transmission access, funding and debt-service profile.</td>
+            </tr>
+            <tr>
+              <td>Manufacturing</td>
+              <td>Capacity utilisation, raw material availability, pricing power, inventory, receivables and operating margins.</td>
+            </tr>
+            <tr>
+              <td>Commercial banking</td>
+              <td>Capital, asset quality, provisioning, liquidity, funding concentration, profitability and governance.</td>
+            </tr>
+            <tr>
+              <td>Insurance</td>
+              <td>Capital adequacy, underwriting quality, claims experience, investment risk, reinsurance and liquidity.</td>
+            </tr>
+            <tr>
+              <td>Telecommunications</td>
+              <td>Subscriber growth, average revenue per user, competition, capital expenditure, spectrum and technology transition.</td>
+            </tr>
+            <tr>
+              <td>Hotels and tourism</td>
+              <td>Occupancy, average room rates, seasonality, destination demand, fixed costs and foreign-currency exposure.</td>
+            </tr>
+          </table>
+        </div>
+
+        <h3>5.3 Nepal context</h3>
+        <p>
+          Nepal's credit-rating environment includes issuers from
+          hydropower, manufacturing, banking and financial services,
+          infrastructure, insurance and other sectors.
+        </p>
+        <p>
+          A useful methodology must recognise local operating conditions,
+          including:
+        </p>
+        <ul>
+          <li>Sector-specific regulatory and licensing requirements.</li>
+          <li>Domestic interest rates and access to financing.</li>
+          <li>Foreign-exchange exposure and import dependence.</li>
+          <li>Infrastructure and transmission constraints.</li>
+          <li>Project implementation and land-acquisition challenges.</li>
+          <li>Working-capital cycles and payment behaviour.</li>
+          <li>Natural disaster and climate-related exposure.</li>
+        </ul>
+
+        <div class="m2-note">
+          <strong>Local analytical illustration:</strong> A hydropower
+          company may have a long-term power purchase arrangement, but
+          the analyst should still examine construction completion,
+          hydrological assumptions, generation performance, transmission
+          availability, payment arrangements and debt repayment timing.
+          A contract does not eliminate all project risks.
+        </div>
+
+        <h3>5.4 Global practices and methodological differences</h3>
+        <p>
+          International rating agencies publish methodologies covering
+          corporate issuers, financial institutions, infrastructure,
+          project finance, structured finance and sovereign risk.
+          Their approaches may differ in terminology, factor selection,
+          analytical adjustments, rating scales and committee processes.
+        </p>
+        <p>
+          Publicly available methodologies from agencies such as
+          <strong>Moody's Ratings, S&amp;P Global Ratings and Fitch Ratings</strong>
+          can help readers understand how different analytical frameworks
+          approach credit risk.
+        </p>
+        <p>
+          In Nepal, publicly available materials from
+          <strong>ICRA Nepal, CARE Ratings Nepal and Infomerics Credit Rating Nepal</strong>
+          provide local reference points for understanding disclosed
+          rating approaches and sector considerations.
+        </p>
+
+        <div class="m2-note">
+          <strong>Comparability warning:</strong> Rating symbols and
+          methodologies are not automatically interchangeable across
+          agencies or countries. A rating should be interpreted using
+          the relevant agency's definitions, scale and published
+          methodology.
+        </div>
+      </div>
+    </details>
+
+    <!-- M2 PRACTICAL CASE -->
+    <div class="m2-panel">
+      <div class="m2-kicker">PRACTICAL APPLICATION · CASE STUDY</div>
+      <h3>Case: The expanding manufacturer</h3>
+
+      <p>
+        Himalayan Components Pvt. Ltd. is a hypothetical manufacturing
+        company seeking a rating for a proposed long-term borrowing.
+        The company has expanded production capacity and reports
+        increasing revenue.
+      </p>
+
+      <div class="m2-table-wrap">
+        <table>
+          <tr>
+            <th>Particulars</th>
+            <th>FY 2024/25</th>
+            <th>FY 2025/26</th>
+          </tr>
+          <tr><td>Revenue (NPR million)</td><td>500</td><td>620</td></tr>
+          <tr><td>EBITDA (NPR million)</td><td>80</td><td>85</td></tr>
+          <tr><td>Total debt (NPR million)</td><td>180</td><td>280</td></tr>
+          <tr><td>Interest expense (NPR million)</td><td>24</td><td>35</td></tr>
+          <tr><td>Receivables (NPR million)</td><td>70</td><td>125</td></tr>
+          <tr><td>Inventory (NPR million)</td><td>60</td><td>110</td></tr>
+        </table>
+      </div>
+
+      <h3>Initial observations</h3>
+      <ul>
+        <li>Revenue has increased by 24%.</li>
+        <li>EBITDA has increased by only 6.25%.</li>
+        <li>Debt has increased by approximately 55.6%.</li>
+        <li>Interest expense has increased by approximately 45.8%.</li>
+        <li>Receivables and inventory have expanded significantly.</li>
+      </ul>
+
+      <h3>Calculate the key ratios</h3>
+      <div class="m2-grid">
+        <div class="m2-card">
+          <strong>FY 2024/25</strong>
+          Debt / EBITDA = 180 ÷ 80 = 2.25x<br>
+          Interest coverage = 80 ÷ 24 = 3.33x
+        </div>
+        <div class="m2-card">
+          <strong>FY 2025/26</strong>
+          Debt / EBITDA = 280 ÷ 85 = 3.29x<br>
+          Interest coverage = 85 ÷ 35 = 2.43x
+        </div>
+      </div>
+
+      <h3>What should the analyst investigate?</h3>
+      <ol>
+        <li>Why is revenue growing faster than EBITDA?</li>
+        <li>Are receivables being collected within agreed credit terms?</li>
+        <li>Is inventory growth supported by confirmed demand?</li>
+        <li>Was the additional borrowing used for productive investment or to fund working capital?</li>
+        <li>Can the company generate sufficient cash to service its increased debt?</li>
+        <li>What happens if customer collections slow or sales growth weakens?</li>
+      </ol>
+
+      <details class="m2-lesson">
+        <summary>Suggested analytical interpretation — reveal after attempting the case</summary>
+        <div class="m2-content">
+          <p>
+            The company's growth is accompanied by weaker debt-protection
+            indicators and a significant increase in working-capital
+            investment. Revenue growth alone should not be interpreted
+            as an improvement in credit quality.
+          </p>
+          <p>
+            The analyst should examine the quality of receivables,
+            inventory movement, cash conversion, borrowing purpose,
+            repayment obligations and future operating performance.
+          </p>
+          <p>
+            The available information is insufficient to determine
+            a rating category. A defensible conclusion would require
+            further evidence, including cash-flow statements, debt
+            schedules, ageing analysis, customer concentration and
+            management's financial projections.
+          </p>
+          <div class="m2-note">
+            <strong>Professional lesson:</strong> Identify what the
+            available information establishes, what it suggests and
+            what remains unverified. Do not convert incomplete evidence
+            into an unsupported rating conclusion.
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <!-- M2 KNOWLEDGE CHECK -->
+    <div class="m2-panel" id="m2-knowledge-check">
+      <div class="m2-kicker">MODULE 02 · KNOWLEDGE CHECK</div>
+      <h3>Test your understanding</h3>
+      <p>
+        These questions assess the application of methodology concepts,
+        rather than memorisation of a particular agency's rating scale.
+      </p>
+
+      <div class="m2-question">
+        <strong>1. What is the primary purpose of a credit rating methodology?</strong>
+        <p>A. To guarantee repayment of debt.</p>
+        <p>B. To provide a structured framework for assessing credit risk.</p>
+        <p>C. To eliminate the need for analyst judgement.</p>
+        <p>D. To determine the market price of a bond.</p>
+        <details>
+          <summary>View answer and explanation</summary>
+          <p class="m2-answer">
+            <strong>Correct answer: B.</strong> A methodology provides
+            a structured and consistent analytical framework. It does
+            not guarantee repayment, eliminate judgement or determine
+            the market price of an instrument.
+          </p>
+        </details>
+      </div>
+
+      <div class="m2-question">
+        <strong>2. Two companies have identical leverage ratios. Which statement is most appropriate?</strong>
+        <p>A. Their credit risks must be identical.</p>
+        <p>B. The company with higher revenue must have lower risk.</p>
+        <p>C. Other factors such as cash-flow stability, industry and liquidity should also be assessed.</p>
+        <p>D. Qualitative analysis is unnecessary.</p>
+        <details>
+          <summary>View answer and explanation</summary>
+          <p class="m2-answer">
+            <strong>Correct answer: C.</strong> Identical ratios do not
+            imply identical credit risk. The quality, predictability
+            and sustainability of cash flows and the broader risk
+            environment matter.
+          </p>
+        </details>
+      </div>
+
+      <div class="m2-question">
+        <strong>3. A company has EBITDA of NPR 90 million and interest expense of NPR 30 million. What is its EBITDA interest coverage?</strong>
+        <p>A. 1.5x</p>
+        <p>B. 2.0x</p>
+        <p>C. 3.0x</p>
+        <p>D. 4.0x</p>
+        <details>
+          <summary>View answer and explanation</summary>
+          <p class="m2-answer">
+            <strong>Correct answer: C.</strong> 90 ÷ 30 = 3.0x.
+            This is an illustrative EBITDA-based interest coverage
+            calculation. The precise definition used in a rating
+            methodology may differ.
+          </p>
+        </details>
+      </div>
+
+      <div class="m2-question">
+        <strong>4. Which situation most clearly requires further investigation despite reported revenue growth?</strong>
+        <p>A. Stable receivables and improving cash flow.</p>
+        <p>B. Rising revenue accompanied by rapidly increasing receivables and inventory.</p>
+        <p>C. Lower debt and stronger interest coverage.</p>
+        <p>D. Improved operating margins and stable liquidity.</p>
+        <details>
+          <summary>View answer and explanation</summary>
+          <p class="m2-answer">
+            <strong>Correct answer: B.</strong> Rapid growth in
+            receivables and inventory may indicate slower collections,
+            weak demand, inefficient working capital or aggressive
+            revenue recognition. The underlying causes must be examined.
+          </p>
+        </details>
+      </div>
+
+      <div class="m2-question">
+        <strong>5. What does a downside scenario primarily help an analyst understand?</strong>
+        <p>A. The guaranteed future rating.</p>
+        <p>B. The issuer's resilience under adverse but plausible conditions.</p>
+        <p>C. The exact probability of default.</p>
+        <p>D. The market value of the issuer's shares.</p>
+        <details>
+          <summary>View answer and explanation</summary>
+          <p class="m2-answer">
+            <strong>Correct answer: B.</strong> Downside analysis
+            evaluates how financial and operating performance may
+            respond to adverse assumptions. It does not automatically
+            determine default probability or a future rating.
+          </p>
+        </details>
+      </div>
+
+      <div class="m2-question">
+        <strong>6. Why may two debt instruments issued by the same company have different credit risk?</strong>
+        <p>A. Because their security, ranking, guarantees and repayment structures may differ.</p>
+        <p>B. Because all instruments have identical legal claims.</p>
+        <p>C. Because issuer risk is irrelevant.</p>
+        <p>D. Because the instrument with the longer name is riskier.</p>
+        <details>
+          <summary>View answer and explanation</summary>
+          <p class="m2-answer">
+            <strong>Correct answer: A.</strong> Instrument-specific
+            features can affect the likelihood and extent of recovery
+            in the event of financial distress.
+          </p>
+        </details>
+      </div>
+
+      <div class="m2-question">
+        <strong>7. A hydropower project has a long-term power purchase arrangement. Which additional factor remains relevant?</strong>
+        <p>A. Construction completion and transmission availability.</p>
+        <p>B. The colour of the company's logo.</p>
+        <p>C. The number of pages in its annual report.</p>
+        <p>D. None, because a power purchase arrangement removes all risk.</p>
+        <details>
+          <summary>View answer and explanation</summary>
+          <p class="m2-answer">
+            <strong>Correct answer: A.</strong> A power purchase
+            arrangement does not eliminate construction, hydrology,
+            generation, transmission, funding or payment risks.
+          </p>
+        </details>
+      </div>
+
+      <div class="m2-question">
+        <strong>8. What is the most appropriate response when key information is missing or inconsistent?</strong>
+        <p>A. Assume the most favourable outcome.</p>
+        <p>B. Ignore the missing information.</p>
+        <p>C. Seek clarification, assess its materiality and reflect the uncertainty appropriately.</p>
+        <p>D. Automatically assign the highest rating.</p>
+        <details>
+          <summary>View answer and explanation</summary>
+          <p class="m2-answer">
+            <strong>Correct answer: C.</strong> Analysts should identify
+            information gaps, seek clarification, evaluate their
+            implications and avoid unsupported assumptions.
+          </p>
+        </details>
+      </div>
+    </div>
+
+    <!-- M2 PRACTICAL EXERCISE -->
+    <div class="m2-dark">
+      <div class="m2-kicker" style="color:#c5d78b;">PROFESSIONAL EXERCISE</div>
+      <h3>Prepare a one-page methodology assessment</h3>
+      <p>
+        Select a hypothetical or publicly documented company from
+        manufacturing, hydropower, banking or infrastructure.
+      </p>
+      <p>Prepare a concise assessment covering:</p>
+      <ol>
+        <li>Business and industry risk.</li>
+        <li>Financial risk and key ratios.</li>
+        <li>Management, governance and information quality.</li>
+        <li>Major risks and mitigating factors.</li>
+        <li>Base-case and downside assumptions.</li>
+        <li>Key information gaps and questions for management.</li>
+      </ol>
+      <p>
+        Conclude with a reasoned view of the company's relative credit
+        strengths and weaknesses. Do not assign a rating category
+        without sufficient evidence and a clearly defined rating scale.
+      </p>
+    </div>
+
+    <!-- M2 COMPLETION -->
+    <div class="m2-panel">
+      <div class="m2-kicker">MODULE SUMMARY</div>
+      <h3>What you should now understand</h3>
+      <ul>
+        <li>Why rating agencies use documented methodologies.</li>
+        <li>How business, financial, management and external risks interact.</li>
+        <li>Why quantitative and qualitative analysis must complement each other.</li>
+        <li>How financial ratios support, but do not independently determine, credit opinions.</li>
+        <li>How forecasting and downside analysis test debt-servicing capacity.</li>
+        <li>Why issuer, instrument and sector-specific risks require different considerations.</li>
+        <li>Why analytical judgement, evidence and documentation are essential.</li>
+      </ul>
+
+      <div class="m2-note">
+        <strong>Next module:</strong> Business Risk Assessment — industry
+        analysis, competitive positioning, operating performance,
+        management quality, concentration and business sustainability.
+      </div>
+
+      <p style="font-size:12px;color:#718078;margin-top:20px;">
+        Educational note: All company names, figures and case-study
+        information in this module are illustrative. This material
+        explains general credit analysis concepts and is not a reproduction
+        of any rating agency's proprietary methodology. Regulatory
+        requirements and agency methodologies should be checked against
+        their latest official publications.
+      </p>
+    </div>
+
+  </div>
+</section>
+<!-- END MODULE 2 -->
   <!-- CURRICULUM -->
 <section class="cr-section" id="curriculum">
   <div class="cr-wrap">
