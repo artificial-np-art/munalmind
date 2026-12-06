@@ -1359,3 +1359,83 @@ header .nav-cta {
         font-size: 25px !important;
     }
 }
+
+/* =========================================
+   HOMEPAGE — PRACTICE SECTION
+========================================= */
+
+.practice-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+    border-top: 1px solid #222222;
+    border-bottom: 1px solid #d8d8d8;
+}
+
+.practice-grid .card {
+    background: transparent !important;
+    border: none !important;
+    border-right: 1px solid #d8d8d8 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 28px 25px 30px 0 !important;
+    margin: 0 !important;
+}
+
+.practice-grid .card:not(:first-child) {
+    padding-left: 25px !important;
+}
+
+.practice-grid .card:last-child {
+    border-right: none !important;
+}
+
+.practice-grid .card:hover {
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+.practice-grid .num {
+    color: #536b65 !important;
+    font-family: Arial, sans-serif !important;
+    font-size: 12px !important;
+    letter-spacing: 1.3px;
+}
+
+.practice-grid .card h3 {
+    color: #171717 !important;
+    font-family: Georgia, "Times New Roman", serif !important;
+    font-size: 23px !important;
+    font-weight: 400 !important;
+    line-height: 1.35;
+    margin: 16px 0 12px;
+}
+
+.practice-grid .card p {
+    color: #555555 !important;
+    font-size: 16px !important;
+    line-height: 1.75 !important;
+}
+
+.practice-grid .card .go {
+    color: #345d59 !important;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+@media (max-width: 700px) {
+    .practice-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .practice-grid .card,
+    .practice-grid .card:not(:first-child) {
+        border-right: none !important;
+        border-bottom: 1px solid #d8d8d8 !important;
+        padding: 24px 0 !important;
+    }
+
+    .practice-grid .card:last-child {
+        border-bottom: none !important;
+    }
+}
