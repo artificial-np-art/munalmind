@@ -1289,3 +1289,73 @@ header .nav-cta {
         font-size: 17px !important;
     }
 }
+
+/* =========================================
+   HOMEPAGE — KNOWLEDGE AREA EDITORIAL GRID
+========================================= */
+
+.focus-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 36px;
+    border-top: 1px solid #222222;
+}
+
+.focus-card {
+    background: #ffffff !important;
+    border: none !important;
+    border-bottom: 1px solid #d8d8d8 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 30px 10px 32px 0 !important;
+    color: #171717 !important;
+    transition: none !important;
+}
+
+.focus-card:hover {
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+.focus-number {
+    color: #536b65 !important;
+    font-family: Arial, sans-serif !important;
+    font-size: 12px !important;
+    letter-spacing: 1.5px;
+}
+
+.focus-card h3 {
+    color: #171717 !important;
+    font-family: Georgia, "Times New Roman", serif !important;
+    font-size: 27px !important;
+    font-weight: 400 !important;
+    line-height: 1.3;
+    margin: 16px 0 12px !important;
+}
+
+.focus-card p {
+    color: #555555 !important;
+    font-size: 17px !important;
+    line-height: 1.75 !important;
+}
+
+.focus-card .go {
+    color: #345d59 !important;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+@media (max-width: 700px) {
+    .focus-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .focus-card {
+        padding: 25px 0 !important;
+    }
+
+    .focus-card h3 {
+        font-size: 25px !important;
+    }
+}
