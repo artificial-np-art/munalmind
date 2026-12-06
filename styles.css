@@ -56,3 +56,144 @@ h2{line-height:1.2}p{margin-top:0;margin-bottom:12px}.section p:last-child{margi
 .journal-featured .go:hover {
   text-decoration: underline;
 }
+/* THE RISK JOURNAL — ARTICLE LAYOUT */
+
+body {
+  overflow-x: hidden;
+}
+
+.page-hero .wrap,
+.section .wrap {
+  width: min(100% - 40px, 1080px);
+  margin-inline: auto;
+}
+
+.page-hero .page-title {
+  max-width: 900px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.section .prose {
+  max-width: 820px;
+  margin-inline: auto;
+  font-size: 1.05rem;
+  line-height: 1.85;
+}
+
+.prose h2 {
+  margin-top: 58px;
+  margin-bottom: 20px;
+  font-size: 1.65rem;
+  line-height: 1.35;
+}
+
+.prose h3 {
+  margin-top: 34px;
+  margin-bottom: 16px;
+  font-size: 1.3rem;
+  line-height: 1.4;
+}
+
+.prose p {
+  margin-bottom: 20px;
+}
+
+.prose ul,
+.prose ol {
+  padding-left: 26px;
+  margin: 18px 0 26px;
+}
+
+.prose li {
+  margin-bottom: 12px;
+  line-height: 1.75;
+}
+
+.prose figure.card {
+  margin: 38px 0;
+  padding: 28px;
+  border-radius: 12px;
+  background: #f7f8f6;
+  border: 1px solid #e1e7e3;
+  box-shadow: 0 5px 20px rgba(16, 43, 43, 0.045);
+}
+
+.prose figure h3 {
+  margin-top: 8px;
+}
+
+.prose figcaption {
+  display: block;
+  margin-top: 22px;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.cr-section {
+  margin-top: 52px;
+  padding: 30px;
+  background: #f7f8f6;
+  border-radius: 12px;
+  border: 1px solid #e1e7e3;
+}
+
+.cr-wrap {
+  max-width: 100%;
+  margin-inline: auto;
+}
+
+.cr-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 22px 0;
+}
+
+.cr-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+}
+
+.cr-table th,
+.cr-table td {
+  padding: 14px 16px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid #dfe5e1;
+}
+
+.cr-table th {
+  background: #eaf0ec;
+  color: #102b2b;
+}
+
+.comments-section {
+  margin-top: 50px;
+}
+
+@media (max-width: 700px) {
+  .page-hero .wrap,
+  .section .wrap {
+    width: min(100% - 28px, 1080px);
+  }
+
+  .section .prose {
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+
+  .prose h2 {
+    margin-top: 42px;
+    font-size: 1.4rem;
+  }
+
+  .prose figure.card,
+  .cr-section {
+    padding: 18px;
+  }
+
+  .cr-table {
+    min-width: 580px;
+  }
+}
