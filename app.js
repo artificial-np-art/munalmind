@@ -5,7 +5,7 @@ const fvBtn=document.getElementById('fv-calc');if(fvBtn)fvBtn.addEventListener('
 const quiz=document.getElementById('quiz-submit');if(quiz)quiz.addEventListener('click',()=>{let score=0;document.querySelectorAll('.question').forEach(q=>{let chosen=q.querySelector('input:checked');if(chosen&&chosen.value==='correct')score++});document.getElementById('quiz-result').textContent=`You scored ${score} out of ${document.querySelectorAll('.question').length}. Review the explanations and try again.`});
 
 
-/* Munal Mind visitor counter */
+/* CuriousMunal visitor counter */
 (async function visitorCounter() {
   const nodes = [...document.querySelectorAll('[data-visitor-count]')];
   if (!nodes.length) return;
@@ -37,7 +37,7 @@ const quiz=document.getElementById('quiz-submit');if(quiz)quiz.addEventListener(
   }
 })();
 
-/* Munal Mind Giscus comments */
+/* CuriousMunal Giscus comments */
 (function comments() {
   const host = document.querySelector('[data-comments]');
   if (!host) return;
