@@ -3452,6 +3452,639 @@
   <h3>Lesson 11 summary</h3>
   <p>A credit rating is an integrated, forward-looking assessment of credit risk. It requires sound financial analysis, qualitative judgement, consistent application of methodology, analytical independence and clear documentation. Models and scorecards support the process, but they do not replace critical thinking.</p>
 </section>
+<!-- Munal Mind | Credit & Risk Course | Lessons 12–24
+     Insert this entire block immediately BEFORE:
+     <section class="course-section" id="assessment">
+     Do not replace the existing Lessons 1–11 or the assessment section.
+-->
+
+<section class="course-section" id="rating-scales-default-risk">
+  <h2>Lesson 12: Credit Rating Scales, Default Risk and Rating Migration</h2>
+  <p><strong>Learning objectives:</strong> Interpret rating scales, distinguish issuer and instrument ratings, understand default-risk measures, and explain rating transitions.</p>
+
+  <h3>12.1 What a credit rating communicates</h3>
+  <p>A credit rating is an opinion about relative credit risk, expressed through a defined rating scale. Depending on the rating type and methodology, it may address an issuer's general capacity to meet financial obligations or the risk associated with a particular debt instrument. A rating is not a guarantee, a recommendation to buy or sell a security, or a measure of market price volatility.</p>
+
+  <h3>12.2 Long-term and short-term scales</h3>
+  <p>Long-term scales generally distinguish degrees of credit risk over a longer horizon. Short-term scales focus on the capacity to meet obligations falling due over a shorter period and may place greater emphasis on liquidity and near-term funding. The symbols and definitions differ between agencies; symbols from different agencies should not be assumed to be directly interchangeable.</p>
+  <table><thead><tr><th>Concept</th><th>Meaning</th></tr></thead><tbody>
+    <tr><td>Investment grade</td><td>A category generally associated with comparatively lower credit risk under the relevant scale.</td></tr>
+    <tr><td>Speculative grade</td><td>A category generally associated with higher credit risk and greater vulnerability to adverse conditions.</td></tr>
+    <tr><td>Rating outlook</td><td>An indication of the likely direction of rating movement over a stated horizon, subject to the agency's definitions.</td></tr>
+    <tr><td>Credit watch / review</td><td>A flag that a rating is under focused review because of a specific event or development.</td></tr>
+  </tbody></table>
+  <p>Some markets use national scales to rank credit risk within a country. A national-scale rating should not be interpreted as directly equivalent to a global-scale rating because the comparison universe and scale meaning differ.</p>
+
+  <h3>12.3 Issuer ratings and instrument ratings</h3>
+  <p>An issuer rating assesses the general creditworthiness of an entity. An instrument or issue rating may differ because of seniority, security, guarantees, structural subordination, covenants, or expected recovery in default. The analyst must identify exactly what is being rated and the obligations covered.</p>
+
+  <h3>12.4 Probability of default and loss measures</h3>
+  <ul>
+    <li><strong>Probability of Default (PD):</strong> The likelihood that an obligor will default over a specified time horizon, under a defined default criterion.</li>
+    <li><strong>Loss Given Default (LGD):</strong> The proportion of exposure expected to be lost if default occurs, after considering recoveries and relevant costs.</li>
+    <li><strong>Exposure at Default (EAD):</strong> The amount expected to be outstanding when default occurs.</li>
+    <li><strong>Expected Loss (EL):</strong> A simplified expression is PD × LGD × EAD.</li>
+  </ul>
+  <p><strong>Worked example:</strong> If one-year PD is 2%, LGD is 45%, and EAD is NPR 10 million, expected loss is 0.02 × 0.45 × NPR 10 million = <strong>NPR 90,000</strong>. This is a simplified expected-loss calculation, not a complete pricing or capital model.</p>
+
+  <h3>12.5 Default definitions and time horizons</h3>
+  <p>Default definitions may include failure to pay principal or interest when due, distressed restructuring, insolvency events, or other criteria specified by the applicable framework. Payment grace periods, materiality thresholds and treatment of technical defaults vary by methodology and regulation. Analysts must apply the definition consistently and distinguish temporary payment delays from a formal default event.</p>
+
+  <h3>12.6 Rating migration and transition matrices</h3>
+  <p>Rating migration describes movement between rating categories over time. A transition matrix shows the proportion of entities that move from each starting category to each ending category during a defined observation period. It can help evaluate rating stability and portfolio movement, but it does not predict an individual borrower's future with certainty.</p>
+  <p><strong>Illustration:</strong> If 100 entities begin a year in a category and 8 are downgraded by year-end, the one-year downgrade frequency for that starting cohort is 8%, subject to the study's treatment of defaults, withdrawals and missing observations.</p>
+
+  <h3>12.7 Rating performance and limitations</h3>
+  <p>Rating performance can be studied through default rates by rating category, transition rates, upgrade and downgrade frequencies, stability measures and rating accuracy tests. Results depend on sample size, economic cycle, sector mix, observation period and default definition. A rating is an opinion at a point in time and must be monitored as circumstances change.</p>
+
+  <h3>12.8 Nepal-focused application</h3>
+  <p>For a Nepalese issuer, analysts should understand the applicable national rating scale and regulatory requirements, while also recognising country-specific influences such as foreign-exchange availability, import dependence, interest-rate conditions, infrastructure constraints and sector concentration. Do not infer a global-scale equivalent from a national-scale symbol without an explicitly established mapping.</p>
+
+  <h3>Knowledge check</h3>
+  <details><summary><strong>1.</strong> Is a credit rating a guarantee that an issuer will repay?</summary><p><strong>Answer:</strong> No. It is an opinion about credit risk and cannot guarantee repayment.</p></details>
+  <details><summary><strong>2.</strong> Calculate expected loss for PD 3%, LGD 40% and EAD NPR 5 million.</summary><p><strong>Answer:</strong> 0.03 × 0.40 × 5,000,000 = NPR 60,000.</p></details>
+  <details><summary><strong>3.</strong> Why may an instrument rating differ from an issuer rating?</summary><p><strong>Answer:</strong> Seniority, security, guarantees, structural position and expected recovery may change the risk of a particular instrument.</p></details>
+
+  <h3>Practical exercise</h3>
+  <p>Choose a fictional issuer and define its rating subject, time horizon and default criteria. Prepare a short note explaining why its issuer rating could differ from the rating of a secured senior loan or a subordinated bond.</p>
+</section>
+
+<section class="course-section" id="instrument-analysis">
+  <h2>Lesson 13: Debt Instruments, Structural Risk and Recovery Analysis</h2>
+  <p><strong>Learning objectives:</strong> Understand how instrument structure affects creditor risk, analyse repayment priority and assess recovery considerations.</p>
+
+  <h3>13.1 Why instrument structure matters</h3>
+  <p>Two instruments issued by the same borrower can carry different credit risk. Their ranking in the capital structure, security package, guarantees, repayment terms and legal enforceability may differ. The analyst must distinguish the borrower's overall ability to pay from the relative protection available to a specific creditor.</p>
+
+  <h3>13.2 Common debt instruments</h3>
+  <table><thead><tr><th>Instrument</th><th>Key analytical considerations</th></tr></thead><tbody>
+    <tr><td>Term loan</td><td>Amortisation, interest reset, security, covenants and refinancing requirements.</td></tr>
+    <tr><td>Working capital facility</td><td>Drawing patterns, renewal risk, borrowing-base quality and self-liquidating cash flows.</td></tr>
+    <tr><td>Debenture / bond</td><td>Coupon, maturity, ranking, redemption terms and investor protections.</td></tr>
+    <tr><td>Subordinated debt</td><td>Contractual ranking behind senior obligations and potentially lower recovery.</td></tr>
+    <tr><td>Lease liability</td><td>Fixed payment commitments, asset dependence and treatment under the applicable methodology.</td></tr>
+    <tr><td>Guarantee or letter of credit</td><td>Contingent exposure, trigger conditions, counterparty and reimbursement obligations.</td></tr>
+  </tbody></table>
+
+  <h3>13.3 Capital structure and payment waterfall</h3>
+  <p>In a simplified insolvency waterfall, claims may be paid according to statutory priority and contractual ranking. Secured creditors may have claims over specified collateral; senior unsecured creditors rank according to applicable law and contract; subordinated creditors rank lower; equity generally absorbs losses first. Actual priority is jurisdiction-specific and may be affected by employee, tax, insolvency and other statutory claims.</p>
+
+  <h3>13.4 Security and collateral analysis</h3>
+  <p>Collateral analysis should consider ownership, valuation date, marketability, legal perfection, prior charges, insurance, physical condition, location, enforcement costs and time to realise proceeds. A valuation is not the same as cash recovery. Forced-sale proceeds may be materially below an orderly market valuation.</p>
+  <p><strong>Illustration:</strong> A property is valued at NPR 20 million. Applying a 30% haircut gives an indicative stressed value of NPR 14 million. If prior claims and enforcement costs total NPR 2 million, the indicative amount available to the lender is NPR 12 million, before considering legal uncertainties or time value.</p>
+
+  <h3>13.5 Guarantees and support</h3>
+  <p>Assess the guarantor's own creditworthiness, legal capacity, guarantee scope, duration, enforceability, conditions and willingness to support. A guarantee from a financially weak or highly correlated entity may provide limited protection. Avoid double-counting support already reflected in the obligor's assessment.</p>
+
+  <h3>13.6 Recovery analysis</h3>
+  <p>Recovery analysis estimates what creditors may receive after default, taking account of asset values, security, ranking, enterprise value, insolvency costs and timing. Recovery is uncertain and may vary materially by economic conditions and legal process.</p>
+
+  <h3>13.7 Structural subordination</h3>
+  <p>Debt issued by a holding company may be structurally subordinated to debt at operating subsidiaries when subsidiary cash flows and assets are first available to meet subsidiary obligations. Analysts should map the group structure, debt locations, guarantees, cash upstreaming restrictions and minority interests.</p>
+
+  <h3>13.8 Case study: project finance borrower</h3>
+  <p><em>Fictional Nepal-focused example.</em> A hydropower project company has a long-term bank loan secured by project assets and assigned project receivables. The analyst should examine construction completion, operating performance, hydrology, power-purchase arrangements, insurance, permits, lender security, reserve accounts and the enforceability of assigned cash flows. The existence of a power-purchase agreement or collateral does not by itself eliminate construction, operating, counterparty or liquidity risk.</p>
+
+  <h3>Knowledge check</h3>
+  <details><summary><strong>1.</strong> Does collateral value automatically equal lender recovery?</summary><p><strong>Answer:</strong> No. Recovery depends on enforceability, prior claims, sale discounts, costs, time and market conditions.</p></details>
+  <details><summary><strong>2.</strong> What is structural subordination?</summary><p><strong>Answer:</strong> It arises when a creditor at a holding company has a claim behind creditors at operating subsidiaries with respect to subsidiary assets and cash flows.</p></details>
+  <details><summary><strong>3.</strong> Name two factors to test in a guarantee.</summary><p><strong>Answer:</strong> Examples include enforceability, scope, duration, guarantor capacity and conditions for invocation.</p></details>
+
+  <h3>Practical exercise</h3>
+  <p>Draw a simple group structure with a holding company and two subsidiaries. Place debt at each entity and explain which creditors may have first access to the operating subsidiaries' assets and cash flows.</p>
+</section>
+
+<section class="course-section" id="credit-monitoring-surveillance">
+  <h2>Lesson 14: Credit Monitoring, Surveillance and Early Warning Systems</h2>
+  <p><strong>Learning objectives:</strong> Design a monitoring framework, identify early warning indicators and determine when a credit review is warranted.</p>
+
+  <h3>14.1 Why monitoring is essential</h3>
+  <p>Credit quality changes over time. Monitoring tests whether the assumptions supporting an earlier assessment remain valid. It should be systematic, proportionate to risk and responsive to material events. Monitoring does not mean waiting for annual financial statements; significant developments may require prompt review.</p>
+
+  <h3>14.2 Core monitoring dimensions</h3>
+  <ul>
+    <li>Financial performance against budget, forecasts and covenants.</li>
+    <li>Debt servicing, overdue obligations and refinancing progress.</li>
+    <li>Liquidity, bank lines, cash balances and working capital.</li>
+    <li>Business volumes, margins, customers, suppliers and market position.</li>
+    <li>Management changes, ownership disputes, governance and related-party transactions.</li>
+    <li>Regulatory, legal, environmental, operational and technological developments.</li>
+    <li>Collateral values, insurance, security perfection and guarantee status.</li>
+  </ul>
+
+  <h3>14.3 Early warning indicators</h3>
+  <table><thead><tr><th>Indicator</th><th>Possible credit implication</th></tr></thead><tbody>
+    <tr><td>Repeated covenant breaches</td><td>Weakening financial headroom or deteriorating compliance.</td></tr>
+    <tr><td>Rising receivable days</td><td>Slower collections and potential cash-flow pressure.</td></tr>
+    <tr><td>Falling operating margin</td><td>Cost pressure, weaker pricing power or lower efficiency.</td></tr>
+    <tr><td>Frequent short-term borrowing to fund long-term assets</td><td>Maturity mismatch and refinancing pressure.</td></tr>
+    <tr><td>Delayed financial information</td><td>Reduced transparency or operational difficulties; investigate before concluding.</td></tr>
+    <tr><td>Auditor qualification or resignation</td><td>Potential reporting, control or accounting concerns.</td></tr>
+    <tr><td>Key customer or supplier loss</td><td>Revenue disruption or input-supply vulnerability.</td></tr>
+    <tr><td>Payment delays</td><td>Possible liquidity stress or emerging default risk.</td></tr>
+  </tbody></table>
+
+  <h3>14.4 Building an early warning system</h3>
+  <p>An effective system defines indicators, thresholds, data owners, review frequency, escalation routes and required actions. Thresholds should be tailored to sector, borrower size, business model and risk appetite rather than copied mechanically across all entities.</p>
+  <p><strong>Illustration:</strong> A lender may flag a borrower when DSCR falls below a defined internal threshold, receivable days rise sharply, or a covenant is breached. A flag prompts investigation; it does not automatically prove default or dictate a rating action.</p>
+
+  <h3>14.5 Surveillance workflow</h3>
+  <ol>
+    <li>Collect updated financial and operational information.</li>
+    <li>Validate completeness, consistency and reliability.</li>
+    <li>Compare actual performance with prior assumptions and forecasts.</li>
+    <li>Identify new risks, mitigants and trigger events.</li>
+    <li>Determine whether a full review, focused review or no rating change is appropriate.</li>
+    <li>Document conclusions, approvals, communication and next review date.</li>
+  </ol>
+
+  <h3>14.6 Data quality and escalation</h3>
+  <p>Monitoring depends on timely and reliable information. Analysts should record missing data, contradictory disclosures, management explanations and unresolved questions. Escalation should be prompt when payment default, fraud indicators, material litigation, covenant breach or other significant events arise.</p>
+
+  <h3>14.7 Case study: deteriorating working capital</h3>
+  <p><em>Fictional example.</em> A distributor's revenue remains stable, but receivable days rise from 45 to 78, inventory days rise from 50 to 72, and short-term borrowing increases. The analyst should test customer ageing, inventory obsolescence, supplier terms, cash conversion cycle, bank utilisation and post-period collections. Stable revenue alone should not be interpreted as stable credit quality.</p>
+
+  <h3>Knowledge check</h3>
+  <details><summary><strong>1.</strong> Is an early warning flag itself a rating downgrade?</summary><p><strong>Answer:</strong> No. It is a trigger for investigation and assessment under the relevant process.</p></details>
+  <details><summary><strong>2.</strong> Why compare actual results with prior forecasts?</summary><p><strong>Answer:</strong> To test assumptions, identify deviations and understand whether repayment capacity has changed.</p></details>
+  <details><summary><strong>3.</strong> Name three useful early warning indicators.</summary><p><strong>Answer:</strong> Examples include covenant breaches, rising receivable days, falling margins, overdue payments and increasing short-term borrowing.</p></details>
+
+  <h3>Practical exercise</h3>
+  <p>Create a monitoring dashboard for a medium-sized borrower with at least eight indicators. For each indicator, define the information source, review frequency, warning threshold and escalation action.</p>
+</section>
+
+<section class="course-section" id="stress-testing-sensitivity">
+  <h2>Lesson 15: Stress Testing, Sensitivity Analysis and Scenario Planning</h2>
+  <p><strong>Learning objectives:</strong> Design plausible stress scenarios, quantify their impact on repayment capacity and interpret model results critically.</p>
+
+  <h3>15.1 Stress testing versus forecasting</h3>
+  <p>A forecast estimates a plausible future outcome based on stated assumptions. A stress test examines how a borrower or portfolio may perform under adverse but plausible conditions. Sensitivity analysis changes one or a small number of assumptions to isolate their effect. Scenario analysis changes several related assumptions to represent a coherent economic or business environment.</p>
+
+  <h3>15.2 Select relevant risk drivers</h3>
+  <p>Drivers may include sales volume, selling price, input costs, interest rates, foreign exchange rates, exchange-rate availability, collection periods, commodity prices, hydrology, construction delays, occupancy, regulatory changes and refinancing conditions. The selected drivers should be material to the borrower's business model.</p>
+
+  <h3>15.3 Worked sensitivity example</h3>
+  <p>A manufacturer has base-case EBITDA of NPR 60 million and annual interest of NPR 20 million. EBITDA-based interest coverage is 3.0 times. If EBITDA falls by 20% to NPR 48 million, coverage falls to 2.4 times. If interest expense simultaneously rises by 15% to NPR 23 million, coverage falls to approximately <strong>2.09 times</strong> (48 ÷ 23).</p>
+
+  <h3>15.4 Scenario design</h3>
+  <table><thead><tr><th>Scenario</th><th>Illustrative assumptions</th><th>Purpose</th></tr></thead><tbody>
+    <tr><td>Base case</td><td>Management's supportable operating assumptions, independently challenged.</td><td>Establish expected performance.</td></tr>
+    <tr><td>Downside case</td><td>Lower sales, margin compression and slower collections.</td><td>Test ordinary adverse conditions.</td></tr>
+    <tr><td>Severe but plausible case</td><td>Material demand shock, input cost spike and tighter funding.</td><td>Assess resilience and liquidity needs.</td></tr>
+  </tbody></table>
+
+  <h3>15.5 Liquidity and covenant stress</h3>
+  <p>Stress testing should go beyond profitability. Model monthly cash balances, undrawn facilities, debt maturities, covenant headroom, working capital and minimum operating cash requirements. A profitable borrower can still fail if cash is unavailable when obligations fall due.</p>
+
+  <h3>15.6 Nepal-specific risk examples</h3>
+  <ul>
+    <li><strong>Hydropower:</strong> Lower generation, hydrological variability, transmission constraints, delayed commercial operation and construction-cost overruns.</li>
+    <li><strong>Tourism:</strong> Lower occupancy, cancellations, seasonality and external travel disruptions.</li>
+    <li><strong>Manufacturing:</strong> Imported input cost increases, foreign-exchange movements, power reliability and weaker domestic demand.</li>
+    <li><strong>Trading:</strong> Inventory price declines, slow collections, import restrictions and working-capital tightening.</li>
+  </ul>
+
+  <h3>15.7 Model governance and interpretation</h3>
+  <p>Document the scenario rationale, source of assumptions, model limitations, management actions and results. Avoid false precision. A stress result is not a prediction; it is a structured way to understand vulnerabilities and possible responses.</p>
+
+  <h3>Knowledge check</h3>
+  <details><summary><strong>1.</strong> What is the difference between sensitivity and scenario analysis?</summary><p><strong>Answer:</strong> Sensitivity analysis isolates the effect of changing selected assumptions; scenario analysis combines related changes into a coherent future situation.</p></details>
+  <details><summary><strong>2.</strong> Why stress-test liquidity as well as profit?</summary><p><strong>Answer:</strong> Debt must be paid when due. A borrower may report profit but lack sufficient cash or funding access.</p></details>
+  <details><summary><strong>3.</strong> Is a severe stress scenario a forecast?</summary><p><strong>Answer:</strong> No. It is an adverse but plausible test of resilience, not necessarily the most likely outcome.</p></details>
+
+  <h3>Practical exercise</h3>
+  <p>Build three scenarios for a fictional hotel. Change occupancy, average room rate, operating costs and interest expense. Calculate EBITDA and debt-service coverage under each scenario, then identify the first point at which liquidity becomes inadequate.</p>
+</section>
+
+<section class="course-section" id="restructuring-workout-recovery">
+  <h2>Lesson 16: Financial Distress, Debt Restructuring and Recovery</h2>
+  <p><strong>Learning objectives:</strong> Recognise financial distress, distinguish viable from non-viable borrowers and understand restructuring alternatives and recovery processes.</p>
+
+  <h3>16.1 Understanding financial distress</h3>
+  <p>Financial distress occurs when a borrower experiences significant difficulty meeting financial obligations or maintaining sustainable operations. Warning signs may include recurring cash deficits, overdue debt, covenant breaches, supplier arrears, loss of market access and dependence on repeated refinancing.</p>
+
+  <h3>16.2 Diagnose the cause before choosing a solution</h3>
+  <p>Distress may arise from temporary liquidity pressure, excessive leverage, weak operating performance, poor governance, fraud, external shocks or a structurally unviable business model. The diagnosis matters: short-term liquidity support will not repair a fundamentally unprofitable business.</p>
+
+  <h3>16.3 Restructuring options</h3>
+  <table><thead><tr><th>Option</th><th>Potential effect</th><th>Key risk</th></tr></thead><tbody>
+    <tr><td>Tenor extension</td><td>Reduces near-term instalments.</td><td>May defer rather than solve over-indebtedness.</td></tr>
+    <tr><td>Grace period</td><td>Provides time for operations or project cash flows to recover.</td><td>Interest may accumulate and total debt may rise.</td></tr>
+    <tr><td>Interest reduction</td><td>Lowers debt-service burden.</td><td>May require creditor concessions.</td></tr>
+    <tr><td>Debt-to-equity conversion</td><td>Reduces contractual debt obligations.</td><td>Dilution, valuation and governance complexity.</td></tr>
+    <tr><td>Asset sale</td><td>Generates liquidity and reduces debt.</td><td>May weaken future earning capacity.</td></tr>
+    <tr><td>New equity injection</td><td>Strengthens capital and liquidity.</td><td>Depends on sponsor capacity and commitment.</td></tr>
+  </tbody></table>
+
+  <h3>16.4 Viability assessment</h3>
+  <p>Assess whether the core business can generate sustainable positive cash flow after realistic operational changes. Examine market demand, cost structure, management capability, capital expenditure needs, debt burden, creditor coordination and availability of new funding. Compare restructuring value with liquidation or enforcement alternatives where relevant.</p>
+
+  <h3>16.5 Recovery analysis and creditor coordination</h3>
+  <p>Recovery depends on asset realisation, legal priority, security, insolvency costs, time, competing claims and the ability to preserve going-concern value. Multiple lenders may need to coordinate standstill arrangements, information sharing, inter-creditor priorities and a common restructuring plan.</p>
+
+  <h3>16.6 Rating implications</h3>
+  <p>Restructuring may signal increased credit risk, but its treatment depends on the facts and applicable rating methodology. A distressed exchange or concession granted because of financial difficulty may meet a default definition in some frameworks. Analysts should not assume that extending a loan automatically cures default or restores credit quality.</p>
+
+  <h3>16.7 Nepal-focused case</h3>
+  <p><em>Fictional example.</em> A construction contractor faces delayed receivables from projects, high interest costs and overdue bank facilities. Before supporting a restructuring proposal, an analyst should verify certified receivables, contract enforceability, project completion costs, claims and disputes, cash-flow timing, sponsor support and the viability of the remaining order book.</p>
+
+  <h3>Knowledge check</h3>
+  <details><summary><strong>1.</strong> Why is the cause of distress important?</summary><p><strong>Answer:</strong> A temporary liquidity shortage may be addressed differently from structural insolvency or an unviable business model.</p></details>
+  <details><summary><strong>2.</strong> Does a tenor extension always improve credit quality?</summary><p><strong>Answer:</strong> No. It may ease near-term payments but can leave leverage and underlying repayment weakness unresolved.</p></details>
+  <details><summary><strong>3.</strong> What should be compared when assessing a restructuring?</summary><p><strong>Answer:</strong> The expected value and feasibility of restructuring should be compared with realistic enforcement or liquidation outcomes, subject to law and creditor rights.</p></details>
+
+  <h3>Practical exercise</h3>
+  <p>Prepare a restructuring assessment for a fictional borrower. Identify the cause of distress, test business viability, propose two restructuring options and explain the risks that remain after restructuring.</p>
+</section>
+
+<section class="course-section" id="portfolio-credit-risk">
+  <h2>Lesson 17: Credit Portfolio Risk, Concentration and Diversification</h2>
+  <p><strong>Learning objectives:</strong> Understand portfolio-level credit risk, measure concentration and explain why diversification does not eliminate systemic risk.</p>
+
+  <h3>17.1 Single-name risk versus portfolio risk</h3>
+  <p>Single-name analysis focuses on an individual borrower or instrument. Portfolio analysis examines the combined risk of multiple exposures, including concentration, correlation, common risk drivers and the distribution of losses. A portfolio of individually acceptable borrowers may still be vulnerable if they depend on the same sector, region, commodity or funding source.</p>
+
+  <h3>17.2 Concentration risk</h3>
+  <p>Concentration can arise by borrower, connected group, industry, geography, product, collateral type, currency, maturity or common counterparty. Exposure limits and monitoring should reflect both direct and indirect concentrations.</p>
+
+  <h3>17.3 Simple concentration measures</h3>
+  <p>A basic measure is the share of total exposure represented by a borrower or sector. The Herfindahl-Hirschman Index (HHI) can also be used as a concentration indicator by summing squared exposure shares.</p>
+  <p><strong>Example:</strong> A portfolio has exposure shares of 50%, 30% and 20%. HHI = 0.50² + 0.30² + 0.20² = <strong>0.38</strong> (or 3,800 when shares are expressed as percentages). The interpretation depends on the scale and context; it is not a direct probability of loss.</p>
+
+  <h3>17.4 Diversification and correlation</h3>
+  <p>Diversification can reduce idiosyncratic risk when exposures respond differently to events. It is less effective when borrowers are exposed to common macroeconomic or sector shocks. Correlation may increase during periods of market stress, so historical diversification benefits should not be assumed to persist.</p>
+
+  <h3>17.5 Portfolio expected loss</h3>
+  <p>At a simplified level, expected loss across exposures can be estimated by summing PD × LGD × EAD for each exposure. Portfolio unexpected loss is more complex because it depends on the distribution of outcomes, correlation and concentration. Do not treat the sum of expected losses as a complete measure of tail risk.</p>
+
+  <h3>17.6 Portfolio monitoring</h3>
+  <ul>
+    <li>Exposure by borrower, group, sector, geography and rating category.</li>
+    <li>Top obligor shares and connected-party exposure.</li>
+    <li>Rating migration, overdue balances and default trends.</li>
+    <li>Maturity concentration and refinancing needs.</li>
+    <li>Collateral and guarantor concentration.</li>
+    <li>Stress results under common macroeconomic and sector scenarios.</li>
+  </ul>
+
+  <h3>17.7 Nepal-focused application</h3>
+  <p>A financial institution with substantial exposure to hydropower, construction and real estate may face correlated risks through interest rates, project delays, liquidity conditions, policy changes and domestic demand. Sector labels alone are not sufficient: examine common sponsors, contractors, off-takers, lenders and geographic hazards.</p>
+
+  <h3>Knowledge check</h3>
+  <details><summary><strong>1.</strong> Why can a portfolio of strong borrowers still be concentrated?</summary><p><strong>Answer:</strong> They may share the same sector, sponsor, geography, customer, commodity or macroeconomic risk drivers.</p></details>
+  <details><summary><strong>2.</strong> What does HHI measure?</summary><p><strong>Answer:</strong> It is an indicator of concentration based on the sum of squared exposure shares.</p></details>
+  <details><summary><strong>3.</strong> Does diversification eliminate systemic risk?</summary><p><strong>Answer:</strong> No. Common shocks and rising correlations can affect many exposures at once.</p></details>
+
+  <h3>Practical exercise</h3>
+  <p>Construct a fictional portfolio of ten borrowers across four sectors. Calculate sector shares and identify the largest concentrations. Propose three actions to reduce vulnerability without assuming that all exposures can be sold immediately.</p>
+</section>
+
+<section class="course-section" id="credit-risk-models">
+  <h2>Lesson 18: Credit Risk Modelling, Scorecards and Model Validation</h2>
+  <p><strong>Learning objectives:</strong> Understand common credit-risk models, interpret model performance and apply sound model governance.</p>
+
+  <h3>18.1 What credit-risk models do</h3>
+  <p>Credit-risk models use data and statistical or analytical techniques to estimate risk, classify borrowers, support decisions or measure portfolio outcomes. They can support origination, pricing, monitoring, provisioning and capital assessment. Their purpose and target variable must be clearly defined.</p>
+
+  <h3>18.2 Common model approaches</h3>
+  <ul>
+    <li><strong>Expert scorecards:</strong> Structured assessment using defined factors and assigned points.</li>
+    <li><strong>Statistical scorecards:</strong> Models such as logistic regression that estimate the relationship between borrower characteristics and a defined outcome.</li>
+    <li><strong>Decision trees:</strong> Split observations into groups using selected variables and thresholds.</li>
+    <li><strong>Machine learning:</strong> Methods such as random forests or gradient boosting may capture complex relationships but can be harder to interpret.</li>
+    <li><strong>Behavioural models:</strong> Use account conduct and observed performance to identify changing risk.</li>
+  </ul>
+
+  <h3>18.3 Model development lifecycle</h3>
+  <ol>
+    <li>Define the business purpose, population, outcome and prediction horizon.</li>
+    <li>Collect relevant, lawful and representative data.</li>
+    <li>Clean data and examine missing values, outliers and possible bias.</li>
+    <li>Select features using sound reasoning and appropriate statistical methods.</li>
+    <li>Separate development, validation and test samples appropriately.</li>
+    <li>Assess discrimination, calibration, stability and practical usefulness.</li>
+    <li>Document assumptions, limitations, approvals and monitoring requirements.</li>
+  </ol>
+
+  <h3>18.4 Model performance concepts</h3>
+  <table><thead><tr><th>Measure</th><th>What it indicates</th></tr></thead><tbody>
+    <tr><td>Discrimination</td><td>Ability to rank higher-risk cases above lower-risk cases.</td></tr>
+    <tr><td>Calibration</td><td>How closely estimated probabilities align with observed event frequencies.</td></tr>
+    <tr><td>Accuracy</td><td>Correct classifications at a selected threshold; can be misleading with rare defaults.</td></tr>
+    <tr><td>Stability</td><td>Whether model inputs and outputs remain reasonably consistent over time.</td></tr>
+    <tr><td>Population drift</td><td>Changes in the characteristics of the population to which the model is applied.</td></tr>
+  </tbody></table>
+
+  <h3>18.5 Overfitting, leakage and bias</h3>
+  <p>Overfitting occurs when a model learns noise in development data and performs poorly on new observations. Data leakage occurs when information unavailable at the intended decision time enters model development. Bias may arise from unrepresentative data, unsuitable variables or historical decisions that reflect unequal treatment. These issues require active testing and governance.</p>
+
+  <h3>18.6 Model validation and ongoing monitoring</h3>
+  <p>Validation should be sufficiently independent of model development and cover conceptual soundness, data, implementation, performance, limitations and intended use. Monitoring should identify deterioration, drift, changes in default patterns and the need for recalibration or redevelopment. Overrides should be governed, recorded and analysed.</p>
+
+  <h3>18.7 Nepal context and data limitations</h3>
+  <p>In markets where default histories, consistent borrower data or long time series are limited, model development requires particular care. Analysts should assess sample representativeness, reporting quality, sector coverage, macroeconomic regime changes and whether external data can be used appropriately. A sophisticated algorithm cannot compensate for weak data.</p>
+
+  <h3>Knowledge check</h3>
+  <details><summary><strong>1.</strong> What is the difference between discrimination and calibration?</summary><p><strong>Answer:</strong> Discrimination ranks risk; calibration tests whether predicted probabilities match observed frequencies.</p></details>
+  <details><summary><strong>2.</strong> What is data leakage?</summary><p><strong>Answer:</strong> It occurs when information that would not be available at the intended prediction time improperly enters model development or testing.</p></details>
+  <details><summary><strong>3.</strong> Can a complex model overcome poor-quality data?</summary><p><strong>Answer:</strong> No. Model complexity does not remove fundamental data limitations and may amplify them.</p></details>
+
+  <h3>Practical exercise</h3>
+  <p>Design a high-level scorecard for small-business borrowers. Define the target outcome, five candidate risk factors, the data needed, two validation measures and three model limitations.</p>
+</section>
+
+<section class="course-section" id="banking-financial-institution-risk">
+  <h2>Lesson 19: Credit Analysis of Banks and Financial Institutions</h2>
+  <p><strong>Learning objectives:</strong> Apply a specialised framework to banks and financial institutions, recognising their balance-sheet structure, regulatory environment and interconnected risks.</p>
+
+  <h3>19.1 Why bank analysis is different</h3>
+  <p>Banks are leveraged financial intermediaries. Their core risks arise from asset quality, funding and liquidity, capital adequacy, profitability, market exposure, governance and the operating environment. Traditional corporate ratios cannot be applied without considering the economics and regulation of financial institutions.</p>
+
+  <h3>19.2 Asset quality and credit concentration</h3>
+  <p>Assess gross and net non-performing loans, loan-loss provisions, write-offs, restructured exposures, overdue trends, collateral quality, sector concentration and connected lending. Examine underwriting standards and recovery performance rather than relying on a single reported NPL ratio.</p>
+
+  <h3>19.3 Capital adequacy</h3>
+  <p>Capital provides a buffer against unexpected losses. Analyse regulatory capital ratios, capital composition, risk-weighted assets, leverage, internal capital generation and the quality of capital instruments. Consider whether rapid asset growth is consuming capital faster than it can be replenished.</p>
+
+  <h3>19.4 Funding and liquidity</h3>
+  <p>Review deposit concentration, funding stability, wholesale funding reliance, maturity mismatch, liquid asset quality, contingent liquidity needs and access to central-bank facilities where relevant. A bank can be solvent but face acute liquidity stress if funding confidence deteriorates.</p>
+
+  <h3>19.5 Earnings and efficiency</h3>
+  <p>Consider net interest margin, cost of funds, fee income, operating expenses, cost-to-income ratio, credit costs and earnings volatility. High profitability may be unsustainable if it depends on excessive risk-taking or under-provisioning.</p>
+
+  <h3>19.6 Governance, regulation and support</h3>
+  <p>Assess board effectiveness, risk management, internal controls, related-party exposures, audit quality, regulatory compliance and ownership. Any expectation of external or government support must be assessed under the applicable methodology and should not be assumed automatically.</p>
+
+  <h3>19.7 Nepal-focused considerations</h3>
+  <p>For a Nepalese bank or financial institution, consider the applicable Nepal Rastra Bank regulatory framework, capital and liquidity requirements, asset classification and provisioning rules, sectoral lending concentrations, deposit competition and the broader economic environment. Regulatory ratios should be interpreted using the rules effective for the period being analysed.</p>
+
+  <h3>Knowledge check</h3>
+  <details><summary><strong>1.</strong> Why is capital adequacy important?</summary><p><strong>Answer:</strong> Capital absorbs losses and supports confidence and the institution's ability to continue operating.</p></details>
+  <details><summary><strong>2.</strong> Can a solvent bank experience liquidity stress?</summary><p><strong>Answer:</strong> Yes. It may have assets exceeding liabilities but lack cash or immediately available funding to meet obligations when due.</p></details>
+  <details><summary><strong>3.</strong> Why examine loan concentration?</summary><p><strong>Answer:</strong> Common exposures can cause correlated losses and weaken asset quality at the same time.</p></details>
+
+  <h3>Practical exercise</h3>
+  <p>Prepare a one-page risk dashboard for a fictional commercial bank covering capital, asset quality, funding, liquidity, profitability, governance and concentration. Explain which two indicators you would investigate first and why.</p>
+</section>
+
+<section class="course-section" id="sovereign-country-risk">
+  <h2>Lesson 20: Sovereign Risk, Country Risk and Macroeconomic Linkages</h2>
+  <p><strong>Learning objectives:</strong> Understand sovereign credit risk and explain how macroeconomic and institutional conditions influence corporate and financial-sector creditworthiness.</p>
+
+  <h3>20.1 Sovereign credit risk</h3>
+  <p>Sovereign risk concerns a government's capacity and willingness to meet its financial obligations. Analysis considers economic strength, fiscal performance, public debt, external position, monetary flexibility, institutional quality and political or geopolitical risks. The assessment is forward-looking and must distinguish ability to pay from willingness to pay.</p>
+
+  <h3>20.2 Fiscal strength</h3>
+  <p>Examine government revenue, expenditure rigidity, fiscal balance, public debt burden, interest costs, debt maturity, currency composition, contingent liabilities and access to funding. Debt sustainability depends not only on the debt ratio but also on growth, interest rates, fiscal capacity and refinancing conditions.</p>
+
+  <h3>20.3 External position</h3>
+  <p>Assess current-account dynamics, exports, imports, remittances, foreign-exchange reserves, external debt service, exchange-rate flexibility and access to external financing. Reserve adequacy should be assessed against the country's import and external payment needs, not in isolation.</p>
+
+  <h3>20.4 Institutional and political factors</h3>
+  <p>Institutional effectiveness, policy predictability, rule of law, public-sector governance, regulatory quality and political stability influence economic resilience and investor confidence. Analysts should use verifiable evidence and distinguish structural characteristics from short-term political developments.</p>
+
+  <h3>20.5 Transmission to corporate credit risk</h3>
+  <ul>
+    <li>Higher interest rates may increase debt-servicing costs for floating-rate borrowers.</li>
+    <li>Foreign-exchange pressure may raise imported input costs or foreign-currency debt burdens.</li>
+    <li>Lower public investment may affect contractors and infrastructure suppliers.</li>
+    <li>Weak household demand may affect consumer-facing businesses.</li>
+    <li>Regulatory or policy changes may alter project economics and operating permissions.</li>
+  </ul>
+
+  <h3>20.6 Nepal-focused analytical lens</h3>
+  <p>For Nepal, relevant areas may include remittance flows, tourism receipts, import dependence, foreign-exchange reserves, fiscal capacity, public debt, infrastructure delivery, hydropower development, trade connectivity and policy implementation. Use current official data and the relevant period; do not rely on outdated macroeconomic figures.</p>
+
+  <h3>20.7 Distinguishing sovereign and transfer risk</h3>
+  <p>Sovereign credit risk is not identical to transfer and convertibility risk. A borrower may be able to generate local-currency cash but face difficulty obtaining or transferring foreign currency to service external obligations. Analyse currency denomination, access to foreign exchange, controls and payment channels.</p>
+
+  <h3>Knowledge check</h3>
+  <details><summary><strong>1.</strong> Name four dimensions of sovereign risk.</summary><p><strong>Answer:</strong> Examples include fiscal strength, external position, economic structure and institutional quality.</p></details>
+  <details><summary><strong>2.</strong> How can foreign-exchange pressure affect a domestic company?</summary><p><strong>Answer:</strong> It can raise imported input costs, constrain access to foreign currency and increase the local-currency burden of foreign-currency debt.</p></details>
+  <details><summary><strong>3.</strong> Is sovereign risk the same as transfer risk?</summary><p><strong>Answer:</strong> No. Transfer risk concerns the ability to obtain and transfer foreign currency for external payments.</p></details>
+
+  <h3>Practical exercise</h3>
+  <p>Prepare a macro-to-credit transmission map for a Nepalese manufacturer that imports raw materials and borrows in local currency. Identify five macroeconomic variables and explain how each could affect cash flow or credit risk.</p>
+</section>
+
+<section class="course-section" id="sector-specific-credit-analysis">
+  <h2>Lesson 21: Sector-Specific Credit Analysis</h2>
+  <p><strong>Learning objectives:</strong> Adapt credit analysis to different business models and identify sector-specific risk drivers.</p>
+
+  <h3>21.1 Why sector context matters</h3>
+  <p>The same financial ratio can mean different things in different industries. Inventory is central to a manufacturer but may be immaterial to a service business. A project-finance borrower may have limited operating history but long-term contracted revenues. Sector analysis identifies the operational and economic drivers that determine cash generation.</p>
+
+  <h3>21.2 Hydropower and infrastructure</h3>
+  <ul>
+    <li>Construction completion, cost overruns, delays and contractor capability.</li>
+    <li>Hydrology, generation profile, plant availability and transmission connectivity.</li>
+    <li>Power-purchase arrangements, off-taker risk and payment collection.</li>
+    <li>Permits, land, environmental and social obligations.</li>
+    <li>Debt tenor, reserve accounts, refinancing and foreign-currency exposure.</li>
+  </ul>
+
+  <h3>21.3 Manufacturing and trading</h3>
+  <ul>
+    <li>Capacity utilisation, product mix, input sourcing and pricing power.</li>
+    <li>Inventory obsolescence, receivable quality and supplier concentration.</li>
+    <li>Import dependence, logistics, energy costs and competitive imports.</li>
+    <li>Working-capital funding, operating cycle and customer concentration.</li>
+  </ul>
+
+  <h3>21.4 Tourism, hotels and hospitality</h3>
+  <ul>
+    <li>Occupancy, average daily rate, revenue per available room and seasonality.</li>
+    <li>Location, brand, distribution channels and customer mix.</li>
+    <li>Fixed-cost burden, maintenance capital expenditure and renovation needs.</li>
+    <li>Exposure to travel disruptions, natural hazards and external demand.</li>
+  </ul>
+
+  <h3>21.5 Microfinance and other non-bank financial institutions</h3>
+  <ul>
+    <li>Portfolio quality, collection performance, borrower concentration and multiple lending.</li>
+    <li>Funding cost, liquidity, capital, governance and operational controls.</li>
+    <li>Geographic concentration, client protection, conduct and regulatory compliance.</li>
+    <li>Provisioning adequacy and the sustainability of operating margins.</li>
+  </ul>
+
+  <h3>21.6 Insurance companies</h3>
+  <ul>
+    <li>Underwriting quality, claims experience, reserving and reinsurance protection.</li>
+    <li>Investment portfolio quality, asset-liability matching and liquidity.</li>
+    <li>Capital adequacy, catastrophe exposure, governance and regulatory compliance.</li>
+  </ul>
+
+  <h3>21.7 Real estate and construction</h3>
+  <ul>
+    <li>Project approvals, land title, construction progress and cost-to-complete.</li>
+    <li>Pre-sales, customer advances, unsold inventory and collection risk.</li>
+    <li>Contract quality, variation claims, payment delays and working-capital needs.</li>
+    <li>Interest-rate sensitivity, market liquidity and collateral valuation.</li>
+  </ul>
+
+  <h3>21.8 Applying a common analytical framework</h3>
+  <p>Use a consistent core framework—business, industry, management, financial risk, cash flow, liquidity and debt structure—then add sector-specific indicators. Peer comparisons should account for size, business mix, accounting policies, geography and financial year.</p>
+
+  <h3>Knowledge check</h3>
+  <details><summary><strong>1.</strong> Why is capacity utilisation important in manufacturing?</summary><p><strong>Answer:</strong> It influences fixed-cost absorption, margins, cash generation and the efficiency of invested assets.</p></details>
+  <details><summary><strong>2.</strong> Name three important hydropower risk factors.</summary><p><strong>Answer:</strong> Examples include hydrology, construction completion, transmission connectivity, off-taker payment and regulatory approvals.</p></details>
+  <details><summary><strong>3.</strong> Why should peer comparisons be adjusted for business mix?</summary><p><strong>Answer:</strong> Different activities have different risk drivers, margins, capital intensity and cash-flow characteristics.</p></details>
+
+  <h3>Practical exercise</h3>
+  <p>Select two sectors and prepare a comparison showing their revenue drivers, key operating risks, working-capital characteristics, capital expenditure needs and most relevant credit metrics.</p>
+</section>
+
+<section class="course-section" id="esg-climate-operational-risk">
+  <h2>Lesson 22: ESG, Climate, Operational and Emerging Credit Risks</h2>
+  <p><strong>Learning objectives:</strong> Identify environmental, social, governance, climate and operational factors that can become financially material to creditworthiness.</p>
+
+  <h3>22.1 ESG factors and credit analysis</h3>
+  <p>Environmental, social and governance factors are relevant to credit analysis when they affect cash flow, assets, liabilities, access to funding, legal exposure, reputation or business continuity. The analyst should explain the financial transmission channel rather than treating an ESG label as a rating conclusion.</p>
+
+  <h3>22.2 Environmental and climate risks</h3>
+  <p>Physical risks include acute events such as floods, landslides, storms and glacial lake outburst floods, as well as chronic changes in temperature, rainfall and water availability. Transition risks arise from changes in policy, technology, markets and customer preferences as economies adjust to lower-carbon activities.</p>
+
+  <h3>22.3 Social and governance factors</h3>
+  <p>Social issues may include labour practices, health and safety, community relations, customer protection and supply-chain standards. Governance factors include board oversight, transparency, internal controls, corruption risk, related-party transactions, succession and accountability.</p>
+
+  <h3>22.4 Operational and technology risk</h3>
+  <p>Operational risks include process failure, fraud, cyber incidents, data loss, supply-chain interruption, system outages and human error. Assess prevention, detection, response, recovery, insurance, business continuity and third-party dependencies.</p>
+
+  <h3>22.5 Nepal-focused examples</h3>
+  <ul>
+    <li>Flood, landslide and seismic exposure affecting infrastructure, roads, hydropower and collateral.</li>
+    <li>Changing rainfall and hydrology affecting generation and project cash flows.</li>
+    <li>Community and environmental obligations affecting project timelines and operating permissions.</li>
+    <li>Cybersecurity and digital service continuity affecting banks and payment providers.</li>
+    <li>Governance and procurement weaknesses affecting contractors and project delivery.</li>
+  </ul>
+
+  <h3>22.6 Materiality and scenario assessment</h3>
+  <p>Assess the likelihood, severity, time horizon and financial transmission of each material risk. Consider asset impairment, higher insurance costs, operating interruption, capital expenditure, regulatory penalties, litigation, demand changes and funding access. Avoid unsupported claims and distinguish observed facts from scenarios.</p>
+
+  <h3>22.7 Integrating these risks into credit analysis</h3>
+  <p>Where material, reflect the risk in business assumptions, financial forecasts, stress scenarios, liquidity needs, asset values or governance assessment. Document the evidence and uncertainty. Not every ESG or climate issue has an immediate credit effect, but potentially material long-term exposures should not be ignored.</p>
+
+  <h3>Knowledge check</h3>
+  <details><summary><strong>1.</strong> What makes an ESG factor relevant to credit risk?</summary><p><strong>Answer:</strong> A credible channel through which it affects repayment capacity, assets, liabilities, cash flow, funding or business continuity.</p></details>
+  <details><summary><strong>2.</strong> What is the difference between physical and transition climate risk?</summary><p><strong>Answer:</strong> Physical risk arises from climate-related hazards and changes; transition risk arises from policy, technology, market and behavioural shifts during economic transition.</p></details>
+  <details><summary><strong>3.</strong> Should an analyst state an ESG conclusion without evidence?</summary><p><strong>Answer:</strong> No. Conclusions should be supported, qualified where uncertain and linked to material financial effects.</p></details>
+
+  <h3>Practical exercise</h3>
+  <p>Assess a fictional hydropower project exposed to flood and landslide hazards. Identify physical, operational, governance and community risks; map each to possible financial consequences; and propose three monitoring or mitigation measures.</p>
+</section>
+
+<section class="course-section" id="credit-risk-governance-ethics">
+  <h2>Lesson 23: Credit Risk Governance, Ethics, Regulation and Analytical Independence</h2>
+  <p><strong>Learning objectives:</strong> Understand governance principles that support credible credit decisions, responsible information handling and analytical independence.</p>
+
+  <h3>23.1 Governance and accountability</h3>
+  <p>Effective credit risk governance defines responsibilities, approval authority, risk appetite, escalation, independent challenge, documentation and oversight. Roles should be clear across business origination, credit analysis, risk management, approval committees, compliance and internal audit.</p>
+
+  <h3>23.2 Conflicts of interest</h3>
+  <p>Conflicts may arise from commercial relationships, personal interests, gifts, outside activities, fee dependence or pressure to reach a preferred outcome. Organisations should identify, disclose, manage and document conflicts through policies, restricted access, recusals and independent review where appropriate.</p>
+
+  <h3>23.3 Analytical independence</h3>
+  <p>Credit conclusions should be based on evidence and the applicable methodology, not commercial targets or pressure from borrowers, sponsors, investors or other interested parties. Disagreement should be handled through documented analytical challenge and established governance processes.</p>
+
+  <h3>23.4 Confidentiality and information security</h3>
+  <p>Use borrower information only for authorised purposes. Protect confidential information, personal data, market-sensitive information and non-public information. Apply access controls, secure storage, approved communication channels and retention requirements. Do not upload confidential client information to unapproved AI tools or external services.</p>
+
+  <h3>23.5 Regulation and methodology compliance</h3>
+  <p>Credit institutions, rating agencies and other financial entities operate under different legal and regulatory frameworks. Analysts must identify the rules applicable to their role, jurisdiction, product and reporting period. A global course can explain principles, but it cannot replace current local legal advice or the latest regulatory text.</p>
+
+  <h3>23.6 Documentation and audit trail</h3>
+  <p>Maintain a clear record of information received, sources, assumptions, calculations, model outputs, adjustments, committee discussions, decisions, approvals and subsequent monitoring. Documentation should enable another qualified reviewer to understand how the conclusion was reached.</p>
+
+  <h3>23.7 Responsible use of AI and analytics</h3>
+  <p>AI tools can assist with document extraction, summarisation, comparison and preliminary analysis. They can also produce fabricated facts, incorrect calculations, outdated rules or misleading interpretations. Validate outputs against original sources, independently recalculate material figures, protect confidential data and retain human accountability for decisions.</p>
+
+  <h3>23.8 Professional communication</h3>
+  <p>Communicate conclusions clearly and fairly. Distinguish facts, assumptions, estimates and opinions. Avoid exaggeration, unsupported allegations, selective disclosure and language that implies certainty where uncertainty remains.</p>
+
+  <h3>Knowledge check</h3>
+  <details><summary><strong>1.</strong> Why is analytical independence important?</summary><p><strong>Answer:</strong> It helps ensure that conclusions reflect credit evidence and methodology rather than commercial or external pressure.</p></details>
+  <details><summary><strong>2.</strong> Can confidential borrower information be pasted into any public AI tool?</summary><p><strong>Answer:</strong> No. It should only be used in tools and workflows authorised by the organisation and consistent with confidentiality and data-protection requirements.</p></details>
+  <details><summary><strong>3.</strong> What should a strong analytical audit trail contain?</summary><p><strong>Answer:</strong> Sources, assumptions, calculations, judgements, model outputs, approvals, decisions and monitoring records.</p></details>
+
+  <h3>Practical exercise</h3>
+  <p>Review a fictional situation in which a commercial team asks an analyst to soften a risk conclusion before a client meeting. Draft an appropriate response and list the governance steps the analyst should follow.</p>
+</section>
+
+<section class="course-section" id="integrated-credit-case-study">
+  <h2>Lesson 24: Integrated Credit Assessment and Final Capstone Case Study</h2>
+  <p><strong>Learning objectives:</strong> Apply the full course framework to a borrower, integrate quantitative and qualitative evidence, identify key risks and produce a defensible credit assessment.</p>
+
+  <h3>24.1 Capstone case: Annapurna Renewable Energy Ltd.</h3>
+  <p><em>This is a fictional Nepal-focused case created for educational purposes. All figures and facts are illustrative and do not represent an actual issuer, project or rating.</em></p>
+  <p>Annapurna Renewable Energy Ltd. operates a medium-sized hydropower project. The plant has been operating for three years. Revenue is mainly generated under a long-term power-purchase arrangement. The company has bank debt, a concentrated shareholder base and a maintenance programme planned for the coming year.</p>
+
+  <h3>24.2 Illustrative financial information</h3>
+  <table><thead><tr><th>Item</th><th>Amount</th></tr></thead><tbody>
+    <tr><td>Annual revenue</td><td>NPR 420 million</td></tr>
+    <tr><td>EBITDA</td><td>NPR 285 million</td></tr>
+    <tr><td>Operating cash flow before debt service</td><td>NPR 230 million</td></tr>
+    <tr><td>Total debt</td><td>NPR 1,250 million</td></tr>
+    <tr><td>Annual interest expense</td><td>NPR 105 million</td></tr>
+    <tr><td>Annual principal repayment</td><td>NPR 110 million</td></tr>
+    <tr><td>Cash and cash equivalents</td><td>NPR 75 million</td></tr>
+  </tbody></table>
+
+  <h3>24.3 Operating and business information</h3>
+  <ul>
+    <li>Generation has been broadly stable, but output varies with hydrological conditions.</li>
+    <li>The project depends on a single principal off-taker and a defined transmission connection.</li>
+    <li>Planned maintenance may require temporary generation reductions.</li>
+    <li>The company has an experienced operating team but limited diversification of revenue sources.</li>
+    <li>Debt is primarily long-term, with scheduled principal repayments over the coming years.</li>
+    <li>Environmental, community and asset-safety obligations require ongoing monitoring.</li>
+  </ul>
+
+  <h3>24.4 Calculate selected credit indicators</h3>
+  <ol>
+    <li><strong>EBITDA margin:</strong> 285 ÷ 420 × 100 = <strong>67.9%</strong>.</li>
+    <li><strong>Debt / EBITDA:</strong> 1,250 ÷ 285 = <strong>4.39 times</strong>.</li>
+    <li><strong>EBITDA / interest:</strong> 285 ÷ 105 = <strong>2.71 times</strong>.</li>
+    <li><strong>Total annual debt service:</strong> 105 + 110 = <strong>NPR 215 million</strong>.</li>
+    <li><strong>Illustrative DSCR:</strong> 230 ÷ 215 = <strong>1.07 times</strong>.</li>
+  </ol>
+  <p>These simplified calculations are only a starting point. A full assessment must confirm the definitions of operating cash flow and debt service, adjust for reserve requirements, taxes, working capital, maintenance capital expenditure and other cash obligations, and examine the timing of cash receipts and repayments.</p>
+
+  <h3>24.5 Identify strengths and constraints</h3>
+  <p><strong>Potential strengths:</strong> established operating history, relatively predictable contracted revenue, strong EBITDA margin and a long-term debt structure aligned in part with project cash flows.</p>
+  <p><strong>Potential constraints:</strong> high leverage, limited DSCR headroom, hydrological variability, single off-taker dependence, transmission exposure, maintenance needs and potential environmental or physical climate risks.</p>
+
+  <h3>24.6 Stress scenario</h3>
+  <p>Assume operating cash flow before debt service falls by 15% while scheduled debt service remains unchanged. Stressed cash flow = NPR 230 million × 85% = NPR 195.5 million. Stressed DSCR = 195.5 ÷ 215 = approximately <strong>0.91 times</strong>. Under this simplified scenario, cash flow would not fully cover scheduled debt service.</p>
+  <p>The analyst should test whether cash reserves, reserve accounts, committed facilities or sponsor support are genuinely available and sufficient. Such mitigants should be verified rather than assumed.</p>
+
+  <h3>24.7 Complete the integrated assessment</h3>
+  <p>Prepare a structured assessment under these headings:</p>
+  <ol>
+    <li><strong>Business and industry:</strong> Project economics, operating record, hydrology, off-taker, transmission and sector conditions.</li>
+    <li><strong>Management and governance:</strong> Sponsor capability, operating controls, reporting, related-party risks and compliance.</li>
+    <li><strong>Financial risk:</strong> Leverage, profitability, liquidity, debt maturity and capital expenditure.</li>
+    <li><strong>Cash flow:</strong> Base-case repayment capacity, seasonality, reserve accounts and downside sensitivity.</li>
+    <li><strong>Instrument structure:</strong> Security, ranking, covenants, guarantees and lender rights.</li>
+    <li><strong>External and emerging risks:</strong> Regulatory, environmental, climate, physical hazard and operational exposures.</li>
+    <li><strong>Monitoring priorities:</strong> Generation, collections, DSCR, covenant headroom, maintenance and debt repayment.</li>
+  </ol>
+
+  <h3>24.8 Write a concise analytical conclusion</h3>
+  <p>Write a short conclusion that balances strengths and constraints. Explain the main drivers of credit quality, the factors limiting the assessment, the most important downside risks and the information required before reaching a final opinion. Do not assign a rating category from this simplified case alone; an actual rating requires the relevant methodology, complete verified information and the appropriate decision process.</p>
+
+  <h3>Final capstone questions</h3>
+  <details><summary><strong>1.</strong> Which indicator most clearly signals limited repayment headroom in this case?</summary><p><strong>Answer:</strong> The illustrative DSCR of 1.07 times indicates limited headroom because cash available for debt service is only slightly above scheduled debt service.</p></details>
+  <details><summary><strong>2.</strong> Why is the stressed DSCR important?</summary><p><strong>Answer:</strong> It falls to approximately 0.91 times, showing that a plausible reduction in cash flow could leave the borrower unable to cover scheduled debt service from the stated cash source.</p></details>
+  <details><summary><strong>3.</strong> Does a long-term power-purchase arrangement remove all business risk?</summary><p><strong>Answer:</strong> No. Off-taker, payment, hydrology, transmission, operating, regulatory, environmental and counterparty risks remain.</p></details>
+  <details><summary><strong>4.</strong> Should the analyst determine a rating using only the ratios in this case?</summary><p><strong>Answer:</strong> No. The ratios must be combined with verified information, qualitative assessment, instrument terms, methodology and the required governance process.</p></details>
+
+  <h3>Final practical submission</h3>
+  <p>Prepare a complete credit assessment report of approximately 1,500–2,000 words for Annapurna Renewable Energy Ltd. Include an executive summary, business and industry analysis, management assessment, financial calculations, cash-flow analysis, downside scenario, instrument considerations, key strengths, key constraints, monitoring triggers and a reasoned analytical conclusion.</p>
+
+  <h3>Course completion</h3>
+  <p>Successful completion of this course should enable learners to structure a credit assessment, interpret financial and non-financial evidence, test repayment capacity, identify emerging risks, understand rating concepts and communicate a reasoned credit view. Professional credit decisions still require relevant experience, verified information, applicable methodologies, governance and jurisdiction-specific regulatory knowledge.</p>
+</section>
  <section class="course-section" id="assessment">
           <div class="lesson-label">Apply your knowledge</div>
           <h2>Beginner-level case study</h2>
